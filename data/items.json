@@ -17,11 +17,65 @@
    "id": "57a9de6dd6412718"
   },
   {
+   "title": "Kryssord og spill",
+   "url": "https://www.digi.no/hjernetrim",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-25T09:46:59.815995+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "706081277ccfad0f"
+  },
+  {
+   "title": "Dagens Lunch",
+   "url": "https://www.tu.no/tegneserier/lunch",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-25T09:46:59.815979+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "de8a78ffc471816c"
+  },
+  {
+   "title": "Dagens Dunce",
+   "url": "https://www.digi.no/tegneserier/dunce",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-25T09:46:59.815962+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "a846ec2672340383"
+  },
+  {
    "title": "How Adversaries Are Turning the Vulnerability Ecosystem Against Defenders",
    "url": "https://www.crowdstrike.com/en-us/blog/adversaries-turn-vulnerability-ecosystem-against-defenders/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:34:41.106767+00:00",
+   "published": "2026-11-25T09:46:59.145845+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -39,7 +93,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-november-2026/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:34:41.106755+00:00",
+   "published": "2026-11-25T09:46:59.145828+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -59,7 +113,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:34:41.106744+00:00",
+   "published": "2026-11-25T09:46:59.145809+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -79,7 +133,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:34:41.106732+00:00",
+   "published": "2026-11-25T09:46:59.145791+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -97,7 +151,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:34:41.106722+00:00",
+   "published": "2026-11-25T09:46:59.145774+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -117,7 +171,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:34:41.106712+00:00",
+   "published": "2026-11-25T09:46:59.145755+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -137,7 +191,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:34:41.106701+00:00",
+   "published": "2026-11-25T09:46:59.145736+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -159,7 +213,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:34:41.106689+00:00",
+   "published": "2026-11-25T09:46:59.145716+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -179,7 +233,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:34:41.106676+00:00",
+   "published": "2026-11-25T09:46:59.145693+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -201,7 +255,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:34:41.106636+00:00",
+   "published": "2026-11-25T09:46:59.145640+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -233,6 +287,42 @@
    "cvss": null,
    "first_seen": "2026-11-25T09:35:59.955849+00:00",
    "id": "d503225d5fa3cd28"
+  },
+  {
+   "title": "Musikktjeneste bannlyser KI-musikk",
+   "url": "https://www.digi.no/kunstig-intelligens/tidal-bannlyser-ki-musikk/7188186",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-25T09:08:26+00:00",
+   "summary": "Musikkstrømmetjenesten tar grep mot fenomenet.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T09:47:46.913710+00:00",
+   "id": "1c64f375a6f7492c"
+  },
+  {
+   "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
+   "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-25T09:06:59+00:00",
+   "summary": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since February 2016, and the team that maintains the service had every server on a patched build within about 15 minutes of the first malicious request. Checks",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T09:47:46.913710+00:00",
+   "id": "916629091cfddbe4"
   },
   {
    "title": "Hackers Exploit Unpatched Flaw in Defunct Idunno AntiCsrf Library",
@@ -272,60 +362,6 @@
    "cvss": null,
    "first_seen": "2026-11-25T09:35:59.955849+00:00",
    "id": "00f16364aca5121d"
-  },
-  {
-   "title": "Kryssord og spill",
-   "url": "https://www.digi.no/hjernetrim",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-25T09:01:32.649521+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "706081277ccfad0f"
-  },
-  {
-   "title": "Dagens Lunch",
-   "url": "https://www.tu.no/tegneserier/lunch",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-25T09:01:32.649510+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "de8a78ffc471816c"
-  },
-  {
-   "title": "Dagens Dunce",
-   "url": "https://www.digi.no/tegneserier/dunce",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-25T09:01:32.649497+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "a846ec2672340383"
   },
   {
    "title": "Police disrupt 57 illegal IPTV services and trace €26 million in crypto",
