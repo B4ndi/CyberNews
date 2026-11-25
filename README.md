@@ -1,4 +1,4 @@
-# Blaude: Morning Feed
+# CyberNews: Morning Feed
 
 A personal cybersecurity news feed, rebuilt every morning and published to Cloudflare Pages.
 

@@ -1,1 +1,1 @@
-"""Blaude: a personal cybersecurity morning feed."""
+"""CyberNews: a personal cybersecurity morning feed."""
