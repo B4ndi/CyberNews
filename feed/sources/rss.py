@@ -34,6 +34,8 @@ def parse_feed(content: bytes | str, feed: dict, max_age_days: int = 7) -> list[
     items = []
     for e in parsed.entries:
         title = clean(e.get("title", ""), 300)
+        if feed["name"].startswith("Google News") and " - " in title:
+            title = title.rsplit(" - ", 1)[0]  # drop the " - Publisher" suffix
         link = e.get("link", "")
         if not title or not link:
             continue

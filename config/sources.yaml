@@ -19,7 +19,6 @@ feeds:
   - {name: NCSC-FI, url: "https://www.kyberturvallisuuskeskus.fi/feed/rss/en", kind: news, region: nordic, weight: 1.2}
   - {name: CERT-SE, url: "https://www.cert.se/feed.rss", kind: news, region: nordic, weight: 1.2}
   - {name: digi.no, url: "https://www.digi.no/rss", kind: news, region: nordic, weight: 1.0}
-  - {name: ENISA, url: "https://www.enisa.europa.eu/media/news-items/news-wires/RSS", kind: news, region: eu, weight: 1.0}
 
   # --- Vendor advisories and research ---
   - {name: Splunk Advisories, url: "https://advisory.splunk.com/feed.xml", kind: advisory, vendor: splunk, weight: 1.5}
@@ -29,7 +28,11 @@ feeds:
   - {name: Check Point Research, url: "https://research.checkpoint.com/feed/", kind: research, vendor: checkpoint}
   - {name: Check Point Blog, url: "https://blog.checkpoint.com/feed/", kind: research, vendor: checkpoint}
   - {name: Darktrace Blog, url: "https://darktrace.com/blog/rss.xml", kind: research, vendor: darktrace}
-  - {name: Trend Micro Research, url: "https://www.trendmicro.com/en_us/research.rss", kind: research, vendor: trendai}
+
+  # --- Vendor news via Google News (for vendors without a working feed of their own) ---
+  # Titles end in " - Publisher"; vendor matching still decides relevance.
+  - {name: "Google News: TrendAI", url: "https://news.google.com/rss/search?q=%22Trend+Micro%22+OR+TrendAI+when:7d&hl=en-US&gl=US&ceid=US:en", kind: news, weight: 0.8}
+  - {name: "Google News: Darktrace", url: "https://news.google.com/rss/search?q=Darktrace+when:7d&hl=en-US&gl=US&ceid=US:en", kind: news, weight: 0.8}
   - {name: F5 Labs, url: "https://www.f5.com/labs/rss-feeds/all.xml", kind: research, vendor: f5}
 
   # --- AI ---
