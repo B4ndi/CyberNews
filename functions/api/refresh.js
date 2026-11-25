@@ -2,7 +2,7 @@
 // The whole site sits behind Cloudflare Access, so only you can call it.
 // Needs the Pages secret GH_DISPATCH_TOKEN (fine-grained GitHub token, Actions: read & write on this repo).
 
-const REPO = "B4ndi/Blaude";
+const REPO = "B4ndi/CyberNews";
 const WORKFLOW = "daily.yml";
 
 const json = (body, status = 200) =>
