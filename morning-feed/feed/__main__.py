@@ -13,7 +13,7 @@ import httpx
 from . import store
 from .cluster import cluster_items
 from .config import ROOT, Config
-from .markets import Quote, attach_flags, fetch_earnings, fetch_quotes
+from .markets import Quote, attach_flags, score_dip, fetch_earnings, fetch_quotes
 from .match import Matcher
 from .models import Item
 from .render import build_context, render
@@ -88,6 +88,8 @@ def main(argv: list[str] | None = None) -> int:
     weights = {f["name"]: f.get("weight", 1.0) for f in cfg.sources} | {"CISA KEV": 1.3, "NVD": 1.0}
     clusters = [classify(c, cfg.settings) for c in cluster_items(items, weights)]
     attach_flags(quotes, cfg.watchlist, clusters)
+    for q in quotes:
+        score_dip(q)
 
     out = render(build_context(clusters, quotes, status, cfg), args.out)
     failed = [s.name for s in status if not s.ok]

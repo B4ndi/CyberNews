@@ -1,46 +1,373 @@
 {
-  "items": [
-    {"title": "KEV: F5 BIG-IP — F5 BIG-IP Configuration Utility Authentication Bypass", "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-10001", "source": "CISA KEV", "kind": "kev", "ago_h": 8, "summary": "CVE-2026-10001 added to CISA's Known Exploited Vulnerabilities catalog. Authentication bypass in the BIG-IP Configuration Utility.", "vendors": ["f5"], "title_vendors": ["f5"], "cves": ["CVE-2026-10001"], "tags": ["severe"]},
-    {"title": "Hackers exploit F5 BIG-IP authentication bypass flaw in attacks", "url": "https://example.com/bc/f5-bigip", "source": "BleepingComputer", "kind": "news", "ago_h": 6, "summary": "Threat actors are actively exploiting CVE-2026-10001, a critical authentication bypass in F5 BIG-IP, to breach corporate networks."},
-    {"title": "F5 patches actively exploited BIG-IP vulnerability", "url": "https://example.com/sw/f5", "source": "SecurityWeek", "kind": "news", "ago_h": 7, "summary": "F5 has released fixes for CVE-2026-10001 which is being exploited in the wild."},
-    {"title": "Splunk Enterprise: Remote Code Execution through file upload (Critical)", "url": "https://example.com/splunk/SVD-2026-1101", "source": "Splunk Advisories", "kind": "advisory", "ago_h": 20, "summary": "In Splunk Enterprise versions below 9.4.3, a low-privileged user could achieve remote code execution. Severity: High."},
-    {"title": "Tenable Nessus Agent 10.8.4 fixes local privilege escalation", "url": "https://example.com/tenable/tns-2026-17", "source": "Tenable Advisories", "kind": "advisory", "ago_h": 15, "summary": "Medium severity. Nessus Agent on Windows could allow a local privilege escalation."},
-    {"title": "CVE-2026-20411 (High 7.8): Check Point — Harmony Endpoint local privilege escalation", "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20411", "source": "NVD", "kind": "cve", "ago_h": 22, "summary": "A local privilege escalation in Check Point Harmony Endpoint before E88.50.", "vendors": ["checkpoint"], "title_vendors": ["checkpoint"], "cves": ["CVE-2026-20411"], "cvss": 7.8},
-    {"title": "CrowdStrike reports record quarter, raises full-year guidance", "url": "https://example.com/rec/crwd-q3", "source": "The Record", "kind": "news", "ago_h": 12, "summary": "CrowdStrike beat estimates for its fiscal third quarter as Falcon Flex adoption grew."},
-    {"title": "Inside a new loader campaign targeting European manufacturers", "url": "https://example.com/cpr/loader", "source": "Check Point Research", "kind": "research", "ago_h": 30, "summary": "Check Point Research tracked a new loader delivering infostealers to manufacturers in Germany and Poland."},
-    {"title": "Darktrace: How AI detected an insider exfiltration attempt", "url": "https://example.com/dt/insider", "source": "Darktrace Blog", "kind": "research", "ago_h": 40, "summary": "A case study from Darktrace's SOC."},
-    {"title": "Trend Micro Apex One patches two critical flaws", "url": "https://example.com/thn/apexone", "source": "The Hacker News", "kind": "news", "ago_h": 26, "summary": "Trend Micro has fixed two critical vulnerabilities in Apex One on-premise management console."},
-    {"title": "Major Norwegian municipality hit by ransomware attack", "url": "https://example.com/digi/ransom", "source": "digi.no", "kind": "news", "ago_h": 5, "summary": "Several services are down after a ransomware attack on a large municipality in Norway."},
-    {"title": "Microsoft Patch Tuesday fixes zero-day exploited in attacks", "url": "https://example.com/bc/pt", "source": "BleepingComputer", "kind": "news", "ago_h": 10, "summary": "Microsoft fixed 63 flaws including one actively exploited zero-day in Windows."},
-    {"title": "Microsoft fixes exploited Windows zero-day in Patch Tuesday", "url": "https://example.com/thn/pt", "source": "The Hacker News", "kind": "news", "ago_h": 9, "summary": "An actively exploited zero-day in Windows was patched."},
-    {"title": "Microsoft Patch Tuesday: Windows zero-day exploited", "url": "https://example.com/sw/pt", "source": "SecurityWeek", "kind": "news", "ago_h": 9, "summary": "Microsoft patches a Windows zero-day exploited in attacks."},
-    {"title": "EU agrees NIS2 enforcement guidance for essential entities", "url": "https://example.com/rec/nis2", "source": "The Record", "kind": "news", "ago_h": 18, "summary": "The European Union published guidance on NIS2 regulation enforcement."},
-    {"title": "EU publishes NIS2 enforcement guidance", "url": "https://example.com/enisa/nis2", "source": "ENISA", "kind": "news", "ago_h": 17, "summary": "ENISA guidance on NIS2."},
-    {"title": "Zscaler to acquire AI security startup in $600 million deal", "url": "https://example.com/sw/zs", "source": "SecurityWeek", "kind": "news", "ago_h": 14, "summary": "Zscaler agreed to acquire an AI security startup."},
-    {"title": "Zscaler acquires AI security startup for $600 million", "url": "https://example.com/rec/zs", "source": "The Record", "kind": "news", "ago_h": 13, "summary": "The acquisition strengthens Zscaler's AI agent security."},
-    {"title": "Prompt injection in popular MCP server lets attackers exfiltrate files", "url": "https://example.com/etr/mcp", "source": "Embrace The Red", "kind": "ai", "ago_h": 30, "summary": "A prompt injection flaw in an MCP server allows data exfiltration from AI agents."},
-    {"title": "Critical Ollama flaw exposes thousands of AI servers", "url": "https://example.com/bc/ollama", "source": "BleepingComputer", "kind": "news", "ago_h": 50, "summary": "A remote code execution flaw in Ollama affects exposed LLM servers."},
-    {"title": "Anthropic releases new Claude model with longer context", "url": "https://example.com/decoder/claude", "source": "The Decoder", "kind": "ai", "ago_h": 28, "summary": "Anthropic launched a new model."},
-    {"title": "OpenAI announces new enterprise agent platform", "url": "https://example.com/oai/agents", "source": "OpenAI News", "kind": "ai", "ago_h": 60, "summary": "New platform for building AI agents."},
-    {"title": "Crypto exchange loses $80 million in hot wallet hack", "url": "https://example.com/rec/crypto", "source": "The Record", "kind": "news", "ago_h": 16, "summary": "Hackers drained a crypto exchange hot wallet; bitcoin and ethereum stolen."},
-    {"title": "KEV: Ivanti Connect Secure — Ivanti Connect Secure Stack Overflow", "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0420", "source": "CISA KEV", "kind": "kev", "ago_h": 30, "summary": "CVE-2026-0420 added to CISA KEV.", "cves": ["CVE-2026-0420"], "tags": ["severe"]},
-    {"title": "Some minor blog post about a conference", "url": "https://example.com/hns/conf", "source": "Help Net Security", "kind": "news", "ago_h": 4, "summary": "Photos from an event."}
-  ],
-  "quotes": [
-    {"symbol": "CRWD", "name": "CrowdStrike", "group": "Vendors", "currency": "USD", "price": 512.4, "chg_1d": 4.1, "chg_1w": 6.2, "chg_1m": 9.8, "range_pos": 92, "unusual": true, "earnings": ""},
-    {"symbol": "CHKP", "name": "Check Point", "group": "Vendors", "currency": "USD", "price": 221.1, "chg_1d": -0.4, "chg_1w": 1.1, "chg_1m": -2.3, "range_pos": 61},
-    {"symbol": "TENB", "name": "Tenable", "group": "Vendors", "currency": "USD", "price": 38.2, "chg_1d": 0.8, "chg_1w": -3.0, "chg_1m": -7.5, "range_pos": 18, "earnings": "2026-12-04"},
-    {"symbol": "FFIV", "name": "F5", "group": "Vendors", "currency": "USD", "price": 301.7, "chg_1d": -3.2, "chg_1w": -4.0, "chg_1m": 1.2, "range_pos": 70},
-    {"symbol": "4704.T", "name": "Trend Micro", "group": "Vendors", "currency": "JPY", "price": 8920, "chg_1d": 0.2, "chg_1w": 1.5, "chg_1m": 3.1, "range_pos": 55},
-    {"symbol": "CSCO", "name": "Cisco (Splunk)", "group": "Vendors", "currency": "USD", "price": 66.3, "chg_1d": 0.1, "chg_1w": 0.9, "chg_1m": 2.0, "range_pos": 80},
-    {"symbol": "ZS", "name": "Zscaler", "group": "Peers", "currency": "USD", "price": 288.0, "chg_1d": 2.2, "chg_1w": 3.0, "chg_1m": 5.5, "range_pos": 75},
-    {"symbol": "NVDA", "name": "Nvidia", "group": "AI", "price": null, "error": "HTTPStatusError"},
-    {"symbol": "CIBR", "name": "First Trust Cybersecurity ETF", "group": "ETFs", "currency": "USD", "price": 74.9, "chg_1d": 0.5, "chg_1w": 1.0, "chg_1m": 2.4, "range_pos": 85},
-    {"symbol": "BTC-USD", "name": "Bitcoin", "group": "Crypto", "currency": "USD", "price": 97123.5, "chg_1d": -1.9, "chg_1w": -5.0, "chg_1m": 8.0, "range_pos": 66}
-  ],
-  "status": [
-    {"name": "BleepingComputer", "ok": true, "count": 12},
-    {"name": "CISA KEV", "ok": true, "count": 4},
-    {"name": "Darktrace Blog", "ok": false, "count": 0, "error": "HTTPStatusError: 404"}
-  ]
+ "items": [
+  {
+   "title": "KEV: F5 BIG-IP \u2014 F5 BIG-IP Configuration Utility Authentication Bypass",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-10001",
+   "source": "CISA KEV",
+   "kind": "kev",
+   "ago_h": 8,
+   "summary": "CVE-2026-10001 added to CISA's Known Exploited Vulnerabilities catalog. Authentication bypass in the BIG-IP Configuration Utility.",
+   "vendors": [
+    "f5"
+   ],
+   "title_vendors": [
+    "f5"
+   ],
+   "cves": [
+    "CVE-2026-10001"
+   ],
+   "tags": [
+    "severe"
+   ]
+  },
+  {
+   "title": "Hackers exploit F5 BIG-IP authentication bypass flaw in attacks",
+   "url": "https://example.com/bc/f5-bigip",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "ago_h": 6,
+   "summary": "Threat actors are actively exploiting CVE-2026-10001, a critical authentication bypass in F5 BIG-IP, to breach corporate networks."
+  },
+  {
+   "title": "F5 patches actively exploited BIG-IP vulnerability",
+   "url": "https://example.com/sw/f5",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "ago_h": 7,
+   "summary": "F5 has released fixes for CVE-2026-10001 which is being exploited in the wild."
+  },
+  {
+   "title": "Splunk Enterprise: Remote Code Execution through file upload (Critical)",
+   "url": "https://example.com/splunk/SVD-2026-1101",
+   "source": "Splunk Advisories",
+   "kind": "advisory",
+   "ago_h": 20,
+   "summary": "In Splunk Enterprise versions below 9.4.3, a low-privileged user could achieve remote code execution. Severity: High."
+  },
+  {
+   "title": "Tenable Nessus Agent 10.8.4 fixes local privilege escalation",
+   "url": "https://example.com/tenable/tns-2026-17",
+   "source": "Tenable Advisories",
+   "kind": "advisory",
+   "ago_h": 15,
+   "summary": "Medium severity. Nessus Agent on Windows could allow a local privilege escalation."
+  },
+  {
+   "title": "CVE-2026-20411 (High 7.8): Check Point \u2014 Harmony Endpoint local privilege escalation",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20411",
+   "source": "NVD",
+   "kind": "cve",
+   "ago_h": 22,
+   "summary": "A local privilege escalation in Check Point Harmony Endpoint before E88.50.",
+   "vendors": [
+    "checkpoint"
+   ],
+   "title_vendors": [
+    "checkpoint"
+   ],
+   "cves": [
+    "CVE-2026-20411"
+   ],
+   "cvss": 7.8
+  },
+  {
+   "title": "CrowdStrike reports record quarter, raises full-year guidance",
+   "url": "https://example.com/rec/crwd-q3",
+   "source": "The Record",
+   "kind": "news",
+   "ago_h": 12,
+   "summary": "CrowdStrike beat estimates for its fiscal third quarter as Falcon Flex adoption grew."
+  },
+  {
+   "title": "Inside a new loader campaign targeting European manufacturers",
+   "url": "https://example.com/cpr/loader",
+   "source": "Check Point Research",
+   "kind": "research",
+   "ago_h": 30,
+   "summary": "Check Point Research tracked a new loader delivering infostealers to manufacturers in Germany and Poland."
+  },
+  {
+   "title": "Darktrace: How AI detected an insider exfiltration attempt",
+   "url": "https://example.com/dt/insider",
+   "source": "Darktrace Blog",
+   "kind": "research",
+   "ago_h": 40,
+   "summary": "A case study from Darktrace's SOC."
+  },
+  {
+   "title": "Trend Micro Apex One patches two critical flaws",
+   "url": "https://example.com/thn/apexone",
+   "source": "The Hacker News",
+   "kind": "news",
+   "ago_h": 26,
+   "summary": "Trend Micro has fixed two critical vulnerabilities in Apex One on-premise management console."
+  },
+  {
+   "title": "Major Norwegian municipality hit by ransomware attack",
+   "url": "https://example.com/digi/ransom",
+   "source": "digi.no",
+   "kind": "news",
+   "ago_h": 5,
+   "summary": "Several services are down after a ransomware attack on a large municipality in Norway."
+  },
+  {
+   "title": "Microsoft Patch Tuesday fixes zero-day exploited in attacks",
+   "url": "https://example.com/bc/pt",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "ago_h": 10,
+   "summary": "Microsoft fixed 63 flaws including one actively exploited zero-day in Windows."
+  },
+  {
+   "title": "Microsoft fixes exploited Windows zero-day in Patch Tuesday",
+   "url": "https://example.com/thn/pt",
+   "source": "The Hacker News",
+   "kind": "news",
+   "ago_h": 9,
+   "summary": "An actively exploited zero-day in Windows was patched."
+  },
+  {
+   "title": "Microsoft Patch Tuesday: Windows zero-day exploited",
+   "url": "https://example.com/sw/pt",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "ago_h": 9,
+   "summary": "Microsoft patches a Windows zero-day exploited in attacks."
+  },
+  {
+   "title": "EU agrees NIS2 enforcement guidance for essential entities",
+   "url": "https://example.com/rec/nis2",
+   "source": "The Record",
+   "kind": "news",
+   "ago_h": 18,
+   "summary": "The European Union published guidance on NIS2 regulation enforcement."
+  },
+  {
+   "title": "EU publishes NIS2 enforcement guidance",
+   "url": "https://example.com/enisa/nis2",
+   "source": "ENISA",
+   "kind": "news",
+   "ago_h": 17,
+   "summary": "ENISA guidance on NIS2."
+  },
+  {
+   "title": "Zscaler to acquire AI security startup in $600 million deal",
+   "url": "https://example.com/sw/zs",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "ago_h": 14,
+   "summary": "Zscaler agreed to acquire an AI security startup."
+  },
+  {
+   "title": "Zscaler acquires AI security startup for $600 million",
+   "url": "https://example.com/rec/zs",
+   "source": "The Record",
+   "kind": "news",
+   "ago_h": 13,
+   "summary": "The acquisition strengthens Zscaler's AI agent security."
+  },
+  {
+   "title": "Prompt injection in popular MCP server lets attackers exfiltrate files",
+   "url": "https://example.com/etr/mcp",
+   "source": "Embrace The Red",
+   "kind": "ai",
+   "ago_h": 30,
+   "summary": "A prompt injection flaw in an MCP server allows data exfiltration from AI agents."
+  },
+  {
+   "title": "Critical Ollama flaw exposes thousands of AI servers",
+   "url": "https://example.com/bc/ollama",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "ago_h": 50,
+   "summary": "A remote code execution flaw in Ollama affects exposed LLM servers."
+  },
+  {
+   "title": "Anthropic releases new Claude model with longer context",
+   "url": "https://example.com/decoder/claude",
+   "source": "The Decoder",
+   "kind": "ai",
+   "ago_h": 28,
+   "summary": "Anthropic launched a new model."
+  },
+  {
+   "title": "OpenAI announces new enterprise agent platform",
+   "url": "https://example.com/oai/agents",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "ago_h": 60,
+   "summary": "New platform for building AI agents."
+  },
+  {
+   "title": "Crypto exchange loses $80 million in hot wallet hack",
+   "url": "https://example.com/rec/crypto",
+   "source": "The Record",
+   "kind": "news",
+   "ago_h": 16,
+   "summary": "Hackers drained a crypto exchange hot wallet; bitcoin and ethereum stolen."
+  },
+  {
+   "title": "KEV: Ivanti Connect Secure \u2014 Ivanti Connect Secure Stack Overflow",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0420",
+   "source": "CISA KEV",
+   "kind": "kev",
+   "ago_h": 30,
+   "summary": "CVE-2026-0420 added to CISA KEV.",
+   "cves": [
+    "CVE-2026-0420"
+   ],
+   "tags": [
+    "severe"
+   ]
+  },
+  {
+   "title": "Some minor blog post about a conference",
+   "url": "https://example.com/hns/conf",
+   "source": "Help Net Security",
+   "kind": "news",
+   "ago_h": 4,
+   "summary": "Photos from an event."
+  }
+ ],
+ "quotes": [
+  {
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "group": "Vendors",
+   "currency": "USD",
+   "price": 512.4,
+   "chg_1d": 4.1,
+   "chg_1w": 6.2,
+   "chg_1m": 9.8,
+   "range_pos": 92,
+   "unusual": true,
+   "earnings": "",
+   "vs_50d": 5.0,
+   "vs_200d": 20.0,
+   "rsi": 68.0,
+   "off_high": 2.0
+  },
+  {
+   "symbol": "CHKP",
+   "name": "Check Point",
+   "group": "Vendors",
+   "currency": "USD",
+   "price": 221.1,
+   "chg_1d": -0.4,
+   "chg_1w": 1.1,
+   "chg_1m": -2.3,
+   "range_pos": 61
+  },
+  {
+   "symbol": "TENB",
+   "name": "Tenable",
+   "group": "Vendors",
+   "currency": "USD",
+   "price": 38.2,
+   "chg_1d": 0.8,
+   "chg_1w": -3.0,
+   "chg_1m": -7.5,
+   "range_pos": 18,
+   "earnings": "2026-12-04",
+   "vs_50d": -9.5,
+   "vs_200d": 1.2,
+   "rsi": 28.4,
+   "off_high": 22.0
+  },
+  {
+   "symbol": "FFIV",
+   "name": "F5",
+   "group": "Vendors",
+   "currency": "USD",
+   "price": 301.7,
+   "chg_1d": -3.2,
+   "chg_1w": -4.0,
+   "chg_1m": 1.2,
+   "range_pos": 70,
+   "vs_50d": -4.1,
+   "vs_200d": 6.0,
+   "rsi": 37.0,
+   "off_high": 11.0
+  },
+  {
+   "symbol": "4704.T",
+   "name": "Trend Micro",
+   "group": "Vendors",
+   "currency": "JPY",
+   "price": 8920,
+   "chg_1d": 0.2,
+   "chg_1w": 1.5,
+   "chg_1m": 3.1,
+   "range_pos": 55
+  },
+  {
+   "symbol": "CSCO",
+   "name": "Cisco (Splunk)",
+   "group": "Vendors",
+   "currency": "USD",
+   "price": 66.3,
+   "chg_1d": 0.1,
+   "chg_1w": 0.9,
+   "chg_1m": 2.0,
+   "range_pos": 80
+  },
+  {
+   "symbol": "ZS",
+   "name": "Zscaler",
+   "group": "Peers",
+   "currency": "USD",
+   "price": 288.0,
+   "chg_1d": 2.2,
+   "chg_1w": 3.0,
+   "chg_1m": 5.5,
+   "range_pos": 75
+  },
+  {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "group": "AI",
+   "price": null,
+   "error": "HTTPStatusError"
+  },
+  {
+   "symbol": "CIBR",
+   "name": "First Trust Cybersecurity ETF",
+   "group": "ETFs",
+   "currency": "USD",
+   "price": 74.9,
+   "chg_1d": 0.5,
+   "chg_1w": 1.0,
+   "chg_1m": 2.4,
+   "range_pos": 85
+  },
+  {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "group": "Crypto",
+   "currency": "USD",
+   "price": 97123.5,
+   "chg_1d": -1.9,
+   "chg_1w": -5.0,
+   "chg_1m": 8.0,
+   "range_pos": 66
+  }
+ ],
+ "status": [
+  {
+   "name": "BleepingComputer",
+   "ok": true,
+   "count": 12
+  },
+  {
+   "name": "CISA KEV",
+   "ok": true,
+   "count": 4
+  },
+  {
+   "name": "Darktrace Blog",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPStatusError: 404"
+  }
+ ]
 }

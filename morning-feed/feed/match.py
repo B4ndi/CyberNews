@@ -38,7 +38,9 @@ class Matcher:
         title_vendors = set(item.title_vendors) | set(self.vendors_in(item.title))
         if feed.get("vendor"):
             vendors.add(feed["vendor"])
-            title_vendors.add(feed["vendor"])
+            # A vendor's advisories are about the vendor; its blog/research posts usually are not.
+            if feed.get("kind") == "advisory":
+                title_vendors.add(feed["vendor"])
         item.vendors = sorted(vendors)
         item.title_vendors = sorted(title_vendors)
         item.cves = sorted(set(item.cves) | {c.upper() for c in CVE_RE.findall(text)})
