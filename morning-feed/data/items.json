@@ -21,15 +21,13 @@
    "url": "https://www.crowdstrike.com/en-us/blog/adversaries-turn-vulnerability-ecosystem-against-defenders/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:01:32.724623+00:00",
+   "published": "2026-11-25T09:34:41.106767+00:00",
    "summary": "",
    "region": "",
    "vendors": [
     "crowdstrike"
    ],
-   "title_vendors": [
-    "crowdstrike"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [],
    "cvss": null,
@@ -41,15 +39,13 @@
    "url": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-november-2026/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:01:32.724611+00:00",
+   "published": "2026-11-25T09:34:41.106755+00:00",
    "summary": "",
    "region": "",
    "vendors": [
     "crowdstrike"
    ],
-   "title_vendors": [
-    "crowdstrike"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [
     "severe"
@@ -63,7 +59,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:01:32.724599+00:00",
+   "published": "2026-11-25T09:34:41.106744+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -83,15 +79,13 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:01:32.724587+00:00",
+   "published": "2026-11-25T09:34:41.106732+00:00",
    "summary": "",
    "region": "",
    "vendors": [
     "crowdstrike"
    ],
-   "title_vendors": [
-    "crowdstrike"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [],
    "cvss": null,
@@ -103,15 +97,13 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:01:32.724575+00:00",
+   "published": "2026-11-25T09:34:41.106722+00:00",
    "summary": "",
    "region": "",
    "vendors": [
     "crowdstrike"
    ],
-   "title_vendors": [
-    "crowdstrike"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [
     "supply_chain"
@@ -125,7 +117,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:01:32.724563+00:00",
+   "published": "2026-11-25T09:34:41.106712+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -145,7 +137,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:01:32.724550+00:00",
+   "published": "2026-11-25T09:34:41.106701+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -167,7 +159,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:01:32.724537+00:00",
+   "published": "2026-11-25T09:34:41.106689+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -187,7 +179,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:01:32.724522+00:00",
+   "published": "2026-11-25T09:34:41.106676+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -209,7 +201,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:01:32.724494+00:00",
+   "published": "2026-11-25T09:34:41.106636+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -223,6 +215,63 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "cbf383c5a42e1074"
+  },
+  {
+   "title": "Anthropic wants to catch rogue AI activity without retaining your data",
+   "url": "https://www.helpnetsecurity.com/2026/11/25/anthropic-enterprise-frontier-safeguards-public-beta/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-25T09:20:14+00:00",
+   "summary": "Anthropic has launched a public beta of Enterprise Frontier Safeguards (EFS), enabling organizations to detect potentially harmful AI activity across multiple interactions while maintaining zero data retention (ZDR). The capability uses automated safety systems to analyze conversations stored in customer-controlled cloud environments and flag suspicious behavior for security teams to investigate. “With EFS, customers can keep sensitive data in their own environments, protected with their own encryption keys, while still preserving the specialized safety mechanisms … More → The post Anthropic…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T09:35:59.955849+00:00",
+   "id": "d503225d5fa3cd28"
+  },
+  {
+   "title": "Hackers Exploit Unpatched Flaw in Defunct Idunno AntiCsrf Library",
+   "url": "https://www.securityweek.com/hackers-exploit-unpatched-flaw-in-defunct-idunno-anticsrf-library/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-11-25T09:05:13+00:00",
+   "summary": "Attackers can exploit CVE-2026-131914 to achieve remote code execution via a single web request containing specially crafted data. The post Hackers Exploit Unpatched Flaw in Defunct Idunno AntiCsrf Library appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-131914"
+   ],
+   "tags": [
+    "breach",
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T09:35:59.955849+00:00",
+   "id": "45c257ac25c83e05"
+  },
+  {
+   "title": "Microsoft confirms authentication issues after November updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-25T09:02:57+00:00",
+   "summary": "Microsoft has confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T09:35:59.955849+00:00",
+   "id": "00f16364aca5121d"
   },
   {
    "title": "Kryssord og spill",
@@ -277,6 +326,24 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "a846ec2672340383"
+  },
+  {
+   "title": "Police disrupt 57 illegal IPTV services and trace €26 million in crypto",
+   "url": "https://www.helpnetsecurity.com/2026/11/25/illegal-iptv-disrupted-europol-crypto/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-25T08:59:36+00:00",
+   "summary": "A crackdown involving police from 11 countries has disrupted 57 illegal IPTV services and identified 321 pirate websites that draw more than 7.3 million visits a year. Europol coordinated the five-day operation in Seville, Spain, where investigators worked with the cryptocurrency industry and traced more than €26 million in crypto. So far, no arrests have been announced, and analysis of the transactions is still ongoing. Big profits behind cheap subscriptions For a few euros a … More → The post Police disrupt 57 illegal IPTV services and trace €26 million in crypto appeared first on Help Net…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "crypto"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T09:35:59.955849+00:00",
+   "id": "7a838ed8ae47bc48"
   },
   {
    "title": "Palo Alto Networks Patches Fragnesia Flaw Used to Root Firewalls",
@@ -1134,9 +1201,7 @@
    "vendors": [
     "checkpoint"
    ],
-   "title_vendors": [
-    "checkpoint"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [],
    "cvss": null,
@@ -1317,9 +1382,7 @@
    "vendors": [
     "checkpoint"
    ],
-   "title_vendors": [
-    "checkpoint"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [
     "breach"
@@ -1339,9 +1402,7 @@
    "vendors": [
     "checkpoint"
    ],
-   "title_vendors": [
-    "checkpoint"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [
     "eu"
@@ -2111,9 +2172,7 @@
    "vendors": [
     "f5"
    ],
-   "title_vendors": [
-    "f5"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [],
    "cvss": null,
@@ -2239,9 +2298,7 @@
    "vendors": [
     "checkpoint"
    ],
-   "title_vendors": [
-    "checkpoint"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [
     "ai_security"
@@ -2261,9 +2318,7 @@
    "vendors": [
     "checkpoint"
    ],
-   "title_vendors": [
-    "checkpoint"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [],
    "cvss": null,
@@ -3056,9 +3111,7 @@
    "vendors": [
     "f5"
    ],
-   "title_vendors": [
-    "f5"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [
     "ai_security"
@@ -3207,9 +3260,7 @@
    "vendors": [
     "tenable"
    ],
-   "title_vendors": [
-    "tenable"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [
     "severe"
@@ -3947,7 +3998,6 @@
     "f5"
    ],
    "title_vendors": [
-    "checkpoint",
     "f5"
    ],
    "cves": [
@@ -4139,9 +4189,7 @@
    "vendors": [
     "checkpoint"
    ],
-   "title_vendors": [
-    "checkpoint"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [
     "ai_security"
@@ -4161,9 +4209,7 @@
    "vendors": [
     "checkpoint"
    ],
-   "title_vendors": [
-    "checkpoint"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [
     "ai_security"
@@ -4576,8 +4622,7 @@
     "tenable"
    ],
    "title_vendors": [
-    "f5",
-    "tenable"
+    "f5"
    ],
    "cves": [
     "CVE-2026-123007"
@@ -4847,9 +4892,7 @@
    "vendors": [
     "f5"
    ],
-   "title_vendors": [
-    "f5"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [],
    "cvss": null,
@@ -5162,9 +5205,7 @@
    "vendors": [
     "checkpoint"
    ],
-   "title_vendors": [
-    "checkpoint"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [],
    "cvss": null,
@@ -5200,9 +5241,7 @@
    "vendors": [
     "checkpoint"
    ],
-   "title_vendors": [
-    "checkpoint"
-   ],
+   "title_vendors": [],
    "cves": [],
    "tags": [
     "breach"
