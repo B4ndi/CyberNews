@@ -25,6 +25,7 @@ Repository secrets:
 | `CLOUDFLARE_ACCOUNT_ID` | yes | Pages deploy |
 | `NVD_API_KEY` | no | Faster NVD lookups (free at nvd.nist.gov) |
 | `FINNHUB_API_KEY` | no | Earnings dates on the Signals tab (free at finnhub.io) |
+| `GH_DISPATCH_TOKEN` | no | Enables the page's Refresh button. A fine-grained GitHub token for this repo with **Actions: Read and write**; the workflow copies it to Cloudflare as a Pages secret |
 
 ## Tuning
 

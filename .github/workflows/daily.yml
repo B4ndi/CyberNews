@@ -51,6 +51,15 @@ jobs:
             git push
           fi
 
+      - name: Give the Refresh button its GitHub token
+        env:
+          GH_DISPATCH_TOKEN: ${{ secrets.GH_DISPATCH_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$GH_DISPATCH_TOKEN" ]; then echo "GH_DISPATCH_TOKEN not set; Refresh button disabled"; exit 0; fi
+          printf '%s' "$GH_DISPATCH_TOKEN" | npx --yes wrangler@3 pages secret put GH_DISPATCH_TOKEN --project-name=blaude
+
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
