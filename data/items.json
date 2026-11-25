@@ -21,7 +21,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-25T11:11:08.455820+00:00",
+   "published": "2026-11-25T11:13:11.515885+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -39,7 +39,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-25T11:11:08.455804+00:00",
+   "published": "2026-11-25T11:13:11.515875+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -57,7 +57,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-25T11:11:08.455787+00:00",
+   "published": "2026-11-25T11:13:11.515862+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -75,7 +75,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/adversaries-turn-vulnerability-ecosystem-against-defenders/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:11:07.761180+00:00",
+   "published": "2026-11-25T11:13:11.385409+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -93,7 +93,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-november-2026/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:11:07.761163+00:00",
+   "published": "2026-11-25T11:13:11.385397+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -113,7 +113,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:11:07.761145+00:00",
+   "published": "2026-11-25T11:13:11.385385+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -133,7 +133,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:11:07.761127+00:00",
+   "published": "2026-11-25T11:13:11.385372+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -151,7 +151,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:11:07.761109+00:00",
+   "published": "2026-11-25T11:13:11.385361+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -171,7 +171,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:11:07.761085+00:00",
+   "published": "2026-11-25T11:13:11.385348+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -191,7 +191,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:11:07.761051+00:00",
+   "published": "2026-11-25T11:13:11.385336+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -213,7 +213,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:11:07.761031+00:00",
+   "published": "2026-11-25T11:13:11.385323+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -233,7 +233,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:11:07.761008+00:00",
+   "published": "2026-11-25T11:13:11.385307+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -255,7 +255,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:11:07.760965+00:00",
+   "published": "2026-11-25T11:13:11.385268+00:00",
    "summary": "",
    "region": "",
    "vendors": [
