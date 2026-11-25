@@ -38,7 +38,8 @@ def card(c: Cluster, cfg: Config, now: datetime) -> dict:
         "title": p.title,
         "url": p.url,
         "source": p.source,
-        "also": [{"source": i.source, "url": i.url} for i in sorted(others, key=lambda i: i.source)][:6],
+        "also": list({i.source: {"source": i.source, "url": i.url}
+                      for i in sorted(others, key=lambda i: i.source) if i.source != p.source}.values())[:6],
         "coverage": c.coverage,
         "summary": p.summary,
         "kind": p.kind,
