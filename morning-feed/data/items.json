@@ -17,65 +17,11 @@
    "id": "57a9de6dd6412718"
   },
   {
-   "title": "Kryssord og spill",
-   "url": "https://www.digi.no/hjernetrim",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-25T08:51:53.206111+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "706081277ccfad0f"
-  },
-  {
-   "title": "Dagens Lunch",
-   "url": "https://www.tu.no/tegneserier/lunch",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-25T08:51:53.206100+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "de8a78ffc471816c"
-  },
-  {
-   "title": "Dagens Dunce",
-   "url": "https://www.digi.no/tegneserier/dunce",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-25T08:51:53.206087+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "a846ec2672340383"
-  },
-  {
    "title": "How Adversaries Are Turning the Vulnerability Ecosystem Against Defenders",
    "url": "https://www.crowdstrike.com/en-us/blog/adversaries-turn-vulnerability-ecosystem-against-defenders/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T08:51:52.669461+00:00",
+   "published": "2026-11-25T09:01:32.724623+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -95,7 +41,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-november-2026/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T08:51:52.669441+00:00",
+   "published": "2026-11-25T09:01:32.724611+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -117,7 +63,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T08:51:52.669421+00:00",
+   "published": "2026-11-25T09:01:32.724599+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -137,7 +83,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T08:51:52.669400+00:00",
+   "published": "2026-11-25T09:01:32.724587+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -157,7 +103,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T08:51:52.669383+00:00",
+   "published": "2026-11-25T09:01:32.724575+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -179,7 +125,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T08:51:52.669364+00:00",
+   "published": "2026-11-25T09:01:32.724563+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -199,7 +145,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T08:51:52.669345+00:00",
+   "published": "2026-11-25T09:01:32.724550+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -221,7 +167,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T08:51:52.669324+00:00",
+   "published": "2026-11-25T09:01:32.724537+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -241,7 +187,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T08:51:52.669300+00:00",
+   "published": "2026-11-25T09:01:32.724522+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -263,7 +209,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T08:51:52.669254+00:00",
+   "published": "2026-11-25T09:01:32.724494+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -277,6 +223,60 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "cbf383c5a42e1074"
+  },
+  {
+   "title": "Kryssord og spill",
+   "url": "https://www.digi.no/hjernetrim",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-25T09:01:32.649521+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "706081277ccfad0f"
+  },
+  {
+   "title": "Dagens Lunch",
+   "url": "https://www.tu.no/tegneserier/lunch",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-25T09:01:32.649510+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "de8a78ffc471816c"
+  },
+  {
+   "title": "Dagens Dunce",
+   "url": "https://www.digi.no/tegneserier/dunce",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-25T09:01:32.649497+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "a846ec2672340383"
   },
   {
    "title": "Palo Alto Networks Patches Fragnesia Flaw Used to Root Firewalls",
