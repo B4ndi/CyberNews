@@ -21,7 +21,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-25T09:56:32.968204+00:00",
+   "published": "2026-11-25T10:00:41.495149+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -39,7 +39,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-25T09:56:32.968191+00:00",
+   "published": "2026-11-25T10:00:41.495141+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -57,7 +57,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-25T09:56:32.968175+00:00",
+   "published": "2026-11-25T10:00:41.495131+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -75,7 +75,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/adversaries-turn-vulnerability-ecosystem-against-defenders/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:56:32.560233+00:00",
+   "published": "2026-11-25T10:00:40.574282+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -93,7 +93,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-november-2026/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:56:32.560217+00:00",
+   "published": "2026-11-25T10:00:40.574273+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -113,7 +113,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:56:32.560202+00:00",
+   "published": "2026-11-25T10:00:40.574264+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -133,7 +133,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:56:32.560186+00:00",
+   "published": "2026-11-25T10:00:40.574254+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -151,7 +151,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:56:32.560171+00:00",
+   "published": "2026-11-25T10:00:40.574245+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -171,7 +171,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:56:32.560155+00:00",
+   "published": "2026-11-25T10:00:40.574235+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -191,7 +191,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:56:32.560137+00:00",
+   "published": "2026-11-25T10:00:40.574226+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -213,7 +213,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:56:32.560119+00:00",
+   "published": "2026-11-25T10:00:40.574215+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -233,7 +233,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:56:32.560097+00:00",
+   "published": "2026-11-25T10:00:40.574203+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -255,7 +255,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T09:56:32.560023+00:00",
+   "published": "2026-11-25T10:00:40.574161+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -635,6 +635,22 @@
    "id": "ac570a1cc15bc308"
   },
   {
+   "title": "Black Friday Phishing Surges 13-Fold in November",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORlhGc3pkNXpSTmxheU41ZldyZG50TW0wQjU0VFNMNS1ZN1lVMXVIcHZVSmdwZVZCQUtyaXNrU2Fiei1lTk1Kd21JRzZGcW1aX19uM1BsNVFxV2p1endmalNBSFpHVFk1blVuMmtMSTJYZnNoazcwOVFZQWttbE5NWUh6dzNrOGc?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-25T03:13:29+00:00",
+   "summary": "Black Friday Phishing Surges 13-Fold in November Wisevoter",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "ee61e7c855a0dca1"
+  },
+  {
    "title": "Three LLM inflection points in twelve months",
    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
    "source": "Simon Willison",
@@ -846,6 +862,26 @@
    "id": "5f76ac4f7ca9daa3"
   },
   {
+   "title": "Darktrace detects more than 1,200% rise in Black Friday phishing ahead of holiday shopping weekend",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQd0xZckNmUW5JcEFqaXFmUktyRUlKUUtRTXBZOWtraklrTFVwYzVaRTFnZ0sybkdiUGNDb0tJbFF5UlJQVTBVQmUzeG80M3U5RXNDbGpzNEdqYTJUT0JtVXhQellFX1RyMVNqN0Z4aUc0aS1razgta1dfeE1BZjRjZXdGMXZTOGlGQ3lCVUNQRnVBMVZyeXBFRzFXR2NkeEUxbHpiRVlva1pTRGlOckJ6QnRZZmk1ZE9jN1diNTJicjRHMzQyVTlpM20wNjJEaFBsNFNka2hrUjU5R3BhY2kyMzFQRkw4cnFUUl9yQm5DeURfSmhPVWZ6bl9YZnVSS1XSAYQCQVVfeXFMUDJiOERiblN6eWYtXzdFUFBRVmVpbk80U0h5dlI2cWFXS0FoQVhhNDdlblBWNEtTemV1YTJrMnVWcXVTeEJpREdaS19ndEF6emdtWXRTYldHbXQ0elUya0wwTzllVUdNVFNRdGN3dHNPdG1KSmdEQzdrcmVfSThUNUM0YWozcUk5bVhtNWFwc1B3OVdEU25vRHFmSkdZZzBWNkdnbkFjbkZXWkRDQ05qWXZGQy15dl9selhRUWVMUnh0UmU5Q2l3SFJ1YnVkaVlhXzlPMHIzd2lOa2ZrQUVNQzhfS2R0SHpneEx2V0ZJUndkWWViLVZManJvSzlPZXh1WVFVZUw?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-24T18:11:35+00:00",
+   "summary": "Darktrace detects more than 1,200% rise in Black Friday phishing ahead of holiday shopping weekend The Manila Times",
+   "region": "",
+   "vendors": [
+    "darktrace"
+   ],
+   "title_vendors": [
+    "darktrace"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "d62a9ebfa5d0d283"
+  },
+  {
    "title": "Novartis CEO says AI will shave four years off drug development, not cure all disease",
    "url": "https://the-decoder.com/novartis-ceo-says-ai-will-shave-four-years-off-drug-development-not-cure-all-disease/",
    "source": "The Decoder",
@@ -880,6 +916,38 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "07d721ca5d816478"
+  },
+  {
+   "title": "Johnson Outdoors to Release Fiscal 2026 Fourth Quarter Results on December 11, 2026",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQN3RROU5ZZlhiREEwUXRGai1NaXBoWTdEMUV6N2xHVm9xWGJmVHhkOU1lcTA3MGxDeFY5Y2xodGZKUUlfS19oUmxHQ1BvaFI5dzdIeU5VR1J3TnlrUFA2TC1QY0E4bEtyN3dPOGpocjFwWXhfUU1wOGlnN3Zucy05WkZiN2F2LXBLZlhDT296Ti1EWl9iSFl0dXhISjZ6S05OVHVSTFgySVBrcGRHS1J5cnMwdUJUbnRBM09VN0NMX2plQ05tR1VYUW9ydEJoVnlwU040SFB3R0g2S0FqWnJkbkhacUs0SmlSYTlWY2JBRDBmUdIB8gFBVV95cUxQN3RROU5ZZlhiREEwUXRGai1NaXBoWTdEMUV6N2xHVm9xWGJmVHhkOU1lcTA3MGxDeFY5Y2xodGZKUUlfS19oUmxHQ1BvaFI5dzdIeU5VR1J3TnlrUFA2TC1QY0E4bEtyN3dPOGpocjFwWXhfUU1wOGlnN3Zucy05WkZiN2F2LXBLZlhDT296Ti1EWl9iSFl0dXhISjZ6S05OVHVSTFgySVBrcGRHS1J5cnMwdUJUbnRBM09VN0NMX2plQ05tR1VYUW9ydEJoVnlwU040SFB3R0g2S0FqWnJkbkhacUs0SmlSYTlWY2JBRDBmUQ?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-24T17:51:02+00:00",
+   "summary": "Johnson Outdoors to Release Fiscal 2026 Fourth Quarter Results on December 11, 2026 The Manila Times",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "bd4077c13bd3ae3a"
+  },
+  {
+   "title": "Canadian Investment Regulatory Organization Trading Halt - TUD",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTFRJemNPTzBGRnpPbU1Va29aV1hvdHNQTWE1M0hjMmc0VUQ1RXZrUGh1T0dRNjM4RkNBZ2NDbDJNTDNNeWJ0YWJGU3hOVzROZ3MzMWctZDVQSl8zYVVqNDVXMk9rSTd6QVIzMFpSbWlVcjl4b3JyOUJmNG5yYTZhOXgwUWRRT2treml6TlZtRlUyLXBobjdwTVYtOEVIM24tTk9XVEtfMFJqWlNCQVhJUWNDb1JfZWxmOF9IRVJoandpVThfNWMyTWtRQkRrakNKNm1GN9IB1AFBVV95cUxNTFRJemNPTzBGRnpPbU1Va29aV1hvdHNQTWE1M0hjMmc0VUQ1RXZrUGh1T0dRNjM4RkNBZ2NDbDJNTDNNeWJ0YWJGU3hOVzROZ3MzMWctZDVQSl8zYVVqNDVXMk9rSTd6QVIzMFpSbWlVcjl4b3JyOUJmNG5yYTZhOXgwUWRRT2treml6TlZtRlUyLXBobjdwTVYtOEVIM24tTk9XVEtfMFJqWlNCQVhJUWNDb1JfZWxmOF9IRVJoandpVThfNWMyTWtRQkRrakNKNm1GNw?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-24T17:50:52+00:00",
+   "summary": "Canadian Investment Regulatory Organization Trading Halt - TUD The Manila Times",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "2cb1b83e6e45afc9"
   },
   {
    "title": "Radware discloses breach exposing customer cloud access keys",
@@ -1835,6 +1903,22 @@
    "id": "15b8b568346dad03"
   },
   {
+   "title": "Securing the AI Era",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zaVZocTJEQmVGVmgtbUZRYXJ2VEt5S0JpRWgwV1Q0NFNiR2xELVpLdUNDaHJJWGpOQjhPU0Q4NXJ3cnpDbkFjWmZDYUR0X2MxUm1ibmRJQQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-24T10:11:58+00:00",
+   "summary": "Securing the AI Era Tech Observer Magazine",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "16435a09ba299245"
+  },
+  {
    "title": "– Nå kommer superintelligensen",
    "url": "https://www.digi.no/kunstig-intelligens/ki-loste-matematikkens-hellige-gral-na-kommer-superintelligensen/7187911",
    "source": "digi.no",
@@ -1867,6 +1951,26 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "06ddd1a6880766e0"
+  },
+  {
+   "title": "Trend Micro (TMICY) Stock Price, Chart & Analysis",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tczctVlBtOG1WSXgyV1o3OWlBZmRUSlZyUXBGUjlSV0NXUWFYcFkxWklBYnpGYl9fSGgxcl9OQXg2Z3JsVktNckpRZUFtT2NMSXJvNDVn?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-24T07:53:31+00:00",
+   "summary": "Trend Micro (TMICY) Stock Price, Chart & Analysis www.debelegger.nl",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "c219ad993cc99485"
   },
   {
    "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
@@ -2287,6 +2391,22 @@
    "id": "ca38829e73128713"
   },
   {
+   "title": "Factbox-From Symantec to Zscaler, the biggest cybersecurity acquisitions",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EN3pleXladzdDbzhQQWEtWTRiNl9YLVVYa3cyZEdxYVphQ2l1VW5ZcExLWkh6RXZ1YjlfS2hCZTVZUnhwYm0xNllsR0NSWTJwb0VQbXJRU09tRGsycEJ2cG9FSzg3Q2x1V0E?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-23T17:19:09+00:00",
+   "summary": "Factbox-From Symantec to Zscaler, the biggest cybersecurity acquisitions Sacramento Bee",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "bed5255c9b45ce1b"
+  },
+  {
    "title": "A more tailored Google Search that’s uniquely yours",
    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
    "source": "Google AI Blog",
@@ -2515,6 +2635,50 @@
    "id": "759d50b40080dffe"
   },
   {
+   "title": "Agentic AI Security Market Is Going to Boom |• Palantir Technologies • Darktrace • CrowdStrike",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTjlVdWpGSEhTMWRHZzczUlJ6N21ieG9VR1hJWTJ4a3FmZm85dVhiUGJ4UGxudEhUTF9RbTV6NkZGYkJhWHJ4TEJyaVhsRjFOQ2ctRDdCSy05Ql83TF9MLTdMVnl4WFBVZHZzSmVGd2xLUkhGeFpFUUI4bzM1NXZzdkc5SmNsTmtFZk9XWDJ3QjdYZw?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-23T12:26:59+00:00",
+   "summary": "Agentic AI Security Market Is Going to Boom |• Palantir Technologies • Darktrace • CrowdStrike openPR.com",
+   "region": "",
+   "vendors": [
+    "crowdstrike",
+    "darktrace"
+   ],
+   "title_vendors": [
+    "crowdstrike",
+    "darktrace"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "413d36113e16488a"
+  },
+  {
+   "title": "Cyber risk at scale: How TrendAI™ is closing the gap on AI-driven threats",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR2NCc05Ea2NTMUhOMGZDN003V05CT2xfbkxxT2dSOVUtV1hQOEs3dDdMMUQwZ0xKci1sSkxhQXpTUlBrakFacHZhYUxQN1VGOGZYZmtPM2JLVUtjcTgzYkZpTml2TE1kNWNfRmMzbldYR211Y052UUlabFN1Uzh2Y2hoOGs0OXRjYTRHcGxIYkU0dlZwcUpQTlR0QkxWQ05ObXlTT3ZfTll6NmhuY0lHX0FXVGhBeW9rcXlHdENHSFI?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-23T12:20:36+00:00",
+   "summary": "Cyber risk at scale: How TrendAI™ is closing the gap on AI-driven threats Arabian Business",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "52478163fa17288d"
+  },
+  {
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
    "source": "CISA Advisories",
@@ -2575,6 +2739,26 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "ec74917988ec9587"
+  },
+  {
+   "title": "Trend Micro Reports Stronger Enterprise Growth in Q3 2026",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd1JWVlYxVGlyYk1hMVRaQTZFNll6OURPQzlGNDhkaVZpeUF1UjN0N2xJVVZCMHNrUVg3d18xbTY1TGdLNVNaUGJqbk9kSVF6Y3JDTHZoTlpPZjFBNGQ4eHVLLUVjUGd4azNEa1BGNjdtUVlaQkpUYXk4bUtPWEV0REdIa0xmNTk1NFR4MHBWcjdpMUNtX1RJeXRWVQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-23T11:53:37+00:00",
+   "summary": "Trend Micro Reports Stronger Enterprise Growth in Q3 2026 SMEStreet",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "d08af76f0afd7ede"
   },
   {
    "title": "Utfører cyberangrep i enorm skala",
@@ -2815,6 +2999,42 @@
    "id": "9b4a55165bbd72c3"
   },
   {
+   "title": "Why Zscaler Stock Is Back In Focus As Cybersecurity Deal Talk Heats Up",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUkh4cGN5OFNwOFZfYXBGUjJfcW9lMGt1TTBBYk9BZUxZRUp2Y3pKTUJNdnpraWpVNFNmYzRRLXFSOUgwblRvYmJocVVKX1dray1JSTh5X2twQUt5Ni15dEt5MmtORGFDdHZiVURkXzdtem1ONVNPSG1qNG9zMTdveU5tcFVMZXVXUmdYVGFqc0NmZE94UmRBWWlkTGhMWm9LRnE5dHRPOEdvNmNnYkk4SGhpbi1zNUh2V2ctUEVfaHJIUWNiRG1VT25rSk41UFHSAdQBQVVfeXFMTm1jVVEyN1FZMkxTYzY4ZHJ6TlRfVDZ0U1hrOG5qc0xkUmJWOXQ3Uk16WGFrMmdhZ3ZzOGVaWnp2REJDWExLdkxDLTNDQk1LczVIWndGRXF5Q0tfYkpHeDBXWUE1X2dJVUdxLUxqdEM2N1BrRE5kbXNrM0xxcld6UGdZTlVaRHNqUkVUYklSLXRNNnFxcERpTUNVelVhQmhPZ1VxeVpOZkhVQmJfd01tUDB3RjZGOEs2UmZrLS1WeWNhOEI2Q0t5Qmg4VUxlaGpuaWZCdmE?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-22T10:10:18+00:00",
+   "summary": "Why Zscaler Stock Is Back In Focus As Cybersecurity Deal Talk Heats Up Simply Wall St",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "61b88f4558df7261"
+  },
+  {
+   "title": "Trend Micro Incorporated (4704/JPY) Stock Price Prediction for 2026, 2030-2040",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWNGtBOW9NWDl6bkFCWEU1MzBXa1hxWGNWSGNmcW5vZFR5d2tFaWczMjB3YUNWUlZoOWlHZ3J4VWlLUXNqYzVzRGxaRHlzeVVvbktUdUZNcnFaQzAzeEFFNFRldVg?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-22T08:00:00+00:00",
+   "summary": "Trend Micro Incorporated (4704/JPY) Stock Price Prediction for 2026, 2030-2040 Traders Union",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "11f6bcaeea0d1892"
+  },
+  {
    "title": "Så mange nye jobber vil kunstig intelligens skape",
    "url": "https://www.digi.no/kunstig-intelligens/analysebyra-sa-mange-nye-jobber-vil-kunstig-intelligens-skape/7184884",
    "source": "digi.no",
@@ -2831,6 +3051,22 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "9ae11b0796d3b8e7"
+  },
+  {
+   "title": "Websites Can Run AI on Your Computer Without Your Knowledge",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xMTU2ZnB4V3dUOXBSRkxXWmlHd3Y4aGpUbzdFeXA0TU5MQVVSSXpDX2h4d2NISjFnOGJIN1VTUG5MVzJTVkVONFE2VHRlakI2Zm5WS3FjOGU?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-22T06:31:00+00:00",
+   "summary": "Websites Can Run AI on Your Computer Without Your Knowledge Israel Defense",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "ba379543e9823f90"
   },
   {
    "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
@@ -2918,6 +3154,42 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "0ceef4b235ec12c3"
+  },
+  {
+   "title": "Trend Micro Incorporated (4704/JPY) Earnings Date, Reports and Estimates",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xQnRZdURYb1FTdkRQZmFwbU9tOElmRk1idDBLZzg3Y0ZGWVlYbko0ZGVic2pjZUxTcXhhMWc0VGR2SGNacFB1bzR6Z1dKUTFFa2Z1QjBWLXA5d3VodDhZ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-21T23:28:05+00:00",
+   "summary": "Trend Micro Incorporated (4704/JPY) Earnings Date, Reports and Estimates Traders Union",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "9a0614376ea99a1d"
+  },
+  {
+   "title": "Top 10 Best Email Security Platforms In 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xWmVZekVtT2x5ODdzb0pNSU8tRkY0RFZpcTgwc05TY2U5bTRQTnFxdGp0WjdNa2hwOW40a1g3a2IxWFAzNEtXek9ybThoRWotUkFXQ1l6eXUzRUhFOUFfTThRQ3VaWlcycHBV?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-21T14:50:00+00:00",
+   "summary": "Top 10 Best Email Security Platforms In 2026 Nubia Magazine!",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "0e2a8c36446fefc4"
   },
   {
    "title": "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats",
@@ -3103,6 +3375,26 @@
    "id": "93138fbb4db250e2"
   },
   {
+   "title": "Trend Micro Stock Price Forecast. Should You Buy TMICY?",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE02c2x2WGJvSEJxUzYxQURaN19iaXZTbC1jOFhMdlU3ZkZMc3hSZWk3VDk0MEx6UG42V2dWOUtQc05ZeXptaGt4U2hR?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-20T23:22:54+00:00",
+   "summary": "Trend Micro Stock Price Forecast. Should You Buy TMICY? StockInvest.us",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "2927152fd32452b3"
+  },
+  {
    "title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
    "source": "Dark Reading",
@@ -3266,6 +3558,26 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "9e188d65b5accd0c"
+  },
+  {
+   "title": "Trend Micro Black Friday deals 2026: Save up to 30%",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBicHFlUzc3c2Z6cXU4Y1VyS2VxNzZ1WHVRYWZUYkJpcjlTN3BnOWtDT2RLY0s3YkdicksxazNYNVpMc1VyVXdjTHdnTUJFSlBnQWQ3RWg3QzRFZ1c4TGRkdVZTUFMyVTRlcTlQck5yc08xelVnbFUtYVNHa3hLUDQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-20T15:51:08+00:00",
+   "summary": "Trend Micro Black Friday deals 2026: Save up to 30% Cybernews",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "d90158c33311b8e5"
   },
   {
    "title": "Bygger «pustende datasenter» for en halv billion i Tydal",
@@ -4430,6 +4742,26 @@
    "id": "5b1166109180c8e7"
   },
   {
+   "title": "Trend Micro rises 5.72% in Thursday's session",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ1ZaMzdXRWt5cHpkdmZSNVNLOW1hWm5HbE1BY0RnVFZmU2FEZjN0aE43X09Hb0o5dWgtLUo4M2Zpblc1Nkc5WjhrYWdXZEpDWFFOd1VvQmdMMDZJUXlHZzNHN0Q0MzRBa0xmeW1lZmo3aEo1ZDdYX1dLc2Q2VU5ZT3l3?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-19T10:17:20+00:00",
+   "summary": "Trend Micro rises 5.72% in Thursday's session Global Banking & Finance Review",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "1f3e70d9ff4f9b41"
+  },
+  {
    "title": "Hackers Breach N-able Cloud Server, Disrupting Email Security Management Across 3 Regions",
    "url": "https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html",
    "source": "The Hacker News",
@@ -4552,6 +4884,38 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "6687f7be62c34e4a"
+  },
+  {
+   "title": "11 Business Email Compromise (BEC) Protection Tools: The 2026 Buyer’s Verdict Guide",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzWmw1R3J3Wi04cjZuWUJnWEdycXJRdllmb0hSNEM1cm55WW9YeTVTM0dnSjhKQTFxQXZZLTc3aG12eXcwVE1WVGx1YmxIcWUtVHBlTXF4a0VrdFhiNk1j0gFkQVVfeXFMT204RDZjeGllMmJwZ3dRbDFKZG1ZdlpCMU5FaXBMa24zSkd6UG83UFNhMlU2c2R1dmJiMDB1SkltSkF4ZmhaZnRVSzdpcTVRQ0gtNFdCTW9IYjlVbkpIV2VrRWtIaA?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-19T07:27:45+00:00",
+   "summary": "11 Business Email Compromise (BEC) Protection Tools: The 2026 Buyer’s Verdict Guide GBHackers News",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "f26165524fb3cd52"
+  },
+  {
+   "title": "11 Anti-Phishing Solutions: The 2026 Buyer’s Verdict Guide",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FV1ZHc2RQdFVDSG9Bc1M1d2FQUkNwaGxnUXV3WTBBdEN5Q2s4dElZc3VXd3FmdHZtZjI0akN6SGhyUi1oX1pQbmJ4bmY5ejVQdllvMDhwNGVXZWNQcFHSAWNBVV95cUxQMnBTcW8wNllPY3RIZW9kU2ZtWTJ6X2kyczU3dEFiNXhwSXFScE1xTE1uT1h3TTY4dVdqQU5ndVVyNHJTR2hXYk5DNmVfaDZmYmJ5bVlJUTNFV0VMd0xTWFgzY1U?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-19T07:20:50+00:00",
+   "summary": "11 Anti-Phishing Solutions: The 2026 Buyer’s Verdict Guide GBHackers News",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "ed8f6eb723d11c9e"
   },
   {
    "title": "Sikkerhetsoppdateringer kan trolig forklare omfattende IT-problemer",
@@ -4782,6 +5146,26 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "fd1897fc7619b29c"
+  },
+  {
+   "title": "Microsoft Perception, Agentic Insiders and the Role of Behavioral Security",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNanRRbVpCalhvU3NUZ0FVdlBwZmdLLUE3RnBLb3BvdUk2SjQ5Tm9CdGxobFBnelRZUWxLamdMSFhhN0Y2d0l1VjdaYVp5eUFtcWpzSXJzb3p5OUhTMTJObGFEcG4xYVE3OU14VTJvX0pQT2FZeWtiZWplWloxcXBTbmp6SHJhS2tRemxySUF2YW1kUDVua1psNnhEMDNTVXB3ZE9SQVJVUQ?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-18T22:59:12+00:00",
+   "summary": "Microsoft Perception, Agentic Insiders and the Role of Behavioral Security Darktrace",
+   "region": "",
+   "vendors": [
+    "darktrace"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "97e967ae2786f7cf"
   },
   {
    "title": "Russia's Cold Relic APT Turns One Cloud Breach Into Another",
@@ -5325,6 +5709,28 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "c1e483966541abb6"
+  },
+  {
+   "title": "AI in Cybersecurity Market Is Going to Boom |• CrowdStrike • Palo Alto Networks • Darktrace",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVVF4RjhJMldjR2JGbjdKbHhseVlwT1B1aXROcHFjbnBnd090R3gydkhQUkdxbXhjNm5BcFRMUno5eTVZNXhLQnFfdVZ6MjBvSVNHU2FCMkhOZmpNZ2xDQ2hJckI4R1VBYU9ZRkVjMXlFQ3pvY2xhNV9OWmE4dldCUFo4R25DUlV0ZmwxcUt2b0NMTF9IYnc?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-18T12:33:58+00:00",
+   "summary": "AI in Cybersecurity Market Is Going to Boom |• CrowdStrike • Palo Alto Networks • Darktrace openPR.com",
+   "region": "",
+   "vendors": [
+    "crowdstrike",
+    "darktrace"
+   ],
+   "title_vendors": [
+    "crowdstrike",
+    "darktrace"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T10:01:05.678294+00:00",
+   "id": "0f0098b456759baa"
   },
   {
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
