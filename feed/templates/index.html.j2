@@ -1,0 +1,329 @@
+{% macro story(c, compact=false) %}
+<article class="card tier{{ c.tier }}" data-seen="{{ c.first_seen }}" data-kinds="{{ c.kinds|join(' ') }}">
+  <div class="card-head">
+    <span class="new-dot" title="New since your last visit"></span>
+    <a class="title" href="{{ c.url }}" target="_blank" rel="noopener">{{ c.title }}</a>
+  </div>
+  <div class="meta">
+    <span class="src">{{ c.source }}</span>
+    {% if c.coverage > 1 %}<span class="cov" title="{% for a in c.also %}{{ a.source }}{% if not loop.last %}, {% endif %}{% endfor %}">+{{ c.coverage - 1 }} source{{ 's' if c.coverage > 2 }}</span>{% endif %}
+    <span class="dim">{{ c.when }}</span>
+    {% if c.kev %}<span class="badge kev">KEV</span>{% endif %}
+    {% if c.cvss %}<span class="badge {{ 'crit' if c.cvss >= 9 else 'high' }}">CVSS {{ c.cvss }}</span>{% endif %}
+    {% for v in c.vendors %}<span class="badge vendor">{{ v }}</span>{% endfor %}
+    {% for t in c.tags %}<span class="badge tag">{{ t }}</span>{% endfor %}
+    {% for cve in c.cves %}<span class="badge cve">{{ cve }}</span>{% endfor %}
+    {% if c.more_cves %}<span class="dim">+{{ c.more_cves }} CVEs</span>{% endif %}
+  </div>
+  {% if c.summary and not compact %}<p class="summary">{{ c.summary }}</p>{% endif %}
+  {% if c.also and not compact %}
+  <div class="also">Also: {% for a in c.also %}<a href="{{ a.url }}" target="_blank" rel="noopener">{{ a.source }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</div>
+  {% endif %}
+</article>
+{% endmacro %}
+{% macro pct(v) %}{% if v is none %}<span class="dim">–</span>{% else %}<span class="{{ 'up' if v > 0 else ('down' if v < 0 else '') }}">{{ '%+.1f'|format(v) }}%</span>{% endif %}{% endmacro %}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morning Feed</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --surface-2: #f0f2f5; --border: #e2e5ea;
+  --text: #16191d; --text-2: #4f5866; --text-3: #7b8594;
+  --accent: #2f5bd3; --accent-soft: #e6ecfb;
+  --red: #c62828; --red-soft: #fdecec; --amber: #b26a00; --amber-soft: #fdf3e2;
+  --green: #1b7f45; --violet: #6b3fc4; --violet-soft: #efe9fb;
+  --shadow: 0 1px 2px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1216; --surface: #171b21; --surface-2: #1e232b; --border: #2a313b;
+    --text: #e8ebef; --text-2: #aab3bf; --text-3: #7d8794;
+    --accent: #7c9cf5; --accent-soft: #1f2a45;
+    --red: #f2726f; --red-soft: #3a1d1f; --amber: #f0b050; --amber-soft: #3a2c15;
+    --green: #4cc47f; --violet: #b49af0; --violet-soft: #2a2140;
+    --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1216; --surface: #171b21; --surface-2: #1e232b; --border: #2a313b;
+  --text: #e8ebef; --text-2: #aab3bf; --text-3: #7d8794;
+  --accent: #7c9cf5; --accent-soft: #1f2a45;
+  --red: #f2726f; --red-soft: #3a1d1f; --amber: #f0b050; --amber-soft: #3a2c15;
+  --green: #4cc47f; --violet: #b49af0; --violet-soft: #2a2140;
+  --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+header.top { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 5; }
+.brand { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 14px 0 6px; flex-wrap: wrap; }
+.brand h1 { font-size: 18px; margin: 0; letter-spacing: -.01em; }
+.brand .sub { color: var(--text-3); font-size: 13px; }
+.brand .newcount { color: var(--accent); font-weight: 600; }
+nav.tabs { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 0 16px; }
+nav.tabs::-webkit-scrollbar { display: none; }
+nav.tabs button { flex: none; background: none; border: 0; border-bottom: 2px solid transparent; color: var(--text-2);
+  font: inherit; font-size: 14px; padding: 8px 10px 9px; cursor: pointer; white-space: nowrap; }
+nav.tabs button[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); font-weight: 600; }
+nav.tabs .sep { flex: none; width: 1px; background: var(--border); margin: 8px 6px; }
+nav.tabs .alert { display: inline-block; min-width: 18px; padding: 0 5px; margin-left: 4px; border-radius: 9px;
+  background: var(--red); color: #fff; font-size: 11px; line-height: 18px; text-align: center; font-weight: 600; }
+main { padding: 18px 0 48px; }
+.panel { display: none; } .panel.active { display: block; }
+section { margin-bottom: 28px; }
+h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--text-2); margin: 0 0 10px;
+  display: flex; align-items: center; gap: 8px; }
+h2 .count { color: var(--text-3); font-weight: 500; }
+h2.act { color: var(--red); }
+.empty { color: var(--text-3); font-size: 14px; padding: 12px 14px; background: var(--surface); border: 1px dashed var(--border); border-radius: 10px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--border);
+  border-radius: 10px; padding: 11px 14px 12px; margin-bottom: 8px; box-shadow: var(--shadow); }
+.card.tier1 { border-left-color: var(--red); }
+.card.tier2 { border-left-color: var(--amber); }
+.card.tier3 { border-left-color: var(--border); }
+.card-head { display: flex; gap: 8px; align-items: baseline; }
+.title { color: var(--text); font-weight: 600; font-size: 15.5px; line-height: 1.35; overflow-wrap: anywhere; }
+.new-dot { display: none; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); transform: translateY(-2px); }
+.card.is-new .new-dot { display: inline-block; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin-top: 5px; font-size: 12.5px; color: var(--text-2); }
+.meta .src { font-weight: 600; }
+.cov { color: var(--accent); font-weight: 600; cursor: help; }
+.dim { color: var(--text-3); }
+.badge { font-size: 11.5px; padding: 1px 7px; border-radius: 6px; background: var(--surface-2); color: var(--text-2); white-space: nowrap; }
+.badge.kev, .badge.crit { background: var(--red-soft); color: var(--red); font-weight: 600; }
+.badge.high { background: var(--amber-soft); color: var(--amber); font-weight: 600; }
+.badge.vendor { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.badge.cve { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; }
+.summary { margin: 7px 0 0; color: var(--text-2); font-size: 14px;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.also { margin-top: 6px; font-size: 12.5px; color: var(--text-3); }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+@media (max-width: 760px) { .grid2 { grid-template-columns: 1fr; } }
+.strip { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin-bottom: 22px; }
+.strip::-webkit-scrollbar { display: none; }
+.tick { flex: none; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; font-size: 13px; }
+.tick b { margin-right: 6px; }
+.up { color: var(--green); } .down { color: var(--red); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.chip { border: 1px solid var(--border); background: var(--surface); color: var(--text-2); border-radius: 16px;
+  padding: 3px 11px; font: inherit; font-size: 13px; cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; margin-bottom: 18px; }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+th, td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--border); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+th { font-size: 11.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--text-3); font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+td .nm { color: var(--text-3); margin-left: 6px; font-size: 12.5px; }
+.rangebar { display: inline-block; width: 60px; height: 6px; background: var(--surface-2); border-radius: 3px; position: relative; vertical-align: middle; }
+.rangebar i { position: absolute; top: -2px; width: 4px; height: 10px; border-radius: 2px; background: var(--accent); }
+.flag { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; margin-bottom: 8px; }
+.flag-head { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+.flag-head b { font-size: 15px; }
+.flag ul { margin: 6px 0 0; padding-left: 18px; font-size: 14px; }
+.flag li { margin: 2px 0; }
+.lbl { font-size: 11.5px; font-weight: 600; color: var(--violet); background: var(--violet-soft); border-radius: 6px; padding: 1px 7px; margin-right: 6px; }
+.note { font-size: 13px; color: var(--text-3); margin: 0 0 14px; }
+footer { border-top: 1px solid var(--border); padding: 16px 0 40px; color: var(--text-3); font-size: 12.5px; }
+footer details summary { cursor: pointer; }
+footer ul { columns: 2; padding-left: 18px; } @media (max-width: 600px) { footer ul { columns: 1; } }
+.ok { color: var(--green); } .fail { color: var(--red); }
+.themebtn { background: none; border: 1px solid var(--border); color: var(--text-2); border-radius: 6px; font: inherit; font-size: 12px; padding: 2px 8px; cursor: pointer; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <h1>Morning Feed</h1>
+      <span class="sub"><span class="newcount" id="newcount"></span> {{ generated }} <button class="themebtn" id="themebtn" type="button">Theme</button></span>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="today">Today{% if act_now %}<span class="alert">{{ act_now|length }}</span>{% endif %}</button>
+      <button role="tab" data-tab="ai">AI</button>
+      <button role="tab" data-tab="signals">Signals</button>
+      <span class="sep"></span>
+      {% for v in vendors %}
+      <button role="tab" data-tab="v-{{ v.slug }}">{{ v.name }}{% if v.alerts %}<span class="alert">{{ v.alerts }}</span>{% endif %}</button>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- TODAY -->
+  <div class="panel" id="today">
+    {% if strip %}
+    <div class="strip">
+      {% for q in strip %}<div class="tick"><b>{{ q.symbol }}</b>{{ pct(q.chg_1d) }}</div>{% endfor %}
+    </div>
+    {% endif %}
+
+    <section>
+      <h2 class="act">Act now <span class="count">{{ act_now|length }}</span></h2>
+      {% for c in act_now %}{{ story(c) }}{% else %}<div class="empty">Nothing urgent for your vendors in the last 72 hours.</div>{% endfor %}
+    </section>
+
+    <section>
+      <h2>Your vendors <span class="count">{{ your_vendors|length }}</span></h2>
+      {% for c in your_vendors %}{{ story(c) }}{% else %}<div class="empty">No new vendor advisories or news today.</div>{% endfor %}
+    </section>
+
+    <section>
+      <h2>Industry <span class="count">{{ industry|length }}</span></h2>
+      {% for c in industry %}{{ story(c) }}{% else %}<div class="empty">No major industry stories today.</div>{% endfor %}
+    </section>
+
+    {% if kev %}
+    <section>
+      <h2>New in CISA KEV <span class="count">{{ kev|length }}</span></h2>
+      {% for c in kev %}{{ story(c, compact=true) }}{% endfor %}
+    </section>
+    {% endif %}
+  </div>
+
+  <!-- AI -->
+  <div class="panel" id="ai">
+    <p class="note">Last 7 days, ranked by relevance.</p>
+    <div class="grid2">
+      <section>
+        <h2>AI security <span class="count">{{ ai_security|length }}</span></h2>
+        {% for c in ai_security %}{{ story(c) }}{% else %}<div class="empty">Nothing this week.</div>{% endfor %}
+      </section>
+      <section>
+        <h2>AI industry <span class="count">{{ ai_industry|length }}</span></h2>
+        {% for c in ai_industry %}{{ story(c) }}{% else %}<div class="empty">Nothing this week.</div>{% endfor %}
+      </section>
+    </div>
+  </div>
+
+  <!-- SIGNALS -->
+  <div class="panel" id="signals">
+    <p class="note">For information only, not financial advice. News on this page is usually already priced in by the time you read it. Use flags as leads to research, especially upcoming catalysts.</p>
+    <section>
+      <h2>Flags <span class="count">{{ flagged|length }}</span></h2>
+      {% for q in flagged %}
+      <div class="flag">
+        <div class="flag-head"><b>{{ q.symbol }}</b><span class="dim">{{ q.name }}</span>{{ pct(q.chg_1d) }}
+          {% if q.unusual %}<span class="lbl">Unusual move</span>{% endif %}
+          {% if q.earnings %}<span class="lbl">Earnings {{ q.earnings }}</span>{% endif %}</div>
+        {% if q.flags %}<ul>{% for f in q.flags %}<li><span class="lbl">{{ f.label }}</span><a href="{{ f.url }}" target="_blank" rel="noopener">{{ f.title }}</a></li>{% endfor %}</ul>{% endif %}
+      </div>
+      {% else %}<div class="empty">No news-linked or unusual moves on the watchlist.</div>{% endfor %}
+    </section>
+
+    {% for group, qs in quote_groups.items() %}
+    <section>
+      <h2>{{ group }}</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Ticker</th><th>Price</th><th>1D</th><th>1W</th><th>1M</th><th>52w range</th><th>Earnings</th></tr></thead>
+        <tbody>
+        {% for q in qs %}
+        <tr>
+          <td><b>{{ q.symbol }}</b><span class="nm">{{ q.name }}</span></td>
+          {% if q.price is none %}<td colspan="6" class="dim">unavailable{% if q.error %} ({{ q.error }}){% endif %}</td>
+          {% else %}
+          <td>{{ '{:,.2f}'.format(q.price) }} <span class="dim">{{ q.currency }}</span></td>
+          <td>{{ pct(q.chg_1d) }}</td><td>{{ pct(q.chg_1w) }}</td><td>{{ pct(q.chg_1m) }}</td>
+          <td>{% if q.range_pos is not none %}<span class="rangebar" title="{{ q.range_pos }}% of 52-week range"><i style="left: calc({{ q.range_pos }}% - 2px)"></i></span>{% endif %}</td>
+          <td>{{ q.earnings or '' }}</td>
+          {% endif %}
+        </tr>
+        {% endfor %}
+        </tbody>
+      </table></div>
+    </section>
+    {% endfor %}
+
+    {% if crypto %}
+    <section>
+      <h2>Crypto security <span class="count">{{ crypto|length }}</span></h2>
+      {% for c in crypto %}{{ story(c, compact=true) }}{% endfor %}
+    </section>
+    {% endif %}
+  </div>
+
+  <!-- VENDORS -->
+  {% for v in vendors %}
+  <div class="panel vendor-panel" id="v-{{ v.slug }}">
+    <div class="chips">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">All <span class="dim">{{ v['items']|length }}</span></button>
+      {% for k in v.kinds %}<button class="chip" type="button" data-filter="{{ k }}" aria-pressed="false">{{ kind_labels[k] }}</button>{% endfor %}
+    </div>
+    {% for c in v['items'] %}{{ story(c) }}{% else %}<div class="empty">Nothing about {{ v.name }} in the last 30 days.</div>{% endfor %}
+  </div>
+  {% endfor %}
+
+</main>
+<footer>
+  <div class="wrap">
+    <details>
+      <summary>Sources: {{ status|length - status_failed }} OK{% if status_failed %}, <span class="fail">{{ status_failed }} failed</span>{% endif %}</summary>
+      <ul>
+      {% for s in status %}<li><span class="{{ 'ok' if s.ok else 'fail' }}">{{ '✓' if s.ok else '✗' }}</span> {{ s.name }} <span class="dim">{{ s.count }}{% if s.error %} — {{ s.error }}{% endif %}</span></li>{% endfor %}
+      </ul>
+    </details>
+  </div>
+</footer>
+<script>
+(function () {
+  var store = {
+    get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  };
+  // Theme
+  var root = document.documentElement, saved = store.get("theme");
+  if (saved) root.setAttribute("data-theme", saved);
+  document.getElementById("themebtn").addEventListener("click", function () {
+    var dark = root.getAttribute("data-theme") ? root.getAttribute("data-theme") === "dark"
+      : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var next = dark ? "light" : "dark";
+    root.setAttribute("data-theme", next); store.set("theme", next);
+  });
+  // Tabs
+  var buttons = document.querySelectorAll("nav.tabs button");
+  function show(id) {
+    if (!document.getElementById(id)) id = "today";
+    buttons.forEach(function (b) { b.setAttribute("aria-selected", b.dataset.tab === id ? "true" : "false"); });
+    document.querySelectorAll(".panel").forEach(function (p) { p.classList.toggle("active", p.id === id); });
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener("click", function () { history.replaceState(null, "", "#" + b.dataset.tab); show(b.dataset.tab); window.scrollTo(0, 0); });
+  });
+  show(location.hash.slice(1) || "today");
+  window.scrollTo(0, 0);  // the hash would otherwise scroll the panel under the sticky header
+  // Vendor filters
+  document.querySelectorAll(".vendor-panel").forEach(function (panel) {
+    panel.querySelectorAll(".chip").forEach(function (chip) {
+      chip.addEventListener("click", function () {
+        var f = chip.dataset.filter;
+        panel.querySelectorAll(".chip").forEach(function (c) { c.setAttribute("aria-pressed", c === chip ? "true" : "false"); });
+        panel.querySelectorAll(".card").forEach(function (card) {
+          card.style.display = f === "all" || card.dataset.kinds.split(" ").indexOf(f) >= 0 ? "" : "none";
+        });
+      });
+    });
+  });
+  // New since last visit
+  // Timestamps are ISO-8601 UTC strings in the same format, so string comparison orders them.
+  var last = store.get("lastVisit");
+  if (last) {
+    document.querySelectorAll(".card").forEach(function (card) {
+      if (card.dataset.seen && card.dataset.seen > last) card.classList.add("is-new");
+    });
+    var n = document.querySelectorAll("#today .card.is-new").length;
+    if (n) document.getElementById("newcount").textContent = n + " new ·";
+  }
+  setTimeout(function () { store.set("lastVisit", "{{ generated_iso }}"); }, 4000);
+})();
+</script>
+</body>
+</html>

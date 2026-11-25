@@ -1,0 +1,54 @@
+# Vendors you track. Aliases are matched case-sensitively as whole words.
+# kev: the vendorProject name(s) CISA uses in the KEV catalog.
+# cpe_vendor: the CPE vendor name NVD uses (for CVE lookups).
+# products: leave empty to track all products; add names later to narrow CVE results.
+vendors:
+  - slug: trendai
+    name: TrendAI
+    aliases: [TrendAI, Trend Micro, Apex One, Vision One, Deep Security, Cloud One, OfficeScan]
+    kev: [Trend Micro]
+    cpe_vendor: trendmicro
+    ticker: "4704.T"
+    products: []
+  - slug: crowdstrike
+    name: CrowdStrike
+    aliases: [CrowdStrike, Crowdstrike, Falcon sensor, CrowdStrike Falcon]
+    kev: [CrowdStrike]
+    cpe_vendor: crowdstrike
+    ticker: CRWD
+    products: []
+  - slug: darktrace
+    name: Darktrace
+    aliases: [Darktrace]
+    kev: [Darktrace]
+    cpe_vendor: darktrace
+    ticker: null  # private since 2024 (Thoma Bravo)
+    products: []
+  - slug: checkpoint
+    name: Check Point
+    aliases: [Check Point, CheckPoint, Check Point Software, Quantum Security Gateway, Harmony Endpoint, CloudGuard]
+    kev: [Check Point]
+    cpe_vendor: checkpoint
+    ticker: CHKP
+    products: []
+  - slug: tenable
+    name: Tenable
+    aliases: [Tenable, Nessus]
+    kev: [Tenable]
+    cpe_vendor: tenable
+    ticker: TENB
+    products: []
+  - slug: splunk
+    name: Splunk
+    aliases: [Splunk]
+    kev: [Splunk]
+    cpe_vendor: splunk
+    ticker: CSCO  # owned by Cisco
+    products: []
+  - slug: f5
+    name: F5
+    aliases: [F5, F5 Networks, BIG-IP, BIG-IQ, NGINX, Nginx]
+    kev: [F5]
+    cpe_vendor: f5
+    ticker: FFIV
+    products: []

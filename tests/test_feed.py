@@ -1,0 +1,114 @@
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import pytest
+
+from feed.__main__ import load_offline, main
+from feed.cluster import cluster_items
+from feed.config import Config
+from feed.markets import Quote, stats_from_closes
+from feed.match import Matcher
+from feed.models import Item
+from feed.score import classify
+from feed.sources.kev import parse_kev
+from feed.sources.rss import parse_feed
+
+FIX = Path(__file__).parent / "fixtures"
+
+
+@pytest.fixture(scope="module")
+def cfg():
+    return Config.load()
+
+
+@pytest.fixture(scope="module")
+def matcher(cfg):
+    return Matcher(cfg)
+
+
+@pytest.fixture(scope="module")
+def stories(cfg, matcher):
+    items, _, _ = load_offline(FIX, cfg, matcher)
+    clusters = [classify(c, cfg.settings) for c in cluster_items(items, {})]
+    return {c.primary.title: c for c in clusters}
+
+
+def find(stories, prefix):
+    return next(c for t, c in stories.items() if t.startswith(prefix))
+
+
+def now_iso(hours_ago=0):
+    return (datetime.now(timezone.utc) - timedelta(hours=hours_ago)).isoformat()
+
+
+def test_vendor_matching_is_case_sensitive_whole_word(matcher):
+    assert matcher.vendors_in("F5 patches BIG-IP") == ["f5"]
+    assert matcher.vendors_in("press f5 to refresh") == []
+    assert matcher.vendors_in("We went to a check point") == []
+    assert matcher.vendors_in("Trend Micro and Splunk") == ["trendai", "splunk"]
+
+
+def test_kev_for_vendor_is_act_now_and_merges_news(stories):
+    c = find(stories, "KEV: F5")
+    assert c.tier == 1 and "act_now" in c.sections
+    assert c.coverage == 3  # KEV + 2 outlets merged via the CVE
+
+
+def test_vendor_news_with_critical_flaws_is_tier1(stories):
+    assert find(stories, "Trend Micro Apex One").tier == 1
+
+
+def test_medium_vendor_advisory_is_tier2(stories):
+    c = find(stories, "Tenable Nessus")
+    assert c.tier == 2 and "your_vendors" in c.sections
+
+
+def test_industry_needs_coverage_or_nordic(stories):
+    assert "industry" in find(stories, "Microsoft").sections
+    assert "industry" in find(stories, "Major Norwegian").sections
+    assert "industry" in find(stories, "EU").sections  # regulation, 2 sources
+    assert not find(stories, "Some minor blog").sections
+
+
+def test_ai_split(stories):
+    assert "ai_security" in find(stories, "Prompt injection").sections
+    assert "ai_industry" in find(stories, "Anthropic releases").sections
+
+
+def test_crypto_breach_goes_to_signals(stories):
+    assert "crypto" in find(stories, "Crypto exchange").sections
+
+
+def test_parse_rss(matcher):
+    rss = f"""<?xml version="1.0"?><rss version="2.0"><channel><title>t</title>
+    <item><title>CrowdStrike &amp; F5 news</title><link>https://x/1</link><description>&lt;p&gt;CVE-2026-1234 critical&lt;/p&gt;</description>
+    <pubDate>{datetime.now(timezone.utc).strftime('%a, %d %b %Y %H:%M:%S +0000')}</pubDate></item>
+    <item><title>Old</title><link>https://x/2</link><pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate></item>
+    </channel></rss>"""
+    items = parse_feed(rss, {"name": "T", "kind": "news"})
+    assert len(items) == 1 and items[0].summary == "CVE-2026-1234 critical"
+    tagged = matcher.tag(items[0])
+    assert tagged.title_vendors == ["crowdstrike", "f5"] and tagged.cves == ["CVE-2026-1234"]
+
+
+def test_parse_kev(cfg):
+    today = datetime.now(timezone.utc).date().isoformat()
+    data = {"vulnerabilities": [
+        {"cveID": "CVE-2026-1", "vendorProject": "Check Point", "product": "Quantum", "vulnerabilityName": "x", "dateAdded": today},
+        {"cveID": "CVE-2026-2", "vendorProject": "Ivanti", "product": "EPMM", "vulnerabilityName": "y", "dateAdded": today},
+        {"cveID": "CVE-2010-3", "vendorProject": "F5", "product": "old", "vulnerabilityName": "z", "dateAdded": "2010-01-01"},
+    ]}
+    items = parse_kev(data, cfg.vendors, 30)
+    assert [i.vendors for i in items] == [["checkpoint"], []]
+
+
+def test_quote_stats():
+    q = stats_from_closes(Quote("X", "X", "G"), [100.0] * 30 + [101.0, 110.0])
+    assert q.chg_1d == pytest.approx(8.91, 0.01) and q.unusual and q.range_pos == 100
+
+
+def test_offline_build_renders(tmp_path):
+    assert main(["--offline", str(FIX), "--out", str(tmp_path), "--data", str(tmp_path / "d.json")]) == 0
+    html = (tmp_path / "index.html").read_text()
+    for s in ("Act now", "Industry", "AI security", "Signals", "Darktrace", "CRWD"):
+        assert s in html

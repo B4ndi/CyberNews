@@ -1,0 +1,60 @@
+name: Build morning feed
+
+on:
+  schedule:
+    # 05:25 UTC = 06:25 Oslo in winter, 07:25 in summer. GitHub may start scheduled runs late.
+    - cron: "25 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, claude/sharp-hypatia-r16zlc]
+    paths-ignore: ["data/**", "*.md"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feed
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt pytest
+
+      - name: Test
+        run: python -m pytest -q
+
+      - name: Build feed
+        env:
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}          # optional, faster NVD lookups
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}  # optional, earnings dates
+        run: python -m feed
+
+      - name: Save history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/items.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update feed data"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          preCommands: npx wrangler pages project create blaude --production-branch=main || true
+          command: pages deploy site --project-name=blaude --branch=main --commit-dirty=true
