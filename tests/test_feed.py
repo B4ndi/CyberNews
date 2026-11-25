@@ -181,3 +181,11 @@ def test_google_news_titles_drop_publisher():
     <item><title>Trend Micro patches Apex One - SecurityWeek</title><link>https://n/1</link>
     <pubDate>{datetime.now(timezone.utc).strftime('%a, %d %b %Y %H:%M:%S +0000')}</pubDate></item></channel></rss>"""
     assert parse_feed(rss, {"name": "Google News: TrendAI"})[0].title == "Trend Micro patches Apex One"
+
+
+def test_build_json_written_for_refresh_button(tmp_path):
+    import json
+    main(["--offline", str(FIX), "--out", str(tmp_path), "--data", str(tmp_path / "d.json")])
+    built = json.loads((tmp_path / "build.json").read_text())["generated"]
+    assert built in (tmp_path / "index.html").read_text()
+    assert 'id="refreshbtn"' in (tmp_path / "index.html").read_text()

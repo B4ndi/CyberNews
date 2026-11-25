@@ -136,6 +136,7 @@ footer { border-top: 1px solid var(--border); padding: 16px 0 40px; color: var(-
 footer details summary { cursor: pointer; }
 footer ul { columns: 2; padding-left: 18px; } @media (max-width: 600px) { footer ul { columns: 1; } }
 .ok { color: var(--green); } .fail { color: var(--red); }
+.themebtn:disabled { opacity: .7; cursor: default; }
 .themebtn { background: none; border: 1px solid var(--border); color: var(--text-2); border-radius: 6px; font: inherit; font-size: 12px; padding: 2px 8px; cursor: pointer; }
 </style>
 </head>
@@ -144,7 +145,7 @@ footer ul { columns: 2; padding-left: 18px; } @media (max-width: 600px) { footer
   <div class="wrap">
     <div class="brand">
       <h1>Morning Feed</h1>
-      <span class="sub"><span class="newcount" id="newcount"></span> {{ generated }} <button class="themebtn" id="themebtn" type="button">Theme</button></span>
+      <span class="sub"><span class="newcount" id="newcount"></span> {{ generated }} <button class="themebtn" id="refreshbtn" type="button" title="Fetch the latest news now (about 1 minute)">Refresh</button> <button class="themebtn" id="themebtn" type="button">Theme</button></span>
     </div>
     <nav class="tabs" role="tablist">
       <button role="tab" data-tab="today">Today{% if act_now %}<span class="alert">{{ act_now|length }}</span>{% endif %}</button>
@@ -337,6 +338,30 @@ footer ul { columns: 2; padding-left: 18px; } @media (max-width: 600px) { footer
     if (n) document.getElementById("newcount").textContent = n + " new ·";
   }
   setTimeout(function () { store.set("lastVisit", "{{ generated_iso }}"); }, 4000);
+
+  // Refresh: ask the server to start a build, then reload when build.json changes.
+  var btn = document.getElementById("refreshbtn"), built = "{{ generated_iso }}";
+  function label(t) { btn.textContent = t; }
+  btn.addEventListener("click", function () {
+    btn.disabled = true; label("Starting…");
+    fetch("/api/refresh", { method: "POST", credentials: "same-origin" })
+      .then(function (r) { return r.json().catch(function () { return { ok: false, error: "HTTP " + r.status }; }); })
+      .then(function (res) {
+        if (!res.ok) { label("Refresh failed"); btn.title = res.error || ""; btn.disabled = false; return; }
+        var started = Date.now();
+        label("Refreshing…");
+        (function poll() {
+          var secs = Math.round((Date.now() - started) / 1000);
+          if (secs > 300) { label("Still running, check back"); btn.disabled = false; return; }
+          label("Refreshing… " + secs + "s");
+          fetch("build.json?t=" + Date.now(), { cache: "no-store", credentials: "same-origin" })
+            .then(function (r) { return r.json(); })
+            .then(function (b) { if (b.generated && b.generated !== built) location.reload(); else setTimeout(poll, 8000); })
+            .catch(function () { setTimeout(poll, 8000); });
+        })();
+      })
+      .catch(function () { label("Refresh failed"); btn.disabled = false; });
+  });
 })();
 </script>
 </body>

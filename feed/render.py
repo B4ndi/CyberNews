@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import json
+
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -113,4 +115,6 @@ def render(ctx: dict, out_dir: Path) -> Path:
     out_dir.mkdir(parents=True, exist_ok=True)
     out = out_dir / "index.html"
     out.write_text(env.get_template("index.html.j2").render(**ctx), encoding="utf-8")
+    # Polled by the Refresh button to detect when a new build is live.
+    (out_dir / "build.json").write_text(json.dumps({"generated": ctx["generated_iso"]}), encoding="utf-8")
     return out
