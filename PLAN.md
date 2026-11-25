@@ -60,18 +60,18 @@ Everything else is dropped. Duplicates (same story from 6 outlets) are merged in
 ## 3. Architecture
 
 ```
-GitHub Actions (cron, ~05:30 local)
+GitHub Actions (cron, ~07:30 Europe/Oslo)
    │
    ├─ fetch/      pull all sources (RSS, KEV JSON, NVD API, advisory pages)
    ├─ normalize   → common Item {title, url, source, date, vendors[], cves[], text}
    ├─ dedupe      cluster by CVE IDs + title similarity
    ├─ score       rules first; optional Claude pass for summary + relevance
    ├─ store       data/items.json (state + 30-day archive, committed to repo)
-   └─ render      static HTML → GitHub Pages
+   └─ render      static HTML → Cloudflare Pages
 ```
 
 - **Language:** Python (feedparser, httpx, jinja2)
-- **Hosting:** GitHub Pages (free; needs a public repo or paid plan for private Pages)
+- **Hosting:** Cloudflare Pages (free, private repo)
 - **Cost:** $0 without LLM; with Claude summaries ~a few cents/day using a small model
 - **No servers, no DB** — the repo is the database
 
@@ -122,15 +122,18 @@ data/items.json
 4. **Smart layer:** Claude summaries + relevance scoring, "why this matters to you" line, bull/bear take on flagged tickers.
 5. **Extras:** email/push digest for Tier 1, 👍/👎 feedback to tune scoring.
 
-## 7. Open questions
+## 7. Decisions
 
-1. **Which products do you actually run per vendor?** (e.g. F5 BIG-IP vs NGINX, Check Point Quantum gateways vs Harmony). This is the biggest lever for relevance — CVEs for products you don't run can drop a tier.
-2. **Where do you want to read it?** Web page (default), email, Slack/Teams, or phone push?
-3. **LLM summaries yes/no?** Needs an Anthropic API key as a GitHub secret.
-4. **Public or private repo?** Affects GitHub Pages (private Pages needs a paid plan; alternative: Cloudflare Pages).
-5. **Time zone / when do you read it?**
-6. **Any non-vendor topics you care about?** (e.g. ransomware in your sector, region-specific news, regulation like NIS2).
-7. **Signals tab scope:**
-   - Stocks/ETFs only, or crypto too?
-   - Which market/currency? Some of your vendors trade outside the US (Trend Micro on the Tokyo exchange).
-   - Any tickers to add or drop?
+| Topic | Decision |
+|-------|----------|
+| Delivery | Web page only |
+| Hosting | Cloudflare Pages, private repo; GitHub Actions builds and deploys via wrangler (needs a Cloudflare API token as a repo secret). Optional login via Cloudflare Access |
+| Schedule | Build ~07:30 Europe/Oslo (cron in UTC, adjusted for daylight saving time), read 08:00–09:00 |
+| Claude summaries | Decide later; the first version uses keyword rules only, with scoring built so an LLM pass can be added later |
+| Vendor products | All products for now; narrow later in `vendors.yaml` |
+| Industry topics | Ransomware & breaches, regulation (NIS2, EU AI Act, SEC), security market deals, **Nordic/EU weighting** |
+| Signals | Vendor + peer stocks, AI stocks, cyber/AI ETFs, crypto (BTC/ETH + exchange hacks) |
+
+**Sources added by these decisions**
+- Nordic/EU: NSM / NCSC-NO, CERT-SE, CFCS (DK), NCSC-FI, ENISA, digi.no, Computer Sweden, The Record's EU coverage
+- Crypto prices: CoinGecko free API; crypto security news from news feeds (keywords: exchange hack, drainer, bridge exploit)
