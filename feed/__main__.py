@@ -92,10 +92,10 @@ def main(argv: list[str] | None = None) -> int:
         score_dip(q)
 
     out = render(build_context(clusters, quotes, status, cfg), args.out)
-    failed = [s.name for s in status if not s.ok]
     print(f"{len(new)} fetched, {len(items)} stored, {len(clusters)} stories -> {out}")
-    if failed:
-        print(f"{len(failed)} sources failed: {', '.join(failed)}", file=sys.stderr)
+    for s in sorted(status, key=lambda s: (s.ok, s.name)):
+        mark = "OK  " if s.ok else "FAIL"
+        print(f"  {mark} {s.name}: {s.count}{' - ' + s.error if s.error else ''}", file=sys.stderr)
     return 0
 
 

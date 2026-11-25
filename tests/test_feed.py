@@ -154,3 +154,30 @@ def test_vendor_blog_posts_are_not_about_the_vendor(matcher):
     adv = Item(title="SVD-2026-1", url="https://x/svd", source="Splunk Advisories", kind="advisory", published=now_iso())
     matcher.tag(adv, {"name": "Splunk Advisories", "kind": "advisory", "vendor": "splunk"})
     assert adv.title_vendors == ["splunk"]
+
+
+def test_nvd_falls_back_when_key_is_rejected(monkeypatch, cfg):
+    import httpx
+    from feed.sources import nvd
+
+    calls = []
+
+    def handler(request):
+        calls.append(request.headers.get("apiKey"))
+        if request.headers.get("apiKey"):
+            return httpx.Response(404)
+        return httpx.Response(200, json={"vulnerabilities": []})
+
+    monkeypatch.setenv("NVD_API_KEY", "not-activated")
+    monkeypatch.setattr(nvd.time, "sleep", lambda s: None)
+    with httpx.Client(transport=httpx.MockTransport(handler)) as client:
+        items, status = nvd.fetch_nvd(client, cfg.vendors[:2], 7.0)
+    assert status.ok and "API key rejected (HTTP 404)" in status.error
+    assert calls == ["not-activated", None, None]
+
+
+def test_google_news_titles_drop_publisher():
+    rss = f"""<?xml version="1.0"?><rss version="2.0"><channel><title>t</title>
+    <item><title>Trend Micro patches Apex One - SecurityWeek</title><link>https://n/1</link>
+    <pubDate>{datetime.now(timezone.utc).strftime('%a, %d %b %Y %H:%M:%S +0000')}</pubDate></item></channel></rss>"""
+    assert parse_feed(rss, {"name": "Google News: TrendAI"})[0].title == "Trend Micro patches Apex One"

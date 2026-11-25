@@ -52,27 +52,33 @@ def parse_nvd(data: dict, vendor: dict, min_cvss: float) -> list[Item]:
 
 
 def fetch_nvd(client: httpx.Client, vendors: list[dict], min_cvss: float, days: int = 7) -> tuple[list[Item], SourceStatus]:
-    api_key = os.environ.get("NVD_API_KEY", "")
-    headers = {"User-Agent": USER_AGENT}
-    if api_key:
-        headers["apiKey"] = api_key
+    api_key = os.environ.get("NVD_API_KEY", "").strip()
     end = datetime.now(timezone.utc)
     start = end - timedelta(days=days)
     fmt = "%Y-%m-%dT%H:%M:%S.000"
-    items, errors = [], []
+    items, errors, notes = [], [], []
     for i, v in enumerate(vendors):
-        if i and not api_key:
-            time.sleep(6.5)  # public rate limit: 5 requests / 30 s
         params = {
             "virtualMatchString": f"cpe:2.3:*:{v['cpe_vendor']}",
             "pubStartDate": start.strftime(fmt),
             "pubEndDate": end.strftime(fmt),
         }
-        try:
-            r = client.get(NVD_URL, params=params, headers=headers, timeout=40)
-            r.raise_for_status()
-            items.extend(parse_nvd(r.json(), v, min_cvss))
-        except Exception as exc:
-            errors.append(f"{v['name']}: {type(exc).__name__}")
+        for attempt in range(2):
+            if (i or attempt) and not api_key:
+                time.sleep(6.5)  # public rate limit: 5 requests / 30 s
+            headers = {"User-Agent": USER_AGENT} | ({"apiKey": api_key} if api_key else {})
+            try:
+                r = client.get(NVD_URL, params=params, headers=headers, timeout=40)
+                if api_key and r.status_code in (401, 403, 404):
+                    # Key rejected (often: not activated yet). Fall back to the public rate limit.
+                    notes.append(f"API key rejected (HTTP {r.status_code}), using public access")
+                    api_key = ""
+                    continue
+                r.raise_for_status()
+                items.extend(parse_nvd(r.json(), v, min_cvss))
+            except Exception as exc:
+                code = getattr(getattr(exc, "response", None), "status_code", "")
+                errors.append(f"{v['name']}: {type(exc).__name__} {code}".strip())
+            break
     ok = len(errors) < len(vendors)
-    return items, SourceStatus("NVD", ok, len(items), "; ".join(errors)[:200])
+    return items, SourceStatus("NVD", ok, len(items), "; ".join(notes + errors)[:200])
