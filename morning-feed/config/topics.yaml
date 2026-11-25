@@ -1,0 +1,40 @@
+# Keyword lists. Matching is case-insensitive whole-word, except all-caps entries (SEC, EU, LLM) which are case-sensitive.
+settings:
+  retention_days: 30
+  today_window_hours: 36       # what counts as "today" on the home page
+  max_tier2: 10
+  max_industry: 5
+  min_coverage_for_industry: 3  # outlets covering the same story within 24h
+  nvd_min_cvss: 7.0
+  kev_lookback_days: 30         # first run only; afterwards new entries are picked up daily
+
+severity:
+  - actively exploited
+  - exploited in the wild
+  - under active exploitation
+  - zero-day
+  - 0-day
+  - emergency patch
+  - emergency directive
+  - critical vulnerability
+  - critical flaw
+  - critical flaws
+  - critical vulnerabilities
+  - critical bug
+  - critical bugs
+  - remote code execution
+  - authentication bypass
+  - mass exploitation
+  - KEV
+
+topics:
+  breach: [ransomware, extortion, data breach, breach, data leak, stolen data, hacked, cyberattack, cyber attack, hackers]
+  supply_chain: [supply chain, supply-chain, malicious package, malicious packages, backdoored, compromised update]
+  outage: [outage, faulty update, global outage, service disruption, BSOD, blue screen]
+  regulation: [NIS2, AI Act, DORA, Cyber Resilience Act, SEC, GDPR, regulator, regulation, legislation, executive order, fined, binding operational directive]
+  deal: [acquire, acquires, acquired, acquisition, merger, funding, funding round, Series A, Series B, Series C, Series D, IPO, to buy, takeover, valuation]
+  nordic: [Norway, Norwegian, Sweden, Swedish, Denmark, Danish, Finland, Finnish, Iceland, Icelandic, Nordic, Scandinavia, Scandinavian, Oslo, Stockholm, Copenhagen, Helsinki, NSM]
+  eu: [EU, European Union, Europe, European, ENISA, Germany, German, Netherlands, Dutch, France, French, Poland, Polish, Baltic, UK]
+  ai_security: [prompt injection, jailbreak, jailbreaks, LLM, LLMs, AI agent, AI agents, agentic, MCP, Model Context Protocol, deepfake, deepfakes, AI-powered, AI-generated, AI model, AI models, LangChain, Ollama, Hugging Face, AI security, model poisoning, data poisoning, AI assistant, Copilot, ChatGPT, Claude, Gemini]
+  ai_industry: [OpenAI, Anthropic, ChatGPT, Gemini, GPT-5, Llama, Mistral, Nvidia, generative AI, large language model, AI Act, frontier model, AI startup, DeepSeek, xAI, Grok]
+  crypto: [crypto, cryptocurrency, bitcoin, Bitcoin, ethereum, Ethereum, crypto exchange, DeFi, wallet drainer, drainer, bridge exploit, stablecoin, crypto heist]

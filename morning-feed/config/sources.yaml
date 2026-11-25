@@ -1,0 +1,41 @@
+# RSS/Atom feeds. Each run reports per-feed status in the page footer.
+# kind: news | advisory | research | ai
+# weight: how much to trust/boost this source (1.0 = normal)
+# vendor: set for a vendor's own feed (items are auto-tagged to that vendor)
+# region: nordic | eu (boosts industry news per your settings)
+# topic: ai_security | ai_industry (forces items into the AI tab)
+feeds:
+  # --- General security news ---
+  - {name: BleepingComputer, url: "https://www.bleepingcomputer.com/feed/", kind: news, weight: 1.2}
+  - {name: The Hacker News, url: "https://feeds.feedburner.com/TheHackersNews", kind: news, weight: 1.0}
+  - {name: SecurityWeek, url: "https://www.securityweek.com/feed/", kind: news, weight: 1.1}
+  - {name: The Record, url: "https://therecord.media/feed", kind: news, weight: 1.2}
+  - {name: Dark Reading, url: "https://www.darkreading.com/rss.xml", kind: news, weight: 1.0}
+  - {name: Krebs on Security, url: "https://krebsonsecurity.com/feed/", kind: news, weight: 1.2}
+  - {name: Help Net Security, url: "https://www.helpnetsecurity.com/feed/", kind: news, weight: 0.9}
+  - {name: CISA Advisories, url: "https://www.cisa.gov/cybersecurity-advisories/all.xml", kind: advisory, weight: 1.3}
+
+  # --- Nordic / EU ---
+  - {name: NCSC-FI, url: "https://www.kyberturvallisuuskeskus.fi/feed/rss/en", kind: news, region: nordic, weight: 1.2}
+  - {name: CERT-SE, url: "https://www.cert.se/feed.rss", kind: news, region: nordic, weight: 1.2}
+  - {name: digi.no, url: "https://www.digi.no/rss", kind: news, region: nordic, weight: 1.0}
+  - {name: ENISA, url: "https://www.enisa.europa.eu/media/news-items/news-wires/RSS", kind: news, region: eu, weight: 1.0}
+
+  # --- Vendor advisories and research ---
+  - {name: Splunk Advisories, url: "https://advisory.splunk.com/feed.xml", kind: advisory, vendor: splunk, weight: 1.5}
+  - {name: Tenable Advisories, url: "https://www.tenable.com/security/feed", kind: advisory, vendor: tenable, weight: 1.5}
+  - {name: Tenable Blog, url: "https://www.tenable.com/blog/feed", kind: research, vendor: tenable}
+  - {name: CrowdStrike Blog, url: "https://www.crowdstrike.com/blog/feed/", kind: research, vendor: crowdstrike}
+  - {name: Check Point Research, url: "https://research.checkpoint.com/feed/", kind: research, vendor: checkpoint}
+  - {name: Check Point Blog, url: "https://blog.checkpoint.com/feed/", kind: research, vendor: checkpoint}
+  - {name: Darktrace Blog, url: "https://darktrace.com/blog/rss.xml", kind: research, vendor: darktrace}
+  - {name: Trend Micro Research, url: "https://www.trendmicro.com/en_us/research.rss", kind: research, vendor: trendai}
+  - {name: F5 Labs, url: "https://www.f5.com/labs/rss-feeds/all.xml", kind: research, vendor: f5}
+
+  # --- AI ---
+  - {name: Simon Willison, url: "https://simonwillison.net/atom/everything/", kind: ai, topic: ai_industry, weight: 1.1}
+  - {name: The Decoder, url: "https://the-decoder.com/feed/", kind: ai, topic: ai_industry}
+  - {name: Hugging Face Blog, url: "https://huggingface.co/blog/feed.xml", kind: ai, topic: ai_industry}
+  - {name: OpenAI News, url: "https://openai.com/news/rss.xml", kind: ai, topic: ai_industry}
+  - {name: Google AI Blog, url: "https://blog.google/technology/ai/rss/", kind: ai, topic: ai_industry}
+  - {name: Embrace The Red, url: "https://embracethered.com/blog/index.xml", kind: ai, topic: ai_security, weight: 1.2}

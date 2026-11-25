@@ -1,0 +1,31 @@
+# Tickers for the Signals tab. Prices come from Yahoo Finance (Stooq as fallback for US stocks).
+# aliases: names used to link news items to the ticker. vendor: link to a vendor slug instead.
+tickers:
+  # Your vendors
+  - {symbol: CRWD, name: CrowdStrike, group: Vendors, vendor: crowdstrike}
+  - {symbol: CHKP, name: Check Point, group: Vendors, vendor: checkpoint}
+  - {symbol: TENB, name: Tenable, group: Vendors, vendor: tenable}
+  - {symbol: FFIV, name: F5, group: Vendors, vendor: f5}
+  - {symbol: "4704.T", name: Trend Micro, group: Vendors, vendor: trendai}
+  - {symbol: CSCO, name: Cisco (Splunk), group: Vendors, vendor: splunk, aliases: [Cisco]}
+  # Peers
+  - {symbol: PANW, name: Palo Alto Networks, group: Peers, aliases: [Palo Alto Networks, PAN-OS, GlobalProtect]}
+  - {symbol: FTNT, name: Fortinet, group: Peers, aliases: [Fortinet, FortiGate, FortiOS, FortiWeb]}
+  - {symbol: ZS, name: Zscaler, group: Peers, aliases: [Zscaler]}
+  - {symbol: S, name: SentinelOne, group: Peers, aliases: [SentinelOne]}
+  - {symbol: NET, name: Cloudflare, group: Peers, aliases: [Cloudflare]}
+  - {symbol: OKTA, name: Okta, group: Peers, aliases: [Okta]}
+  # AI
+  - {symbol: NVDA, name: Nvidia, group: AI, aliases: [Nvidia, NVIDIA]}
+  - {symbol: MSFT, name: Microsoft, group: AI, aliases: [Microsoft]}
+  - {symbol: GOOGL, name: Alphabet, group: AI, aliases: [Google, Alphabet]}
+  - {symbol: AMD, name: AMD, group: AI, aliases: [AMD]}
+  # ETFs
+  - {symbol: CIBR, name: First Trust Cybersecurity ETF, group: ETFs}
+  - {symbol: HACK, name: Amplify Cybersecurity ETF, group: ETFs}
+  - {symbol: BUG, name: Global X Cybersecurity ETF, group: ETFs}
+  - {symbol: AIQ, name: Global X AI & Technology ETF, group: ETFs}
+  - {symbol: BOTZ, name: Global X Robotics & AI ETF, group: ETFs}
+  # Crypto
+  - {symbol: BTC-USD, name: Bitcoin, group: Crypto, aliases: [Bitcoin, bitcoin, BTC]}
+  - {symbol: ETH-USD, name: Ethereum, group: Crypto, aliases: [Ethereum, ethereum, ETH]}
