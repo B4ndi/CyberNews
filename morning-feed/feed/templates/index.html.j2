@@ -209,6 +209,20 @@ footer ul { columns: 2; padding-left: 18px; } @media (max-width: 600px) { footer
   <div class="panel" id="signals">
     <p class="note">For information only, not financial advice. News on this page is usually already priced in by the time you read it. Use flags as leads to research, especially upcoming catalysts.</p>
     <section>
+      <h2>Dip watch <span class="count">{{ dips|length }}</span></h2>
+      <p class="note">Stocks that have pulled back below their 50-day average while the long-term trend is still intact, the classic "buy the dip" setup. Steady downtrends are left out. Check the news link before acting: a dip caused by a real problem may not bounce.</p>
+      {% for q in dips %}
+      <div class="flag">
+        <div class="flag-head"><b>{{ q.symbol }}</b><span class="dim">{{ q.name }}</span>
+          <span>{{ '{:,.2f}'.format(q.price) }} <span class="dim">{{ q.currency }}</span></span>{{ pct(q.chg_1d) }}
+          <span class="lbl">Score {{ q.dip_score|round|int }}</span></div>
+        <div class="meta">{% for r in q.dip_reasons %}<span class="badge">{{ r }}</span>{% endfor %}</div>
+        {% if q.flags %}<ul>{% for f in q.flags %}<li><span class="lbl">{{ f.label }}</span><a href="{{ f.url }}" target="_blank" rel="noopener">{{ f.title }}</a></li>{% endfor %}</ul>{% endif %}
+      </div>
+      {% else %}<div class="empty">No watchlist stock is in a pullback-in-uptrend setup today.</div>{% endfor %}
+    </section>
+
+    <section>
       <h2>Flags <span class="count">{{ flagged|length }}</span></h2>
       {% for q in flagged %}
       <div class="flag">

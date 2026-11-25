@@ -98,6 +98,7 @@ def build_context(clusters: list[Cluster], quotes, status, cfg: Config, now: dat
         "quote_groups": groups,
         "strip": [q for q in quotes if q.group in ("Vendors", "Crypto") and q.price is not None],
         "flagged": [q for q in quotes if q.flags or q.unusual],
+        "dips": sorted((q for q in quotes if q.dip_score > 0), key=lambda q: q.dip_score, reverse=True)[:8],
         "status": sorted(status, key=lambda st: (st.ok, st.name)),
         "status_failed": sum(1 for st in status if not st.ok),
     }

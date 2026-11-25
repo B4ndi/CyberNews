@@ -6,7 +6,7 @@ import pytest
 from feed.__main__ import load_offline, main
 from feed.cluster import cluster_items
 from feed.config import Config
-from feed.markets import Quote, stats_from_closes
+from feed.markets import Quote, rsi, score_dip, stats_from_closes
 from feed.match import Matcher
 from feed.models import Item
 from feed.score import classify
@@ -112,3 +112,45 @@ def test_offline_build_renders(tmp_path):
     html = (tmp_path / "index.html").read_text()
     for s in ("Act now", "Industry", "AI security", "Signals", "Darktrace", "CRWD"):
         assert s in html
+
+
+def test_rsi_extremes():
+    assert rsi([float(i) for i in range(1, 30)]) == 100.0
+    assert rsi([float(i) for i in range(30, 1, -1)]) == 0.0
+
+
+def _q(**kw):
+    q = Quote("X", "X", "G", chg_1d=0.5)
+    for k, v in kw.items():
+        setattr(q, k, v)
+    return q
+
+
+def test_dip_watch_picks_pullback_in_uptrend():
+    q = score_dip(_q(vs_50d=-10, vs_200d=2, rsi=27, off_high=20))
+    assert q.dip_score > 60 and any("oversold" in r for r in q.dip_reasons)
+
+
+@pytest.mark.parametrize("kw", [
+    dict(vs_50d=3, vs_200d=10, rsi=60, off_high=3),     # not a dip
+    dict(vs_50d=-15, vs_200d=-20, rsi=25, off_high=50),  # downtrend / falling knife
+    dict(vs_50d=-5, vs_200d=4, rsi=45, off_high=4),      # barely off the high
+])
+def test_dip_watch_excludes(kw):
+    assert score_dip(_q(**kw)).dip_score == 0
+
+
+def test_dip_section_renders(tmp_path):
+    main(["--offline", str(FIX), "--out", str(tmp_path), "--data", str(tmp_path / "d.json")])
+    html = (tmp_path / "index.html").read_text()
+    assert "Dip watch" in html and "oversold (RSI 28)" in html
+
+
+def test_vendor_blog_posts_are_not_about_the_vendor(matcher):
+    post = Item(title="Patch Tuesday: one zero-day", url="https://x/pt", source="CrowdStrike Blog",
+                kind="research", published=now_iso())
+    matcher.tag(post, {"name": "CrowdStrike Blog", "kind": "research", "vendor": "crowdstrike"})
+    assert post.vendors == ["crowdstrike"] and post.title_vendors == []
+    adv = Item(title="SVD-2026-1", url="https://x/svd", source="Splunk Advisories", kind="advisory", published=now_iso())
+    matcher.tag(adv, {"name": "Splunk Advisories", "kind": "advisory", "vendor": "splunk"})
+    assert adv.title_vendors == ["splunk"]

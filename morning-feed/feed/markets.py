@@ -32,6 +32,13 @@ class Quote:
     earnings: str = ""
     flags: list[dict] = field(default_factory=list)
     error: str = ""
+    # Dip watch
+    vs_50d: float | None = None   # % above/below 50-day average
+    vs_200d: float | None = None  # % above/below 200-day average
+    rsi: float | None = None      # 14-day RSI (below 30 = oversold)
+    off_high: float | None = None  # % below 52-week high
+    dip_score: float = 0.0
+    dip_reasons: list[str] = field(default_factory=list)
 
 
 def _pct(a: float, b: float) -> float | None:
@@ -54,6 +61,59 @@ def stats_from_closes(q: Quote, closes: list[float]) -> Quote:
     daily = [abs(_pct(closes[i], closes[i - 1]) or 0) for i in range(max(1, len(closes) - 21), len(closes) - 1)]
     avg = sum(daily) / len(daily) if daily else 0
     q.unusual = bool(avg and q.chg_1d is not None and abs(q.chg_1d) > 2 * avg and abs(q.chg_1d) >= 2)
+    if len(closes) >= 50:
+        q.vs_50d = _pct(last, sum(closes[-50:]) / 50)
+    if len(closes) >= 200:
+        q.vs_200d = _pct(last, sum(closes[-200:]) / 200)
+    q.rsi = rsi(closes)
+    q.off_high = round((1 - last / hi) * 100, 1) if hi else None
+    return q
+
+
+def rsi(closes: list[float], period: int = 14) -> float | None:
+    """Wilder's Relative Strength Index."""
+    if len(closes) <= period:
+        return None
+    deltas = [closes[i] - closes[i - 1] for i in range(1, len(closes))]
+    gain = sum(max(d, 0) for d in deltas[:period]) / period
+    loss = sum(max(-d, 0) for d in deltas[:period]) / period
+    for d in deltas[period:]:
+        gain = (gain * (period - 1) + max(d, 0)) / period
+        loss = (loss * (period - 1) + max(-d, 0)) / period
+    if loss == 0:
+        return 100.0
+    return round(100 - 100 / (1 + gain / loss), 1)
+
+
+def score_dip(q: Quote) -> Quote:
+    """Pullback-in-an-uptrend screen. Not a prediction: it lists setups worth researching.
+
+    Qualifies when the price is below its 50-day average, the long-term trend is intact
+    (no more than 5% below the 200-day average) and it is 8-45% off its 52-week high.
+    Deep falls below the 200-day average are excluded: those are downtrends, not dips.
+    """
+    q.dip_score, q.dip_reasons = 0.0, []
+    if None in (q.vs_50d, q.vs_200d, q.rsi, q.off_high):
+        return q
+    if q.vs_50d >= -2 or q.vs_200d < -5 or not 8 <= q.off_high <= 45:
+        return q
+    score = min(-q.vs_50d, 20) * 2  # deeper below the 50-day = more stretched
+    reasons = [f"{abs(q.vs_50d):.0f}% below 50-day avg", f"{q.off_high:.0f}% off 52w high"]
+    if q.vs_200d >= 0:
+        score += 15
+        reasons.append("still above 200-day avg (uptrend)")
+    else:
+        reasons.append("just under 200-day avg")
+    if q.rsi < 30:
+        score += 25
+        reasons.append(f"oversold (RSI {q.rsi:.0f})")
+    elif q.rsi < 40:
+        score += 10
+        reasons.append(f"weak momentum (RSI {q.rsi:.0f})")
+    if q.chg_1d is not None and q.chg_1d > 0:
+        score += 5
+        reasons.append("up today")
+    q.dip_score, q.dip_reasons = round(score, 1), reasons
     return q
 
 
