@@ -21,7 +21,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-25T11:02:21.747093+00:00",
+   "published": "2026-11-25T11:04:33.697008+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -39,7 +39,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-25T11:02:21.747082+00:00",
+   "published": "2026-11-25T11:04:33.696998+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -57,7 +57,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-25T11:02:21.747069+00:00",
+   "published": "2026-11-25T11:04:33.696988+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -75,7 +75,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/adversaries-turn-vulnerability-ecosystem-against-defenders/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:02:20.646145+00:00",
+   "published": "2026-11-25T11:04:33.549289+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -93,7 +93,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-november-2026/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:02:20.646133+00:00",
+   "published": "2026-11-25T11:04:33.549274+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -113,7 +113,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:02:20.646121+00:00",
+   "published": "2026-11-25T11:04:33.549260+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -133,7 +133,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:02:20.646108+00:00",
+   "published": "2026-11-25T11:04:33.549245+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -151,7 +151,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:02:20.646097+00:00",
+   "published": "2026-11-25T11:04:33.549231+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -171,7 +171,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:02:20.646085+00:00",
+   "published": "2026-11-25T11:04:33.549217+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -191,7 +191,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:02:20.646072+00:00",
+   "published": "2026-11-25T11:04:33.549203+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -213,7 +213,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:02:20.646059+00:00",
+   "published": "2026-11-25T11:04:33.549188+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -233,7 +233,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:02:20.646042+00:00",
+   "published": "2026-11-25T11:04:33.549170+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -255,7 +255,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-25T11:02:20.646005+00:00",
+   "published": "2026-11-25T11:04:33.549133+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -453,6 +453,22 @@
    "cvss": null,
    "first_seen": "2026-11-25T09:35:59.955849+00:00",
    "id": "7a838ed8ae47bc48"
+  },
+  {
+   "title": "Top 10: Data Centre Cybersecurity Companies",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUEZQNG9Ua19PTXF2Nmpqc2JlN0FBcFplaGZmQk1IQ09hTXMtdmpCS0lwQmYzcFRtQmk4U2pfNEVLX2dDSW91R1E0NklyRlVkUDdNVk0zeWYwaWtmZURsX2hPOWRTSkgzeHd4MU9GSGYwNVZidXZoVXFPWHdNMjFkRE1rZGFacFlfZjFHWA?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-25T08:38:50+00:00",
+   "summary": "Top 10: Data Centre Cybersecurity Companies Data Centre Magazine",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T11:04:42.420534+00:00",
+   "id": "f404a813732f53ff"
   },
   {
    "title": "Palo Alto Networks Patches Fragnesia Flaw Used to Root Firewalls",
@@ -2979,6 +2995,22 @@
    "id": "680b35173b971311"
   },
   {
+   "title": "12 Medical Device (IoMT) Security Solutions: The 2026 Buyer’s Verdict Guide",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BS0M1cjZ2TFRvbDVCMDhIa2I1LVE3NEd1T09Hck5xclg4TTJkdXc2SU1HRlN0Nk1WeTR6ekdTNUFFam9Nb3FoWlBQXzNrSGpPRjZoa18tVnRjaHJyUnfSAWNBVV95cUxOdVFoZHlOWm9FTzJmZW1US0J2YmwwQVhUclNDcjhLYkEyNFRaTzlFTGl0VXZmNDdRWUhCVXMwZFpkNUhMYUl2SF9INmJIZkcyQ1VqdExWaXVOaXprUkdhcnI5TWc?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-23T07:52:44+00:00",
+   "summary": "12 Medical Device (IoMT) Security Solutions: The 2026 Buyer’s Verdict Guide GBHackers News",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T11:04:42.420534+00:00",
+   "id": "2e88fa38eeda4275"
+  },
+  {
    "title": "Danmark innfører mobilforbud i grunnskolen",
    "url": "https://www.digi.no/telekom/danmark-innforer-mobilforbud-i-grunnskolen-henter-ki-erfaringer-fra-norge/7187327",
    "source": "digi.no",
@@ -3486,6 +3518,22 @@
    "id": "2927152fd32452b3"
   },
   {
+   "title": "AI-fueled cyberattacks drive claims surge at Japan insurers",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DbEhibDZfMEZlSm92U3JEMExOWk13WTlhUzgwSHp1VWpLSFVYRGpKUDFoZktIZ2xJVl83NTd6VG1Uam01VmlzSVBUTWFlSWdxWjh1R3g3Zw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-20T22:16:29+00:00",
+   "summary": "AI-fueled cyberattacks drive claims surge at Japan insurers Asia Insurance Post",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T11:04:42.420534+00:00",
+   "id": "21f93d7ac5c24a42"
+  },
+  {
    "title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
    "source": "Dark Reading",
@@ -3761,6 +3809,24 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "f80afcc478575741"
+  },
+  {
+   "title": "BYOD Ransomware Hackers Play Audio Ransom Messages on Computers Across Hospitals and Universities",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YVFZ6NmYtdTEyUk5yRUUyQmtWLUVvR0c4TDY4VWFKOC1xQnpzLVZiQ3EyS1lMc3BTdXZqNFNQSkxxRWRkdmNmNzVDeE1SVWY4S3FJNUU1SkQtQdIBX0FVX3lxTE56NnVpWVlNLWhiZGVuellERHV5T1BrRlUzd0xfODZwdEtBRlVlRVJROUJ2Tk5vMzRZYWhEMG1iSTF1ZDBBN01zeDRrY3AzbmRud3FyZmZBY2ltai1KNExz?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-20T12:06:00+00:00",
+   "summary": "BYOD Ransomware Hackers Play Audio Ransom Messages on Computers Across Hospitals and Universities CyberSecurityNews",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T11:04:42.420534+00:00",
+   "id": "d883ca4b61eb5a39"
   },
   {
    "title": "Etatene er blinde for hverandre",
