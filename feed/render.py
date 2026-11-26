@@ -97,6 +97,8 @@ def build_context(clusters: list[Cluster], quotes, status, cfg: Config, now: dat
         "ai_industry": pick("ai_industry", 24 * 7, 25),
         "crypto": pick("crypto", 24 * 3, 6),
         "vendors": vendors,
+        "all_items": [card(c, cfg, now) for c in sorted(clusters, key=lambda c: c.latest, reverse=True)],
+        "all_kinds": [k for k in KIND_LABELS if any(k in c.kinds for c in clusters)],
         "kind_labels": KIND_LABELS,
         "quote_groups": groups,
         "strip": [q for q in quotes if q.group in ("Vendors", "Crypto") and q.price is not None],
