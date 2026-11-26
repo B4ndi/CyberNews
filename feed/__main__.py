@@ -92,7 +92,7 @@ def main(argv: list[str] | None = None) -> int:
         score_dip(q)
 
     risk_path = args.offline / "cryptorisk.json" if args.offline else cryptorisk.STATE
-    risk = cryptorisk.load_state(risk_path)["alerts"]
+    risk = cryptorisk.with_incidents(cryptorisk.load_state(risk_path)["alerts"])
     out = render(build_context(clusters, quotes, status, cfg, crypto_risk=risk), args.out)
     print(f"{len(new)} fetched, {len(items)} stored, {len(clusters)} stories -> {out}")
     for s in sorted(status, key=lambda s: (s.ok, s.name)):
