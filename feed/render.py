@@ -62,14 +62,30 @@ def card(c: Cluster, cfg: Config, now: datetime) -> dict:
 
 
 def risk_rows(alerts: list[dict], now: datetime, days: int = 7) -> list[dict]:
-    """Crypto exchange risk alerts (from data/cryptorisk.json) for display, most severe first."""
+    """Crypto exchange risk alerts (from data/cryptorisk.json), one row per incident
+    (e.g. all headlines about one Binance hack), most severe first."""
     order = {"critical": 0, "warning": 1, "info": 2}
-    rows = []
+    groups: dict[str, list[dict]] = {}
     for a in alerts:
-        dt = parse_dt(a["published"])
-        if now - dt > timedelta(days=days):
-            continue
-        rows.append({**a, "when": when(dt, now), "recent": now - dt <= timedelta(hours=72)})
+        if now - parse_dt(a["published"]) <= timedelta(days=days):
+            groups.setdefault(a.get("incident") or a["id"], []).append(a)
+    rows = []
+    for g in groups.values():
+        g.sort(key=lambda a: a["published"], reverse=True)
+        top = min(g, key=lambda a: order.get(a["level"], 9))  # most severe, newest among equals
+        latest = parse_dt(g[0]["published"])
+        first = parse_dt(g[-1]["published"])
+        rows.append({
+            **top,
+            "published": g[0]["published"],
+            "when": when(latest, now),
+            "since": when(first, now) if len(g) > 1 else "",
+            "count": len(g),
+            "sources": sorted({src for a in g for src in a.get("sources") or [a["source"]]}),
+            "sent": any(a.get("sent") for a in g),
+            "more": [{"title": a["title"], "url": a["url"]} for a in g if a is not top][:3],
+            "recent": now - latest <= timedelta(hours=72),
+        })
     rows.sort(key=lambda r: r["published"], reverse=True)
     rows.sort(key=lambda r: order.get(r["level"], 9))
     return rows

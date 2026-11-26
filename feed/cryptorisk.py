@@ -41,6 +41,7 @@ class Alert:
     first_seen: str = ""
     sent: bool = False
     sources: list[str] = field(default_factory=list)
+    incident: str = ""  # e.g. "binance:hack": headlines about the same incident share this
 
     def __post_init__(self) -> None:
         self.id = self.id or item_id(self.url, self.title)
@@ -56,31 +57,45 @@ class Classifier:
         self.ex = _pattern(cfg["exchange"]["aliases"], case_sensitive=False)
         self.stable = _pattern(cfg["stablecoin"]["aliases"])
         self.others = _pattern(cfg.get("other_exchanges", []), case_sensitive=False)
-        self.crit = _pattern(cfg["critical"])
-        self.warn = _pattern(cfg["warning"])
+        self.crit = {k: _pattern(v) for k, v in cfg["critical"].items()}
+        self.warn = {k: _pattern(v) for k, v in cfg["warning"].items()}
         self.depeg = _pattern(cfg["depeg"])
         self.soften = _pattern(cfg.get("soften", []))
         self.name = cfg["exchange"]["name"]
+        self.stable_name = cfg["stablecoin"]["name"]
 
-    def classify(self, title: str) -> tuple[str, str] | None:
-        """(level, reason) for a headline, or None if it isn't a risk story."""
+    @staticmethod
+    def _first(groups: dict, title: str):
+        for kind, rx in groups.items():
+            m = rx.search(title)
+            if m:
+                return kind, m.group(0)
+        return None
+
+    def classify(self, title: str) -> tuple[str, str, str] | None:
+        """(level, reason, incident) for a headline, or None if it isn't a risk story."""
         soft = self.soften and self.soften.search(title)
+        stable_key = f"{self.stable_name.lower()}:depeg"
         if self.stable.search(title) and self.depeg.search(title):
-            return ("warning", "stablecoin peg story (softened)") if soft else ("critical", "stablecoin depeg")
+            if soft:
+                return "warning", "stablecoin peg story (softened)", stable_key
+            return "critical", "stablecoin depeg", stable_key
         if self.ex.search(title):
-            m = self.crit.search(title)
-            if m:
+            key = self.name.lower()
+            hit = self._first(self.crit, title)
+            if hit:
                 if soft:
-                    return "warning", f"{self.name}: '{m.group(0)}' (denial/indirect)"
-                return "critical", f"{self.name}: {m.group(0)}"
-            m = self.warn.search(title)
-            if m:
-                return "warning", f"{self.name}: {m.group(0)}"
+                    return "warning", f"{self.name}: '{hit[1]}' (denial/indirect)", f"{key}:{hit[0]}"
+                return "critical", f"{self.name}: {hit[1]}", f"{key}:{hit[0]}"
+            hit = self._first(self.warn, title)
+            if hit:
+                return "warning", f"{self.name}: {hit[1]}", f"{key}:{hit[0]}"
             return None
-        if self.others and self.others.search(title):
-            m = self.crit.search(title)
-            if m and not soft:
-                return "info", f"other exchange: {m.group(0)}"
+        other = self.others.search(title) if self.others else None
+        if other:
+            hit = self._first(self.crit, title)
+            if hit and not soft:
+                return "info", f"other exchange: {hit[1]}", f"{other.group(0).lower()}:{hit[0]}"
         return None
 
 
@@ -90,7 +105,7 @@ def alerts_from_items(items: list[Item], clf: Classifier) -> list[Alert]:
         res = clf.classify(it.title)
         if not res:
             continue
-        a = Alert(res[0], it.title, it.url, it.source, it.published, res[1], sources=[it.source])
+        a = Alert(res[0], it.title, it.url, it.source, it.published, res[1], sources=[it.source], incident=res[2])
         out.setdefault(a.id, a)
     # Same headline from several outlets -> one alert listing all sources
     by_title: dict[str, Alert] = {}
@@ -126,7 +141,8 @@ def price_alert(px: float, cfg: dict) -> Alert | None:
     # One alert per level per day, so a lasting depeg doesn't repeat every hour
     return Alert(level, f"USDT trading at ${px:.4f} (below ${cfg[f'usdt_{level}_below']})",
                  "https://www.coingecko.com/en/coins/tether", "CoinGecko", now.isoformat(),
-                 "stablecoin price", id=f"usdt-{level}-{now:%Y%m%d}", sources=["CoinGecko"])
+                 "stablecoin price", id=f"usdt-{level}-{now:%Y%m%d}", sources=["CoinGecko"],
+                 incident=f"{cfg['stablecoin']['name'].lower()}:depeg")
 
 
 def load_state(path: Path = STATE) -> dict:
@@ -135,10 +151,26 @@ def load_state(path: Path = STATE) -> dict:
     return {"alerts": []}
 
 
-def merge(state: dict, new: list[Alert], retention_days: int) -> tuple[list[Alert], list[Alert]]:
+def with_incidents(alerts: list[dict]) -> list[dict]:
+    """Fill in incident keys for stored alerts (older files have none), for the dashboard."""
+    clf = Classifier(load_config())
+    out = []
+    for a in alerts:
+        res = clf.classify(a["title"]) if a.get("source") != "CoinGecko" else None
+        out.append({**a, "incident": res[2] if res else (a.get("incident") or a["id"])})
+    return out
+
+
+def merge(state: dict, new: list[Alert], retention_days: int,
+          clf: "Classifier | None" = None) -> tuple[list[Alert], list[Alert]]:
     """Returns (all alerts kept, alerts never seen before)."""
     now = utcnow()
-    old = {d["id"]: Alert(**d) for d in state.get("alerts", [])}
+    old = {d["id"]: Alert(**{k: v for k, v in d.items() if k in Alert.__dataclass_fields__})
+           for d in state.get("alerts", [])}
+    for o in old.values():  # older entries (or config changes): recompute the incident key
+        res = clf.classify(o.title) if clf and o.source != "CoinGecko" else None
+        if res:
+            o.incident = res[2]
     fresh = []
     for a in new:
         if a.id in old:
@@ -157,9 +189,35 @@ def merge(state: dict, new: list[Alert], retention_days: int) -> tuple[list[Aler
     return kept, fresh
 
 
-def message(a: Alert) -> str:
+def pick_alerts(fresh: list[Alert], kept: list[Alert], cfg: dict) -> list[Alert]:
+    """At most one Telegram message per incident, and none while an incident is already ongoing:
+    an incident alerts only if it had no headline of the same or higher level in the quiet period
+    before this run. Follow-up coverage of a known hack therefore stays on the dashboard only."""
+    now = utcnow()
+    recent = now - timedelta(hours=cfg.get("alert_max_age_hours", 12))
+    quiet = timedelta(days=cfg.get("quiet_days", 7))
+    fresh_ids = {a.id for a in fresh}
+    out = []
+    for a in sorted(fresh, key=lambda a: (LEVELS[a.level], a.published)):
+        if a.level not in ("critical", "warning") or a.sent or parse_dt(a.published) < recent:
+            continue
+        if any(o.incident == a.incident for o in out):
+            continue  # one message per incident per run
+        ongoing = any(
+            o.incident == a.incident and o.id not in fresh_ids and LEVELS[o.level] <= LEVELS[a.level]
+            and parse_dt(a.published) - parse_dt(o.published) <= quiet
+            for o in kept)
+        if not ongoing:
+            out.append(a)
+    return out
+
+
+def message(a: Alert, related: int = 0) -> str:
     head = {"critical": "🚨 CRITICAL", "warning": "⚠️ Warning"}[a.level]
-    lines = [f"{head}: crypto exchange risk", "", a.title, f"Sources: {', '.join(a.sources)}", a.url, ""]
+    lines = [f"{head}: crypto exchange risk", "", a.title, f"Sources: {', '.join(a.sources)}", a.url]
+    if related:
+        lines.append(f"(+{related} more headlines about this; see the dashboard)")
+    lines.append("")
     if a.level == "critical":
         lines += ["Check the story first: headlines can be wrong.",
                   "If it's real: send /stopentry to the trading bot (stops new buys),",
@@ -191,17 +249,15 @@ def run(dry_run: bool = False, state_path: Path = STATE) -> int:
 
         found = alerts_from_items(items, clf) + ([pa] if pa else [])
         state = load_state(state_path)
-        kept, fresh = merge(state, found, cfg.get("retention_days", 30))
+        kept, fresh = merge(state, found, cfg.get("retention_days", 30), clf)
 
-        cutoff = utcnow() - timedelta(hours=cfg.get("alert_max_age_hours", 12))
-        to_send = [a for a in fresh if a.level in ("critical", "warning") and not a.sent
-                   and parse_dt(a.published) >= cutoff]
-        to_send.sort(key=lambda a: LEVELS[a.level])
+        to_send = pick_alerts(fresh, kept, cfg)
         has_telegram = bool(os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID"))
         for a in to_send:
+            related = sum(1 for f in fresh if f.incident == a.incident and f is not a)
             if dry_run:
-                print("--- would send ---\n" + message(a))
-            elif send_telegram(client, message(a)):
+                print("--- would send ---\n" + message(a, related))
+            elif send_telegram(client, message(a, related)):
                 a.sent = True
         if to_send and not has_telegram and not dry_run:
             print("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID not set: alerts shown on the dashboard only", file=sys.stderr)

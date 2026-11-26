@@ -6,16 +6,20 @@ exchange: {name: Binance, aliases: [Binance]}
 stablecoin: {name: Tether, coingecko_id: tether, aliases: [Tether, USDT]}
 other_exchanges: [Coinbase, Kraken, OKX, Bybit, Bitget, KuCoin, "Crypto.com", Gemini, Bitfinex, HTX, Gate.io, Upbit, MEXC]
 
-# Exchange named in the title + one of these -> CRITICAL (other exchanges -> info)
-critical: [hack, hacked, hacker, hackers, exploit, exploited, breach, breached, drained, heist,
-           halts withdrawals, halted withdrawals, suspends withdrawals, suspended withdrawals,
-           pauses withdrawals, paused withdrawals, withdrawals halted, withdrawals suspended,
-           withdrawals paused, withdrawals frozen, freezes withdrawals, bank run,
-           insolvent, insolvency, bankrupt, bankruptcy, collapse, collapses]
+# Exchange named in the title + one of these -> CRITICAL (other exchanges -> info).
+# Grouped into incident types: follow-up coverage of the same incident doesn't alert again.
+critical:
+  hack: [hack, hacked, hacker, hackers, exploit, exploited, breach, breached, drained, heist]
+  withdrawals: [halts withdrawals, halted withdrawals, suspends withdrawals, suspended withdrawals,
+                pauses withdrawals, paused withdrawals, withdrawals halted, withdrawals suspended,
+                withdrawals paused, withdrawals frozen, freezes withdrawals, bank run]
+  insolvency: [insolvent, insolvency, bankrupt, bankruptcy, collapse, collapses]
 # Exchange named in the title + one of these -> WARNING
-warning: [outage, downtime, down, lawsuit, sued, sues, charges, charged, indictment, SEC, DOJ, CFTC,
-          regulator, regulators, banned, ban, license, licence, fine, fined, investigation, probe,
-          delisting, delists, raid, raided, arrested, proof of reserves, reserves]
+warning:
+  legal: [lawsuit, sued, sues, charges, charged, indictment, SEC, DOJ, CFTC, regulator, regulators,
+          banned, ban, license, licence, fine, fined, investigation, probe, raid, raided, arrested]
+  outage: [outage, downtime, down, delisting, delists]
+  reserves: [proof of reserves, reserves]
 # Stablecoin named in the title + one of these -> CRITICAL
 depeg: [depeg, depegs, depegged, de-peg, loses peg, lost its peg, loses dollar peg, breaks peg]
 # Any of these in the title downgrades CRITICAL to WARNING (denials, recovered funds, laundering via Binance)
@@ -28,6 +32,7 @@ usdt_critical_below: 0.985
 usdt_warning_below: 0.995
 
 alert_max_age_hours: 12   # only send alerts for stories published this recently
+quiet_days: 7             # an incident type alerts again only after this many days without headlines
 retention_days: 30
 
 feeds:

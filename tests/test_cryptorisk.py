@@ -78,3 +78,57 @@ def test_run_offline_sends_nothing_without_telegram(monkeypatch, tmp_path):
     assert {a["level"] for a in state["alerts"]} == {"critical"}
     assert len(sent) == 1 and "halts withdrawals" in sent[0]  # the 48h-old story is stored but not sent
     assert cr.run(state_path=path) == 0  # nothing new on the second run
+
+
+def _alert(title, hours, level="critical", incident="binance:hack"):
+    pub = (utcnow() - timedelta(hours=hours)).isoformat()
+    return cr.Alert(level, title, f"https://x/{abs(hash(title))}", "CoinDesk", pub, "r", incident=incident)
+
+
+def test_incident_keys(clf):
+    assert clf.classify("Binance hacked for $1B")[2] == "binance:hack"
+    assert clf.classify("Binance halts withdrawals")[2] == "binance:withdrawals"
+    assert clf.classify("USDT depegs")[2] == "tether:depeg"
+    assert clf.classify("Coinbase hacked in exploit")[2] == "coinbase:hack"
+
+
+def test_follow_up_coverage_of_known_incident_is_not_sent():
+    cfg = cr.load_config()
+    old = _alert("Binance hacked for $6B", hours=24 * 3)
+    new = _alert("DOJ seeks funds from Binance hack", hours=1)
+    assert cr.pick_alerts([new], [old, new], cfg) == []
+
+
+def test_new_incident_sends_one_message_even_with_many_headlines():
+    cfg = cr.load_config()
+    fresh = [_alert(f"Binance hacked, report {i}", hours=1 + i / 10) for i in range(5)]
+    assert len(cr.pick_alerts(fresh, fresh, cfg)) == 1
+
+
+def test_escalation_to_other_incident_type_is_sent():
+    cfg = cr.load_config()
+    old = _alert("Binance hacked for $6B", hours=48)
+    new = _alert("Binance halts withdrawals", hours=1, incident="binance:withdrawals")
+    assert cr.pick_alerts([new], [old, new], cfg) == [new]
+
+
+def test_incident_alerts_again_after_quiet_period():
+    cfg = cr.load_config()
+    old = _alert("Binance hacked in 2025", hours=24 * 20)
+    new = _alert("Binance hacked again", hours=1)
+    assert cr.pick_alerts([new], [old, new], cfg) == [new]
+
+
+def test_real_first_run_would_send_one_message_per_incident():
+    """data/cryptorisk.json from the first live run: ~60 headlines about one hack."""
+    import json
+    from pathlib import Path
+    path = Path(__file__).parent.parent / "data" / "cryptorisk.json"
+    if not path.exists():
+        pytest.skip("no live data")
+    clf = cr.Classifier(cr.load_config())
+    state = json.loads(path.read_text())
+    kept, _ = cr.merge(state, [], 3650, clf)
+    incidents = {a.incident for a in kept}
+    assert "binance:hack" in incidents
+    assert len(incidents) < len(kept) / 3  # headlines collapse into a few incidents

@@ -41,11 +41,12 @@
     <div class="story-meta">
       <span class="sev"><i aria-hidden="true"></i>{{ r.level|capitalize }}</span>
       <time datetime="{{ r.published }}">{{ r.when }}</time>
-      <span class="src">{{ r.sources|join(', ') }}</span>
+      <span class="src">{% if r.sources|length > 3 %}{{ r.sources[:3]|join(', ') }} +{{ r.sources|length - 3 }}{% else %}{{ r.sources|join(', ') }}{% endif %}</span>
     </div>
     <div class="story-body">
       <a class="title" href="{{ r.url }}" target="_blank" rel="noopener">{{ r.title }}</a>
-      <div class="tags"><span class="tag {{ 'crit' if r.level == 'critical' else ('warn' if r.level == 'warning' else '') }}">{{ r.reason }}</span>{% if r.sent %}<span class="tag">Sent to Telegram</span>{% endif %}</div>
+      <div class="tags"><span class="tag {{ 'crit' if r.level == 'critical' else ('warn' if r.level == 'warning' else '') }}">{{ r.reason }}</span>{% if r.count > 1 %}<span class="tag">{{ r.count }} headlines since {{ r.since }}</span>{% endif %}{% if r.sent %}<span class="tag">Sent to Telegram</span>{% endif %}</div>
+      {% if r.more %}<p class="also">Latest: {% for m in r.more %}<a href="{{ m.url }}" target="_blank" rel="noopener">{{ m.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
     </div>
   </article>
   {% endfor %}
@@ -365,7 +366,7 @@ footer li { break-inside: avoid; padding: 2px 0; }
 
     <section class="block">
       <header class="block-head"><h2>Crypto exchange risk</h2><span class="count">{{ crypto_risk|length }}</span></header>
-      <p class="note">Checked hourly: hacks, halted withdrawals or insolvency at Binance, and USDT losing its $1 peg. Critical and warning alerts also go to Telegram.</p>
+      <p class="note">Checked hourly: hacks, halted withdrawals or insolvency at Binance, and USDT losing its $1 peg. Headlines about the same incident are grouped. Telegram gets one message when a new incident starts, not for follow-up coverage.</p>
       {% if crypto_risk %}{{ risk_list(crypto_risk) }}{% else %}<p class="empty">No exchange or stablecoin trouble in the last 7 days.</p>{% endif %}
     </section>
 
