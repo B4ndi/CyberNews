@@ -1,0 +1,59 @@
+name: Crypto risk alarm
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # hourly
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write   # to trigger a dashboard rebuild when something new turns up
+
+concurrency:
+  group: crypto-risk
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Check exchange and stablecoin risk
+        id: check
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          set +e
+          python -m feed.cryptorisk
+          code=$?
+          set -e
+          if [ "$code" -eq 3 ]; then echo "new=true" >> "$GITHUB_OUTPUT"; elif [ "$code" -ne 0 ]; then exit "$code"; fi
+
+      - name: Save alerts
+        if: steps.check.outputs.new == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cryptorisk.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update crypto risk alerts"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Rebuild dashboard
+        if: steps.check.outputs.new == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run daily.yml --ref "${{ github.ref_name }}"

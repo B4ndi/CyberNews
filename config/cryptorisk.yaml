@@ -1,0 +1,41 @@
+# Crypto exchange risk alarm (python -m feed.cryptorisk, runs hourly).
+# Guards the money on the exchange the trading bot uses, not trading decisions.
+# Headlines are matched on the TITLE only, to keep noise down.
+
+exchange: {name: Binance, aliases: [Binance]}
+stablecoin: {name: Tether, coingecko_id: tether, aliases: [Tether, USDT]}
+other_exchanges: [Coinbase, Kraken, OKX, Bybit, Bitget, KuCoin, "Crypto.com", Gemini, Bitfinex, HTX, Gate.io, Upbit, MEXC]
+
+# Exchange named in the title + one of these -> CRITICAL (other exchanges -> info)
+critical: [hack, hacked, hacker, hackers, exploit, exploited, breach, breached, drained, heist,
+           halts withdrawals, halted withdrawals, suspends withdrawals, suspended withdrawals,
+           pauses withdrawals, paused withdrawals, withdrawals halted, withdrawals suspended,
+           withdrawals paused, withdrawals frozen, freezes withdrawals, bank run,
+           insolvent, insolvency, bankrupt, bankruptcy, collapse, collapses]
+# Exchange named in the title + one of these -> WARNING
+warning: [outage, downtime, down, lawsuit, sued, sues, charges, charged, indictment, SEC, DOJ, CFTC,
+          regulator, regulators, banned, ban, license, licence, fine, fined, investigation, probe,
+          delisting, delists, raid, raided, arrested, proof of reserves, reserves]
+# Stablecoin named in the title + one of these -> CRITICAL
+depeg: [depeg, depegs, depegged, de-peg, loses peg, lost its peg, loses dollar peg, breaks peg]
+# Any of these in the title downgrades CRITICAL to WARNING (denials, recovered funds, laundering via Binance)
+soften: [denies, deny, denied, rumor, rumors, rumour, rumours, fake, "false", hoax, unaffected, not affected,
+         safe, SAFU, recovers, recovered, returns, freezes stolen, froze stolen, freezes hacked,
+         helps, assists, tracks, traced, launder, laundered, laundering, sent to, moved to, deposits]
+
+# USDT price (CoinGecko) thresholds
+usdt_critical_below: 0.985
+usdt_warning_below: 0.995
+
+alert_max_age_hours: 12   # only send alerts for stories published this recently
+retention_days: 30
+
+feeds:
+  - {name: CoinDesk, url: "https://www.coindesk.com/arc/outboundfeeds/rss/"}
+  - {name: Cointelegraph, url: "https://cointelegraph.com/rss"}
+  - {name: Decrypt, url: "https://decrypt.co/feed"}
+  - {name: The Block, url: "https://www.theblock.co/rss.xml"}
+  - {name: BleepingComputer, url: "https://www.bleepingcomputer.com/feed/"}
+  - {name: "Google News: Binance risk", url: "https://news.google.com/rss/search?q=Binance+(hack+OR+hacked+OR+exploit+OR+withdrawals+OR+insolvency+OR+outage+OR+lawsuit)+when:2d&hl=en-US&gl=US&ceid=US:en"}
+  - {name: "Google News: Tether peg", url: "https://news.google.com/rss/search?q=(Tether+OR+USDT)+(depeg+OR+peg)+when:2d&hl=en-US&gl=US&ceid=US:en"}
+  - {name: "Google News: exchange hacks", url: "https://news.google.com/rss/search?q=crypto+exchange+(hack+OR+hacked+OR+exploit+OR+%22halts+withdrawals%22)+when:2d&hl=en-US&gl=US&ceid=US:en"}

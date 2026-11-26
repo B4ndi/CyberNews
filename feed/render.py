@@ -10,6 +10,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from .cluster import Cluster
 from .config import Config
+from .models import parse_dt
 from .score import in_window
 
 TZ = ZoneInfo("Europe/Oslo")
@@ -60,8 +61,24 @@ def card(c: Cluster, cfg: Config, now: datetime) -> dict:
     }
 
 
-def build_context(clusters: list[Cluster], quotes, status, cfg: Config, now: datetime | None = None) -> dict:
+def risk_rows(alerts: list[dict], now: datetime, days: int = 7) -> list[dict]:
+    """Crypto exchange risk alerts (from data/cryptorisk.json) for display, most severe first."""
+    order = {"critical": 0, "warning": 1, "info": 2}
+    rows = []
+    for a in alerts:
+        dt = parse_dt(a["published"])
+        if now - dt > timedelta(days=days):
+            continue
+        rows.append({**a, "when": when(dt, now), "recent": now - dt <= timedelta(hours=72)})
+    rows.sort(key=lambda r: r["published"], reverse=True)
+    rows.sort(key=lambda r: order.get(r["level"], 9))
+    return rows
+
+
+def build_context(clusters: list[Cluster], quotes, status, cfg: Config, now: datetime | None = None,
+                  crypto_risk: list[dict] | None = None) -> dict:
     now = now or datetime.now(timezone.utc)
+    risk = risk_rows(crypto_risk or [], now)
     s = cfg.settings
     today_h = s.get("today_window_hours", 36)
     by_score = sorted(clusters, key=lambda c: c.score, reverse=True)
@@ -96,6 +113,8 @@ def build_context(clusters: list[Cluster], quotes, status, cfg: Config, now: dat
         "ai_security": pick("ai_security", 24 * 7, 25),
         "ai_industry": pick("ai_industry", 24 * 7, 25),
         "crypto": pick("crypto", 24 * 3, 6),
+        "crypto_risk": risk,
+        "crypto_risk_now": [r for r in risk if r["recent"] and r["level"] in ("critical", "warning")],
         "vendors": vendors,
         "all_items": [card(c, cfg, now) for c in sorted(clusters, key=lambda c: c.latest, reverse=True)],
         "all_kinds": [k for k in KIND_LABELS if any(k in c.kinds for c in clusters)],
