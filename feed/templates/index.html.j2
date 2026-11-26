@@ -1,6 +1,6 @@
 {% set sev_label = {1: 'Act now', 2: 'Today', 3: 'Vendor', 4: ''} %}
 {% macro story(c, compact=false) %}
-<article class="card story sev{{ c.tier }}" data-seen="{{ c.first_seen }}" data-kinds="{{ c.kinds|join(' ') }}">
+<article class="card story sev{{ c.tier }}" data-seen="{{ c.first_seen }}" data-kinds="{{ c.kinds|join(' ') }}" data-published="{{ c.published }}" data-score="{{ c.score }}">
   <div class="story-meta">
     {% if c.tier in (1, 2) %}<span class="sev"><i aria-hidden="true"></i>{{ sev_label[c.tier] }}</span>{% endif %}
     <span class="new-tag">New</span>
@@ -199,6 +199,9 @@ td .name { color: var(--fg-3); font-size: 12.5px; }
 
 /* Vendor filters */
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.sort { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--fg-3); }
+.sort select { font: 500 13px/1 var(--font-body); color: var(--fg); background: var(--surface); border: 1px solid var(--line-strong); border-radius: 8px; padding: 7px 10px; }
 .chip { border: 1px solid var(--line-strong); background: var(--surface); color: var(--fg-2); border-radius: 999px; padding: 5px 12px; font: 500 13px/1 var(--font-body); cursor: pointer; }
 .chip:hover { color: var(--fg); }
 .chip[aria-pressed="true"] { background: var(--fg); border-color: var(--fg); color: var(--surface); }
@@ -233,6 +236,7 @@ footer li { break-inside: avoid; padding: 2px 0; }
       <button role="tab" data-tab="today">Today{% if act_now %}<span class="badge-count">{{ act_now|length }}</span>{% endif %}</button>
       <button role="tab" data-tab="ai">AI</button>
       <button role="tab" data-tab="signals">Signals</button>
+      <button role="tab" data-tab="all">All</button>
       <span class="group-label">Vendors</span>
       {% for v in vendors %}
       <button role="tab" data-tab="v-{{ v.slug }}">{{ v.name }}{% if v.alerts %}<span class="badge-count">{{ v.alerts }}</span>{% endif %}</button>
@@ -340,9 +344,32 @@ footer li { break-inside: avoid; padding: 2px 0; }
     {% endif %}
   </div>
 
+  <!-- ALL -->
+  <div class="panel filterable" id="all">
+    <div class="vendor-head">
+      <h2>All stories</h2>
+      <span class="note">Everything in the feed from the last 30 days.</span>
+    </div>
+    <div class="toolbar">
+      <div class="chips" role="group" aria-label="Filter by type">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All {{ all_items|length }}</button>
+        {% for k in all_kinds %}<button class="chip" type="button" data-filter="{{ k }}" aria-pressed="false">{{ kind_labels[k] }}</button>{% endfor %}
+      </div>
+      <label class="sort" for="sort-all">Sort by
+        <select id="sort-all">
+          <option value="newest">Newest first</option>
+          <option value="oldest">Oldest first</option>
+          <option value="relevance">Most relevant</option>
+        </select>
+      </label>
+    </div>
+    {% if all_items %}<div class="list" id="all-list">{% for c in all_items %}{{ story(c) }}{% endfor %}</div>
+    {% else %}<p class="empty">No stories yet.</p>{% endif %}
+  </div>
+
   <!-- VENDORS -->
   {% for v in vendors %}
-  <div class="panel vendor-panel" id="v-{{ v.slug }}">
+  <div class="panel vendor-panel filterable" id="v-{{ v.slug }}">
     <div class="vendor-head">
       <h2>{{ v.name }}</h2>
       <div class="chips" role="group" aria-label="Filter by type">
@@ -394,8 +421,25 @@ footer li { break-inside: avoid; padding: 2px 0; }
   // The hash matches a panel id, so the browser would jump to it; keep the page at the top instead.
   window.scrollTo(0, 0);
   window.addEventListener("load", function () { window.scrollTo(0, 0); });
-  // Vendor filters
-  document.querySelectorAll(".vendor-panel").forEach(function (panel) {
+  // Sort the All tab. Dates are ISO-8601 UTC strings, so string comparison orders them.
+  var sortSel = document.getElementById("sort-all"), allList = document.getElementById("all-list");
+  function sortAll(mode) {
+    if (!allList) return;
+    var rows = Array.prototype.slice.call(allList.children);
+    rows.sort(function (a, b) {
+      if (mode === "relevance") return parseFloat(b.dataset.score) - parseFloat(a.dataset.score);
+      var cmp = a.dataset.published < b.dataset.published ? -1 : a.dataset.published > b.dataset.published ? 1 : 0;
+      return mode === "oldest" ? cmp : -cmp;
+    });
+    rows.forEach(function (r) { allList.appendChild(r); });
+  }
+  if (sortSel) {
+    var savedSort = store.get("allSort");
+    if (savedSort) { sortSel.value = savedSort; sortAll(savedSort); }
+    sortSel.addEventListener("change", function () { sortAll(sortSel.value); store.set("allSort", sortSel.value); });
+  }
+  // Type filters (All tab and vendor tabs)
+  document.querySelectorAll(".filterable").forEach(function (panel) {
     panel.querySelectorAll(".chip").forEach(function (chip) {
       chip.addEventListener("click", function () {
         var f = chip.dataset.filter;

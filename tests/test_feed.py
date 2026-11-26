@@ -189,3 +189,12 @@ def test_build_json_written_for_refresh_button(tmp_path):
     built = json.loads((tmp_path / "build.json").read_text())["generated"]
     assert built in (tmp_path / "index.html").read_text()
     assert 'id="refreshbtn"' in (tmp_path / "index.html").read_text()
+
+
+def test_all_tab_lists_every_story_newest_first(tmp_path):
+    import re
+    main(["--offline", str(FIX), "--out", str(tmp_path), "--data", str(tmp_path / "d.json")])
+    html = (tmp_path / "index.html").read_text()
+    all_list = html.split('id="all-list"', 1)[1].split("<!-- VENDORS -->", 1)[0]
+    dates = re.findall(r'data-published="([^"]+)"', all_list)
+    assert len(dates) > 10 and dates == sorted(dates, reverse=True)
