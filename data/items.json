@@ -5,7 +5,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-26T08:13:24.144276+00:00",
+   "published": "2026-11-26T09:01:43.465694+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -23,7 +23,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-26T08:13:24.144262+00:00",
+   "published": "2026-11-26T09:01:43.465683+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -41,7 +41,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-26T08:13:24.144245+00:00",
+   "published": "2026-11-26T09:01:43.465671+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -59,7 +59,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T08:13:23.540313+00:00",
+   "published": "2026-11-26T09:01:43.098750+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -79,7 +79,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T08:13:23.540295+00:00",
+   "published": "2026-11-26T09:01:43.098737+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -97,7 +97,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T08:13:23.540278+00:00",
+   "published": "2026-11-26T09:01:43.098725+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -117,7 +117,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T08:13:23.540262+00:00",
+   "published": "2026-11-26T09:01:43.098713+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -137,7 +137,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T08:13:23.540245+00:00",
+   "published": "2026-11-26T09:01:43.098701+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -159,7 +159,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T08:13:23.540228+00:00",
+   "published": "2026-11-26T09:01:43.098689+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -179,7 +179,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T08:13:23.540210+00:00",
+   "published": "2026-11-26T09:01:43.098676+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -201,7 +201,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T08:13:23.540191+00:00",
+   "published": "2026-11-26T09:01:43.098663+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -221,7 +221,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T08:13:23.540169+00:00",
+   "published": "2026-11-26T09:01:43.098647+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -239,7 +239,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T08:13:23.540113+00:00",
+   "published": "2026-11-26T09:01:43.098604+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -255,6 +255,40 @@
    "cvss": null,
    "first_seen": "2026-11-26T07:30:51.594965+00:00",
    "id": "55a04ecbb2dbf7c5"
+  },
+  {
+   "title": "1Password breached through hijacked employee GitHub account, customer names and emails stolen",
+   "url": "https://www.helpnetsecurity.com/2026/11/26/1password-breach-github-customer-records/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-26T08:42:32+00:00",
+   "summary": "An attacker who got into a 1Password employee’s corporate GitHub account went on to copy account records for some of the company’s users and source code from private repositories, the password manager maker disclosed on Wednesday. “1Password identified a security incident involving some of our backend systems,” the company wrote in a post it plans to keep updated. “On November 19, 2026, 1Password began investigating indications that an attacker gained access to an employee’s corporate … More → The post 1Password breached through hijacked employee GitHub account, customer names and emails…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-26T09:01:59.648981+00:00",
+   "id": "69311314e8504d77"
+  },
+  {
+   "title": "1Password Breach Exposes Customer Data, Internal Source Code",
+   "url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-11-26T08:32:10+00:00",
+   "summary": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed. The post 1Password Breach Exposes Customer Data, Internal Source Code appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T09:01:59.648981+00:00",
+   "id": "84ce059e91edb937"
   },
   {
    "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
@@ -889,6 +923,22 @@
    "cvss": null,
    "first_seen": "2026-11-26T07:30:51.594965+00:00",
    "id": "b2ec86257c9b955b"
+  },
+  {
+   "title": "Top 10: Email Security Companies",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iN0UwUXI4S2RsV1N6YmN4YXVVb2JCMUh5YUEtWTZHdkZfVXJXcG8yTnR1S1RPenB4aXRYVXJaeXVDcXYxMV9NaTEwcFVOMDZETUs1bll2aU9jSzZaZm9tb1QxWWJBd2NzckE0X2VBSVc?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-25T15:26:58+00:00",
+   "summary": "Top 10: Email Security Companies Cyber Magazine",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-26T09:01:59.648981+00:00",
+   "id": "1562cdfa01158fb0"
   },
   {
    "title": "Microsoft om datasenter-forslag: – Ikke vedta dem",
