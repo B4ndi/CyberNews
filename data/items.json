@@ -5,7 +5,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-26T09:14:03.408294+00:00",
+   "published": "2026-11-26T15:33:58.166031+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -23,7 +23,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-26T09:14:03.408285+00:00",
+   "published": "2026-11-26T15:33:58.166015+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -41,7 +41,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-26T09:14:03.408274+00:00",
+   "published": "2026-11-26T15:33:58.165998+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -59,7 +59,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T09:14:03.092820+00:00",
+   "published": "2026-11-26T15:33:57.537021+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -79,7 +79,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T09:14:03.092809+00:00",
+   "published": "2026-11-26T15:33:57.537001+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -97,7 +97,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T09:14:03.092800+00:00",
+   "published": "2026-11-26T15:33:57.536983+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -117,7 +117,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T09:14:03.092790+00:00",
+   "published": "2026-11-26T15:33:57.536966+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -137,7 +137,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T09:14:03.092780+00:00",
+   "published": "2026-11-26T15:33:57.536949+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -159,7 +159,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T09:14:03.092769+00:00",
+   "published": "2026-11-26T15:33:57.536930+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -179,7 +179,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T09:14:03.092758+00:00",
+   "published": "2026-11-26T15:33:57.536911+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -201,7 +201,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T09:14:03.092747+00:00",
+   "published": "2026-11-26T15:33:57.536892+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -221,7 +221,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T09:14:03.092734+00:00",
+   "published": "2026-11-26T15:33:57.536870+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -239,7 +239,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-26T09:14:03.092700+00:00",
+   "published": "2026-11-26T15:33:57.536825+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -255,6 +255,340 @@
    "cvss": null,
    "first_seen": "2026-11-26T07:30:51.594965+00:00",
    "id": "55a04ecbb2dbf7c5"
+  },
+  {
+   "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
+   "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-26T15:23:28+00:00",
+   "summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "17ea7e9dd6a3abc4"
+  },
+  {
+   "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+   "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-26T15:13:41+00:00",
+   "summary": "The threat actors behind the PolinRider campaign have been observed planting a Python loader in GitHub repositories, as evidence emerges that the activity may have started as far back as February 2025. \"The loader hides in a small utils package or in conftest.py,\" SafeDep said in a report published this week. \"When Python imports the file, the loader reads the newest transaction that an",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "f5eee8a53f92f417"
+  },
+  {
+   "title": "Quoting Jack Despain Zhou",
+   "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-11-26T15:09:31+00:00",
+   "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude . — Jack Despain Zhou , Spitting in the Face of Glaude Tags: ai-misuse , claude , generative-ai , ai , llms",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "316e60a88e0f2ae8"
+  },
+  {
+   "title": "FCC clears SpaceX to deploy up to 1 million Starmind satellites for orbital AI data centers by 2040",
+   "url": "https://the-decoder.com/fcc-clears-spacex-to-deploy-up-to-1-million-starmind-satellites-for-orbital-ai-data-centers-by-2040/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-26T13:41:07+00:00",
+   "summary": "The FCC has authorized SpaceX to deploy up to 1 million Starmind satellites to process AI data as orbital data centers. SpaceX is targeting its first launches in 2027, and the full constellation is set to be operating by 2040. Google and Blue Origin are also working on AI infrastructure in space, but Boston Consulting Group estimates costs will stay well above ground-based data centers for now. The article FCC clears SpaceX to deploy up to 1 million Starmind satellites for orbital AI data centers by 2040 appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "a6eb08723d8f30da"
+  },
+  {
+   "title": "NTNU og UiO nekter å innføre omstridt IT-system",
+   "url": "https://www.digi.no/digitalisering-og-offentlig-it/ntnu-og-uio-nekter-a-innfore-omstridt-it-system/7189053",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-26T13:23:44+00:00",
+   "summary": "Universitetene mener IT-løsningen svekker sikkerheten og gir den digitale kontrollen til amerikanske giganter.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "1f56e5fc6eb7137d"
+  },
+  {
+   "title": "Hvor avhengige tør vi bli uten en plan B?",
+   "url": "https://www.digi.no/debatt/hvor-avhengige-tor-vi-bli-uten-en-plan-b/7184866",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-26T13:19:12+00:00",
+   "summary": "Norge digitaliserer stadig mer. Samtidig gjør vi kritiske samfunnsfunksjoner avhengige av teknologi og tjenester vi ikke har full kontroll over.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "29335955e0f604fd"
+  },
+  {
+   "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-11-26T13:04:06+00:00",
+   "summary": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root. The post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-103406"
+   ],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "bb9d1e6ae5622ebd"
+  },
+  {
+   "title": "Preinstalled Keenadu malware turns up on 220,000+ Android devices",
+   "url": "https://www.helpnetsecurity.com/2026/11/26/keenadu-malware-android-devices/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-26T12:57:58+00:00",
+   "summary": "A new Android phone can come out of the box with malware already in its firmware, and the number of such devices detected each month has grown more than 2.5 times over the past year, according to Kaspersky. Keenadu, one of the two families behind most of these infections, landed on more than 220,000 devices in the first ten months of 2026. Together with the older Triada family, it turned up on 88% of devices … More → The post Preinstalled Keenadu malware turns up on 220,000+ Android devices appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "04fe40120dba23f2"
+  },
+  {
+   "title": "SYS010 malware abuses browser management to spy on Gmail, Outlook",
+   "url": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-26T11:50:17+00:00",
+   "summary": "A new version of the SYS01 infostealer malware delivered through Meta ads is enrolling browsers into enterprise-style management to force the installation of an extension that steals sensitive data, including Gmail and Outlook emails. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "23ec231ca044747f"
+  },
+  {
+   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-11-26T11:37:17+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "02a088434703556c"
+  },
+  {
+   "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
+   "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-11-26T11:35:25+00:00",
+   "summary": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign. The post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "84f25e4640741573"
+  },
+  {
+   "title": "Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks",
+   "url": "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-26T11:30:06+00:00",
+   "summary": "Microsoft has published the technical architecture of ARTEX, an AI framework in wide use since July 2026 that runs cyberattacks with specialized agents and almost no human involvement. State-backed groups from China and North Korea, along with criminal organizations, are already using the system. Microsoft recommends deception techniques like honeypots and faked success signals as defenses, but how long those will hold up against agents that learn and adapt remains an open question. The article Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "c0937367abc62795"
+  },
+  {
+   "title": "Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter US export controls",
+   "url": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-26T11:21:16+00:00",
+   "summary": "Nvidia has told partners such as Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand, and Indonesia. Following new US export controls targeting Chinese cloud access, dealers are already seeking buyers for thousands of B300 chips, while one cloud executive describes \"chaos\", Loans and major deals are now on the line for Southeast Asia's data centers. The article Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter US export controls appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "215dd8d36364725d"
+  },
+  {
+   "title": "US agency tracking money laundering is latest casualty in string of federal breaches",
+   "url": "https://www.helpnetsecurity.com/2026/11/26/fincen-breach-systems-offline/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-26T11:05:01+00:00",
+   "summary": "An intrusion at the US Treasury’s Financial Crimes Enforcement Network (FinCEN) has forced the agency to take some systems offline and extend reporting deadlines for financial institutions. The bureau serves as the US government’s financial intelligence unit, collecting suspicious activity reports and other Bank Secrecy Act filings from banks and other financial institutions and sharing the intelligence with law enforcement. “FinCEN is investigating a cybersecurity incident that resulted in unauthorized access to a limited subset … More → The post US agency tracking money laundering is…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "98404916e851bfd9"
+  },
+  {
+   "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
+   "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-26T10:57:55+00:00",
+   "summary": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about. At Push Security, we measure this as breakthrough rate: The share of attacks that get past email security, web gateways, and safe browsing to reach the user. How an",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "27c41b73faa55f9a"
+  },
+  {
+   "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
+   "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-26T10:57:25+00:00",
+   "summary": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. \"While we took immediate steps to contain the incident, the attacker gained access to some of our backend systems and accessed a",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T07:30:51.594965+00:00",
+   "id": "420627cd7e6f59c1"
+  },
+  {
+   "title": "Første i Norge som får skyløsningen: – Skrekkblandet fryd",
+   "url": "https://www.digi.no/it-bransjen/forste-i-norge-som-far-skylosningen-vi-gar-med-skrekkblandet-fryd-1/7188145",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-26T10:35:48+00:00",
+   "summary": "Tieto Caretech slo ut både Visma og Siqual når de hentet hjem den ti år lange kontrakten verdt 16 millioner kroner.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "07b4f11d615f9180"
+  },
+  {
+   "title": "Data recovery firm co-founder accused of cashing in on ransomware victims",
+   "url": "https://www.helpnetsecurity.com/2026/11/26/ransomware-recovery-fraud-florida-firm-co-founder-charged/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-26T09:59:07+00:00",
+   "summary": "The co-founder of a Florida data recovery firm has been indicted on charges that he secretly paid ransomware gangs while telling victims his company never did. Juan Ricardo Palacio Escobar, a 52-year-old Colombian national, was arrested in Las Vegas on October 22 and has been charged by a federal grand jury in the District of Rhode Island with three counts of wire fraud, each carrying a maximum of 20 years in prison, the US Department … More → The post Data recovery firm co-founder accused of cashing in on ransomware victims appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "9fef03c442c03373"
+  },
+  {
+   "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
+   "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-11-26T09:12:26+00:00",
+   "summary": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap. The post Drupal Installer Patch Left a Gap Attackers Are Already Exploiting appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "deal"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "37e152d36e89d0cb"
   },
   {
    "title": "1Password breached through hijacked employee GitHub account, customer names and emails stolen",
@@ -495,6 +829,24 @@
    "id": "d03a4b25546f4b4e"
   },
   {
+   "title": "The New York Times warns photographers not to update Photoshop over AI features",
+   "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-11-26T05:08:46+00:00",
+   "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs as they were taken, with cropping and balancing applied but no edits beyond that. He did spend a bunch of time trying to find the best possible natural lighting for the shots he wanted. The photo at the top of…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "7822140280bf2636"
+  },
+  {
    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
    "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
    "source": "Hugging Face Blog",
@@ -547,24 +899,6 @@
    "id": "a03d820bff56ddbc"
   },
   {
-   "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-   "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-   "source": "The Hacker News",
-   "kind": "news",
-   "published": "2026-11-26T04:20:22+00:00",
-   "summary": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. \"While we took immediate steps to contain the incident, the attacker gained access to some of our backend systems and accessed a",
-   "region": "",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "breach"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-26T07:30:51.594965+00:00",
-   "id": "420627cd7e6f59c1"
-  },
-  {
    "title": "Kripos ber bransjen om hjelp til å blokkere 1200 lovlige nettsteder",
    "url": "https://www.digi.no/telekom/kripos-ber-bransjen-om-hjelp-til-a-blokkere-1200-lovlige-nettsteder/7187676",
    "source": "digi.no",
@@ -597,6 +931,43 @@
    "cvss": null,
    "first_seen": "2026-11-26T07:30:51.594965+00:00",
    "id": "98bf0c432201829a"
+  },
+  {
+   "title": "UK’s long-awaited National Cyber Action Plan delayed until December",
+   "url": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-11-26T00:00:00+00:00",
+   "summary": "Officials, who had planned to publish the document in mid-November, now aim to unveil the strategy for defending the wider economy against state-backed and criminal hackers on December 9.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "c0ff4a7ff77afe9e"
+  },
+  {
+   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "url": "https://huggingface.co/blog/training-swarms",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-11-26T00:00:00+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T15:34:06.857560+00:00",
+   "id": "c01600d4160315a4"
   },
   {
    "title": "Quoting Scott Aaronson",
