@@ -1,0 +1,47 @@
+{
+ "alerts": [
+  {
+   "level": "critical",
+   "title": "Binance halts withdrawals after hot wallet exploit",
+   "url": "https://example.com/a",
+   "source": "CoinDesk",
+   "published": "2026-11-26T06:50:26.989872+00:00",
+   "reason": "Binance: halts withdrawals",
+   "id": "t1",
+   "first_seen": "2026-11-26T08:50:26.989872+00:00",
+   "sent": true,
+   "sources": [
+    "CoinDesk",
+    "The Block"
+   ]
+  },
+  {
+   "level": "warning",
+   "title": "Binance faces new SEC lawsuit",
+   "url": "https://example.com/b",
+   "source": "Cointelegraph",
+   "published": "2026-11-25T02:50:26.989872+00:00",
+   "reason": "Binance: SEC",
+   "id": "t2",
+   "first_seen": "2026-11-26T08:50:26.989872+00:00",
+   "sent": true,
+   "sources": [
+    "Cointelegraph"
+   ]
+  },
+  {
+   "level": "info",
+   "title": "Coinbase hacked in $50M exploit",
+   "url": "https://example.com/c",
+   "source": "Decrypt",
+   "published": "2026-11-23T08:50:26.989872+00:00",
+   "reason": "other exchange: hacked",
+   "id": "t3",
+   "first_seen": "2026-11-26T08:50:26.989872+00:00",
+   "sent": false,
+   "sources": [
+    "Decrypt"
+   ]
+  }
+ ]
+}

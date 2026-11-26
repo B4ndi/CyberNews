@@ -34,6 +34,23 @@
   {% else %}<p class="empty">{{ empty }}</p>{% endif %}
 </section>
 {% endmacro %}
+{% macro risk_list(rows) %}
+<div class="list">
+  {% for r in rows %}
+  <article class="card story risk-{{ r.level }}">
+    <div class="story-meta">
+      <span class="sev"><i aria-hidden="true"></i>{{ r.level|capitalize }}</span>
+      <time datetime="{{ r.published }}">{{ r.when }}</time>
+      <span class="src">{{ r.sources|join(', ') }}</span>
+    </div>
+    <div class="story-body">
+      <a class="title" href="{{ r.url }}" target="_blank" rel="noopener">{{ r.title }}</a>
+      <div class="tags"><span class="tag {{ 'crit' if r.level == 'critical' else ('warn' if r.level == 'warning' else '') }}">{{ r.reason }}</span>{% if r.sent %}<span class="tag">Sent to Telegram</span>{% endif %}</div>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% endmacro %}
 <!doctype html>
 <html lang="en">
 <head>
@@ -138,6 +155,9 @@ main { padding-block: 28px 64px; }
 .sev i { width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
 .sev1 .sev { color: var(--crit); }
 .sev2 .sev { color: var(--warn); }
+.risk-critical .sev { color: var(--crit); }
+.risk-warning .sev { color: var(--warn); }
+.risk-info .sev { color: var(--fg-3); }
 .new-tag { display: none; font-size: 11px; font-weight: 600; color: var(--accent); background: var(--accent-soft); border-radius: 5px; padding: 1px 6px; }
 .story.is-new .new-tag { display: inline-block; }
 .story-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
@@ -254,6 +274,13 @@ footer li { break-inside: avoid; padding: 2px 0; }
       {% for q in strip %}<span><b>{{ q.symbol }}</b>{{ pct(q.chg_1d) }}</span>{% endfor %}
     </div>
     {% endif %}
+    {% if crypto_risk_now %}
+    <section class="block act">
+      <header class="block-head"><h2>Crypto exchange risk</h2><span class="count">{{ crypto_risk_now|length }}</span></header>
+      <p class="note">Trouble reported at the exchange holding the trading bot's money. Check the story; if it's real, send <code>/stopentry</code> or <code>/forceexit all</code> to the bot and consider withdrawing.</p>
+      {{ risk_list(crypto_risk_now) }}
+    </section>
+    {% endif %}
     {{ section('Act now', act_now, 'Nothing urgent for your vendors in the last 72 hours.', 'act') }}
     {{ section('Your vendors', your_vendors, 'No new vendor advisories or news today.') }}
     {{ section('Industry', industry, 'No major industry stories today.') }}
@@ -335,6 +362,12 @@ footer li { break-inside: avoid; padding: 2px 0; }
       </table></div>
     </section>
     {% endfor %}
+
+    <section class="block">
+      <header class="block-head"><h2>Crypto exchange risk</h2><span class="count">{{ crypto_risk|length }}</span></header>
+      <p class="note">Checked hourly: hacks, halted withdrawals or insolvency at Binance, and USDT losing its $1 peg. Critical and warning alerts also go to Telegram.</p>
+      {% if crypto_risk %}{{ risk_list(crypto_risk) }}{% else %}<p class="empty">No exchange or stablecoin trouble in the last 7 days.</p>{% endif %}
+    </section>
 
     {% if crypto %}
     <section class="block">

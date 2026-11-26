@@ -10,7 +10,7 @@ from pathlib import Path
 
 import httpx
 
-from . import store
+from . import cryptorisk, store
 from .cluster import cluster_items
 from .config import ROOT, Config
 from .markets import Quote, attach_flags, score_dip, fetch_earnings, fetch_quotes
@@ -91,7 +91,9 @@ def main(argv: list[str] | None = None) -> int:
     for q in quotes:
         score_dip(q)
 
-    out = render(build_context(clusters, quotes, status, cfg), args.out)
+    risk_path = args.offline / "cryptorisk.json" if args.offline else cryptorisk.STATE
+    risk = cryptorisk.load_state(risk_path)["alerts"]
+    out = render(build_context(clusters, quotes, status, cfg, crypto_risk=risk), args.out)
     print(f"{len(new)} fetched, {len(items)} stored, {len(clusters)} stories -> {out}")
     for s in sorted(status, key=lambda s: (s.ok, s.name)):
         mark = "OK  " if s.ok else "FAIL"
