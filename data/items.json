@@ -5,7 +5,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-27T02:09:57.115628+00:00",
+   "published": "2026-11-27T07:37:42.885884+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -23,7 +23,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-27T02:09:57.115616+00:00",
+   "published": "2026-11-27T07:37:42.885869+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -41,7 +41,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-27T02:09:57.115604+00:00",
+   "published": "2026-11-27T07:37:42.885844+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -59,7 +59,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T02:09:56.142506+00:00",
+   "published": "2026-11-27T07:37:42.194977+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -79,7 +79,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T02:09:56.142492+00:00",
+   "published": "2026-11-27T07:37:42.194958+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -97,7 +97,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T02:09:56.142481+00:00",
+   "published": "2026-11-27T07:37:42.194941+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -117,7 +117,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T02:09:56.142470+00:00",
+   "published": "2026-11-27T07:37:42.194923+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -137,7 +137,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T02:09:56.142458+00:00",
+   "published": "2026-11-27T07:37:42.194906+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -159,7 +159,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T02:09:56.142445+00:00",
+   "published": "2026-11-27T07:37:42.194888+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -179,7 +179,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T02:09:56.142432+00:00",
+   "published": "2026-11-27T07:37:42.194870+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -201,7 +201,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T02:09:56.142419+00:00",
+   "published": "2026-11-27T07:37:42.194850+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -221,7 +221,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T02:09:56.142401+00:00",
+   "published": "2026-11-27T07:37:42.194826+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -239,7 +239,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T02:09:56.142346+00:00",
+   "published": "2026-11-27T07:37:42.194776+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -255,6 +255,184 @@
    "cvss": null,
    "first_seen": "2026-11-26T07:30:51.594965+00:00",
    "id": "55a04ecbb2dbf7c5"
+  },
+  {
+   "title": "In 2027, “the agent did it” stops being an excuse",
+   "url": "https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-27T06:30:14+00:00",
+   "summary": "Enterprises will come under growing pressure to establish accountability for autonomous AI agents in 2027, with regulators, corporate boards and insurers demanding evidence of how organizations govern automated decisions, manage access privileges and prevent operational disruption, according to SailPoint’s 2027 Identity Security Predictions. The company’s Horizons of Identity Security 2026–2027 research found that 79% of enterprises have deployed AI agents in production, while just 2% have implemented identity security controls designed for them, creating what … More → The post In 2027, “the…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T07:37:50.101300+00:00",
+   "id": "7398662a36a5555a"
+  },
+  {
+   "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-27T06:04:20+00:00",
+   "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T07:37:50.101300+00:00",
+   "id": "bdba96d745bb1de4"
+  },
+  {
+   "title": "Product showcase: Norton helps Claude users uncover the telltale signs of fraud",
+   "url": "https://www.helpnetsecurity.com/2026/11/27/product-showcase-norton-claude-scam-detection/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-27T06:00:59+00:00",
+   "summary": "The Norton connector for Claude brings the company’s Genie AI-powered scam detection capabilities into the chatbot. Users can submit suspicious emails, text messages, screenshots, and links for analysis, as well as ask questions about cybersecurity, privacy, and identity protection. The integration does not require a Norton account or a separate application. Setting up the connector I tested the Norton connector using Claude on an iPhone. The integration provides three tools. The first checks links, messages, … More → The post Product showcase: Norton helps Claude users uncover the telltale…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T07:37:50.101300+00:00",
+   "id": "e1ccd20a1f2efd3c"
+  },
+  {
+   "title": "Datasenterdrama: Tre statsråder forlot møte etter tvil om habilitet",
+   "url": "https://www.digi.no/datasenter/tre-statsrader-forlot-mote-etter-tvil-om-habilitet/7189292",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-27T06:00:56+00:00",
+   "summary": "Regjeringen har vært under press for å stramme inn for datasentre. Da saker om bransjen ble behandlet, holdt tre statsråder seg unna ettersom de kunne være inhabile.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T07:37:50.101300+00:00",
+   "id": "6c8775a381623730"
+  },
+  {
+   "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
+   "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-27T05:48:20+00:00",
+   "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T07:37:50.101300+00:00",
+   "id": "706168821faab9b6"
+  },
+  {
+   "title": "US seizes nearly $17 billion in global war on scam rings",
+   "url": "https://www.helpnetsecurity.com/2026/11/27/doj-scam-crackdown-800-scammers/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-27T05:30:28+00:00",
+   "summary": "The US government has gone after more than 800 alleged scammers in what it calls its largest-ever crackdown on scams targeting Americans. The Department of Justice announced that the effort covers more than 400 cases in 85 federal districts, including new charges, guilty verdicts and sentences, and 30 defendants were extradited to the United States. American prosecutors and agents joined police in more than 10 countries to raid scam call centers and compounds abroad. The … More → The post US seizes nearly $17 billion in global war on scam rings appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-27T07:37:50.101300+00:00",
+   "id": "5dce1fd3db2e0840"
+  },
+  {
+   "title": "Trend Micro warns $7.2B Black Friday Aussie shoppers",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVVM0VlVNeEFEaDZBaXliTjBxYVkzV2FzOTNoNGNxTndVd3lJRDdWNW5QQW9vdUlJcFVieW5PTGJFcklhV3ZCZDhxMjMwdUNnaXVtZVllMTBuanBSdTNvUXhMZE1adUtUWUZDUjhjaFVzNU12c1FSdFdPdmZPNXhwNG1nMllLeWxwZnZkeHFnMTA?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-27T05:05:11+00:00",
+   "summary": "Trend Micro warns $7.2B Black Friday Aussie shoppers grafa.com",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-27T07:37:50.101300+00:00",
+   "id": "3846ef7c17b02a55"
+  },
+  {
+   "title": "AI raises new questions about what penetration testing proves",
+   "url": "https://www.helpnetsecurity.com/2026/11/27/crest-ai-threat-led-penetration-testing/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-27T05:00:32+00:00",
+   "summary": "AI is becoming an established part of threat-led penetration testing (TLPT), with 81% of surveyed providers using the technology beyond experimentation, according to research from CREST. The study, AI and the Future of Threat-Led Penetration Testing: Capability, Control and Credible Assurance, draws on responses from 26 providers and insights from two industry roundtables involving cybersecurity professionals and institutional stakeholders, with a focus on financial services. AI expands threat emulation capabilities Over the next 12 months, … More → The post AI raises new questions about…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-27T07:37:50.101300+00:00",
+   "id": "ca0dc6333c11694f"
+  },
+  {
+   "title": "Mente konkurrent drev med hærverk – nå må de selv punge ut",
+   "url": "https://www.digi.no/telekom/mente-konkurrent-drev-med-haerverk-na-ma-de-selv-punge-ut/7188503",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-27T04:00:00+00:00",
+   "summary": "Tussa IKT tapte saken der de krevde Enivest for 24 millioner kroner etter at den lille leverandøren etablerte seg i markedet i 2024.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T07:37:50.101300+00:00",
+   "id": "87378c094d9f4fdb"
+  },
+  {
+   "title": "Techgigantene faller – dette er bransjens nye favoritt",
+   "url": "https://www.digi.no/it-bransjen/kongsberg-er-it-bransjens-nye-favoritt/7188470",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-27T04:00:00+00:00",
+   "summary": "Mens forsvarssektoren klatrer til topps, faller techgigantene på listen over IT-bransjens drømmejobber.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T07:37:50.101300+00:00",
+   "id": "7236fac3e6b684ad"
   },
   {
    "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
