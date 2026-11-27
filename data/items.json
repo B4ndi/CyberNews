@@ -5,7 +5,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-27T07:37:42.885884+00:00",
+   "published": "2026-11-27T10:49:00.852973+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -23,7 +23,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-27T07:37:42.885869+00:00",
+   "published": "2026-11-27T10:49:00.852965+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -41,7 +41,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-27T07:37:42.885844+00:00",
+   "published": "2026-11-27T10:49:00.852955+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -59,7 +59,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T07:37:42.194977+00:00",
+   "published": "2026-11-27T10:49:00.330715+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -79,7 +79,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T07:37:42.194958+00:00",
+   "published": "2026-11-27T10:49:00.330705+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -97,7 +97,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T07:37:42.194941+00:00",
+   "published": "2026-11-27T10:49:00.330697+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -117,7 +117,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T07:37:42.194923+00:00",
+   "published": "2026-11-27T10:49:00.330689+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -137,7 +137,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T07:37:42.194906+00:00",
+   "published": "2026-11-27T10:49:00.330681+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -159,7 +159,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T07:37:42.194888+00:00",
+   "published": "2026-11-27T10:49:00.330673+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -179,7 +179,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T07:37:42.194870+00:00",
+   "published": "2026-11-27T10:49:00.330664+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -201,7 +201,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T07:37:42.194850+00:00",
+   "published": "2026-11-27T10:49:00.330654+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -221,7 +221,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T07:37:42.194826+00:00",
+   "published": "2026-11-27T10:49:00.330643+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -239,7 +239,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T07:37:42.194776+00:00",
+   "published": "2026-11-27T10:49:00.330607+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -255,6 +255,202 @@
    "cvss": null,
    "first_seen": "2026-11-26T07:30:51.594965+00:00",
    "id": "55a04ecbb2dbf7c5"
+  },
+  {
+   "title": "Drupal warns of new site takeover flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-27T10:10:15+00:00",
+   "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "deal",
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T10:49:08.316893+00:00",
+   "id": "30a43f231a877acd"
+  },
+  {
+   "title": "NCSC – CERT-SE veckobrev v.48",
+   "url": "https://www.cert.se/2026/11/ncsc-cert-se-veckobrev-v48.html",
+   "source": "CERT-SE",
+   "kind": "news",
+   "published": "2026-11-27T10:00:00+00:00",
+   "summary": "I veckans brev riktar vi särskild uppmärksamhet mot utvecklingen av AI-assisterade cyberangrepp och hur organisationer kan stärka sitt skydd mot dessa. Hotaktörers användning av AI möjliggör snabbare och mer effektiva angrepp, vilket ytterligare understryker vikten av ett systematiskt och grundläggande cybersäkerhetsarbete. Vi lyfter bland annat aktuella analyser och rekommendationer från Microsoft och brittiska NCSC samt vår nyligen publicerade rapport om det svenska cyberhotlandskapet.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T10:49:08.316893+00:00",
+   "id": "b17c6018c1c03294"
+  },
+  {
+   "title": "SAP confirms security incident after suspicious GitHub activity",
+   "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-27T09:56:36+00:00",
+   "summary": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-27T10:49:08.316893+00:00",
+   "id": "34ba075e7282f4ea"
+  },
+  {
+   "title": "Bulk og Skygard vinner kjempeavtale",
+   "url": "https://www.digi.no/digitalisering-og-offentlig-it/bulk-og-skygard-vinner-kjempeavtale-med-skatteetaten/7187366",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-27T09:49:35+00:00",
+   "summary": "Innkjøpet kan være verdt opptil 390 millioner kroner. Etaten skal være ute av dagens datasenteranlegg innen 24 måneder.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T10:49:08.316893+00:00",
+   "id": "c041fc0633639385"
+  },
+  {
+   "title": "Flight Centre Travel Group warns of customer data breach involving some passport details",
+   "url": "https://www.helpnetsecurity.com/2026/11/27/flight-centre-travel-group-data-breach-booking-system/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-27T09:31:44+00:00",
+   "summary": "Travellers who booked accommodation through Flight Centre and several of its leisure brands may have had their names, and in rare cases passport and health details, accessed by unknown persons, Flight Centre Travel Group (FLT) disclosed. In a statement to the Australian Securities Exchange, the Brisbane-based travel company said it is investigating “unusual activity” in a third-party accommodation booking system used by the Flight Centre brand, Travel Associates, Cruiseabout and some independent agents. Flight bookings … More → The post Flight Centre Travel Group warns of customer data…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T10:49:08.316893+00:00",
+   "id": "3e6c0975b1398ac2"
+  },
+  {
+   "title": "100,000 Potentially Impacted by Colorado Data Breach",
+   "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-11-27T09:30:54+00:00",
+   "summary": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T10:49:08.316893+00:00",
+   "id": "564b5565654ac562"
+  },
+  {
+   "title": "Top 10 Best Business Email Compromise (BEC) Protection Tools in 2026 [Ranked & Scored]",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MlFGek9uajFjRWktclNmcFA2OUJGejMtalU5ZnpqbUtZUXlibGl6NWR4M0tmMlRJcDJKb0NCM0hTODBaMWtsc2hiZnBPanBmV1B1YjR0dWpNY1NwT0tn0gFkQVVfeXFMT0stb0VSRE9laVpYUTE2NzlxS1BwRm5fcXBXVHFVQThscWlqT2htekJ6Ykk4dG1tTVJMTWlMbWc3YWJuZzd4R2d2TTd3cktEMlJyaThXTEZFckdPajJZUUhETUZBRQ?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-27T09:30:35+00:00",
+   "summary": "Top 10 Best Business Email Compromise (BEC) Protection Tools in 2026 [Ranked & Scored] CyberSecurityNews",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-27T10:49:08.316893+00:00",
+   "id": "38f910e862e586eb"
+  },
+  {
+   "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-27T09:08:16+00:00",
+   "summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-27T10:49:08.316893+00:00",
+   "id": "05f4c13650df3f7c"
+  },
+  {
+   "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
+   "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-27T08:06:58+00:00",
+   "summary": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-99362"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T10:49:08.316893+00:00",
+   "id": "15e93fc59e91b640"
+  },
+  {
+   "title": "Hex Package Manager Warns of Potential Data Breach",
+   "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-11-27T07:44:49+00:00",
+   "summary": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. The post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T10:49:08.316893+00:00",
+   "id": "c51ad7ce4d32c740"
+  },
+  {
+   "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
+   "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-11-27T07:36:14+00:00",
+   "summary": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T10:49:08.316893+00:00",
+   "id": "62ce00fb3a46f09e"
   },
   {
    "title": "In 2027, “the agent did it” stops being an excuse",
@@ -311,7 +507,7 @@
    "id": "e1ccd20a1f2efd3c"
   },
   {
-   "title": "Datasenterdrama: Tre statsråder forlot møte etter tvil om habilitet",
+   "title": "Datasenterdrama:Tre statsråder forlot møte etter tvil om habilitet",
    "url": "https://www.digi.no/datasenter/tre-statsrader-forlot-mote-etter-tvil-om-habilitet/7189292",
    "source": "digi.no",
    "kind": "news",
@@ -433,6 +629,22 @@
    "cvss": null,
    "first_seen": "2026-11-27T07:37:50.101300+00:00",
    "id": "7236fac3e6b684ad"
+  },
+  {
+   "title": "British government takes services offline following ‘cyber incident’",
+   "url": "https://therecord.media/uk-department-work-pensions-cyber-incident",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-11-27T00:00:00+00:00",
+   "summary": "The Department for Work and Pensions said Friday that it had experienced a cyber incident, with several services taken down as a precaution.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-27T10:49:08.316893+00:00",
+   "id": "875b913eba1346d0"
   },
   {
    "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
