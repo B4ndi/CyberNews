@@ -1,65 +1,11 @@
 {
  "items": [
   {
-   "title": "Kryssord og spill",
-   "url": "https://www.digi.no/hjernetrim",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-27T10:49:00.852973+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "706081277ccfad0f"
-  },
-  {
-   "title": "Dagens Lunch",
-   "url": "https://www.tu.no/tegneserier/lunch",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-27T10:49:00.852965+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "de8a78ffc471816c"
-  },
-  {
-   "title": "Dagens Dunce",
-   "url": "https://www.digi.no/tegneserier/dunce",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-27T10:49:00.852955+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "a846ec2672340383"
-  },
-  {
    "title": "CrowdStrike Named a Leader in the 2026 IDC MarketScape for Worldwide Augmented Identity Security Solutions",
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T10:49:00.330715+00:00",
+   "published": "2026-11-27T15:26:43.513583+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -79,7 +25,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T10:49:00.330705+00:00",
+   "published": "2026-11-27T15:26:43.513567+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -97,7 +43,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T10:49:00.330697+00:00",
+   "published": "2026-11-27T15:26:43.513553+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -117,7 +63,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T10:49:00.330689+00:00",
+   "published": "2026-11-27T15:26:43.513539+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -137,7 +83,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T10:49:00.330681+00:00",
+   "published": "2026-11-27T15:26:43.513524+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -159,7 +105,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T10:49:00.330673+00:00",
+   "published": "2026-11-27T15:26:43.513509+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -179,7 +125,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T10:49:00.330664+00:00",
+   "published": "2026-11-27T15:26:43.513494+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -201,7 +147,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T10:49:00.330654+00:00",
+   "published": "2026-11-27T15:26:43.513478+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -221,7 +167,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T10:49:00.330643+00:00",
+   "published": "2026-11-27T15:26:43.513459+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -239,7 +185,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-27T10:49:00.330607+00:00",
+   "published": "2026-11-27T15:26:43.513415+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -255,6 +201,380 @@
    "cvss": null,
    "first_seen": "2026-11-26T07:30:51.594965+00:00",
    "id": "55a04ecbb2dbf7c5"
+  },
+  {
+   "title": "Kryssord og spill",
+   "url": "https://www.digi.no/hjernetrim",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-27T15:26:43.503353+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "706081277ccfad0f"
+  },
+  {
+   "title": "Dagens Lunch",
+   "url": "https://www.tu.no/tegneserier/lunch",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-27T15:26:43.503340+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "de8a78ffc471816c"
+  },
+  {
+   "title": "Dagens Dunce",
+   "url": "https://www.digi.no/tegneserier/dunce",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-27T15:26:43.503323+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "a846ec2672340383"
+  },
+  {
+   "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+   "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-27T15:09:40+00:00",
+   "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "2778b393e6347199"
+  },
+  {
+   "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
+   "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-27T15:00:10+00:00",
+   "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "96edb4ed0f1cdbb3"
+  },
+  {
+   "title": "SAP plans to cut at least 10,000 jobs as it pivots to AI",
+   "url": "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-27T14:57:25+00:00",
+   "summary": "SAP is preparing to eliminate at least 10,000 positions as part of a sweeping AI restructuring, Bloomberg reports, citing people familiar with the matter. The article SAP plans to cut at least 10,000 jobs as it pivots to AI appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "880d4f99a3d488c6"
+  },
+  {
+   "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
+   "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-27T14:22:06+00:00",
+   "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "814d32c90295b943"
+  },
+  {
+   "title": "Japan’s education ministry discloses breach of government procurement system",
+   "url": "https://therecord.media/japan-education-ministry-cyberattack",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-11-27T14:15:00+00:00",
+   "summary": "Japan’s education ministry disclosed earlier this week that hackers breached its government procurement system, potentially exposing records containing business information and email addresses.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "4a82d3723014bbc0"
+  },
+  {
+   "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-11-27T14:00:00+00:00",
+   "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "3b8d0a7e0d039061"
+  },
+  {
+   "title": "FIFA hacked, cybercriminals claim access to sensitive internal records",
+   "url": "https://www.helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-27T13:21:50+00:00",
+   "summary": "Cybercriminals broke into FIFA’s systems and gained access to “a limited set of personal and business information,” world football’s governing body confirmed on Thursday. “FIFA is working closely with the relevant authorities, including law enforcement,” the Zurich-based football governing body told The Associated Press, without saying when the attack happened or what kind of information the intruders took. “FIFA condemns in the strongest possible terms the unlawful acquisition and publication of information, particularly personal data. … More → The post FIFA hacked, cybercriminals claim…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "deal"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "975d13cf6e538b4f"
+  },
+  {
+   "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
+   "url": "https://therecord.media/sap-germany-cyberattack-github",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-11-27T13:15:00+00:00",
+   "summary": "German software giant SAP confirmed a cybersecurity incident following reports that hackers infiltrated its software development infrastructure, potentially gaining access to the company’s source code.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "9a79f6f175dbf801"
+  },
+  {
+   "title": "Vi sikret PC-en og glemte mobilen",
+   "url": "https://www.digi.no/debatt/vi-sikret-pc-en-og-glemte-mobilen/7188273",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-27T13:12:54+00:00",
+   "summary": "Frysedisken kan hackes. Men hva med telefonen i lomma di?",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "629e7542114fd4ad"
+  },
+  {
+   "title": "How AI agents are testing retailers on Black Friday",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU09tTm5QTWk2VlktcjdTR3BldTRQTzFyQ0o3R3FGOHRheXFQREJxd1M4ckJ1bGZjWkwwdHNlOG1UVjlDbGN5bUppbXJoNVdWS2ZCeUpkTEVKa24tWXFQZEZqYWdqQkVVdU1EMEEzX2xqejVyMkZ5YnV6UWJDUTJUcg?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-27T12:31:39+00:00",
+   "summary": "How AI agents are testing retailers on Black Friday City AM",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "83acc32817c6c578"
+  },
+  {
+   "title": "Tvinger Google til å stoppe datasenter",
+   "url": "https://www.digi.no/datasenter/belgiske-myndigheter-tvinger-google-til-a-stoppe-bygging-av-datasenter/7189495",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-27T12:03:39+00:00",
+   "summary": "Belgiske myndigheter har beordret Google til å stanse byggingen av et datasenter sør i landet.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "1235ef3dbbb5ed87"
+  },
+  {
+   "title": "USAs luftforsvars skytjeneste hacket",
+   "url": "https://www.digi.no/sikkerhet/reuters-usas-luftforsvars-skytjeneste-hacket/7189491",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-27T12:00:28+00:00",
+   "summary": "Det amerikanske luftforsvarets skytjeneste Cloud One har blitt hacket, ifølge Reuters-kilder. Det er uklart om stjålet informasjon er på avveie.",
+   "region": "nordic",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "e788052392c14fa2"
+  },
+  {
+   "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
+   "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-27T11:49:34+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "4895aa5a5bc0ae74"
+  },
+  {
+   "title": "Microsoft removes WSUS server role in Windows Server 2028",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-27T11:18:36+00:00",
+   "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "7b714952d08e1b2f"
+  },
+  {
+   "title": "Chinese and North Korean state hackers add ARTEX AI framework to their arsenal",
+   "url": "https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-27T11:06:57+00:00",
+   "summary": "State-sponsored hacking groups tied to Beijing and Pyongyang have started running the ARTEX pentesting tool in attacks, Microsoft Threat Intelligence warned this week. Published on GitHub in July 2026 by a user going by Autumn-27, ARTEX is an LLM-driven open-source penetration testing framework that runs attacks largely on its own, with the operator setting a goal and AI agents planning and carrying out the steps needed to reach it. In November, China-based cybersecurity company ThreatBook … More → The post Chinese and North Korean state hackers add ARTEX AI framework to their arsenal…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "62401e0e429c10c8"
+  },
+  {
+   "title": "Black Friday Meets AI Shopping: Trend AI, Cohesity & Fastly",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY3RiVGZaNWk0T3ZDTnE5VHZuRG1USm9kYm1NOFRXMzE5Q0xSX05mM0N6d0dzYW51b083NTZISUFmbXp6YmRxTmNBLUpYYjgzYmNqSkRtbUF3VUpxRGpCVWhaQVFpazY3SkFtM2tSMlZEVXlkMDNzSVhWN29yQ01kMS1Jc0xQaF8tRmVGajBRSGFXTjVkNGVNUE1LODh0UQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-27T11:05:25+00:00",
+   "summary": "Black Friday Meets AI Shopping: Trend AI, Cohesity & Fastly Cyber Magazine",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "dcb4084fc186ec76"
+  },
+  {
+   "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
+   "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-11-27T11:00:00+00:00",
+   "summary": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "db4a5f90bd411011"
+  },
+  {
+   "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
+   "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-27T10:32:18+00:00",
+   "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "415efee3262bc9c4"
   },
   {
    "title": "Drupal warns of new site takeover flaw exploited in attacks",
@@ -379,6 +699,25 @@
    "cvss": null,
    "first_seen": "2026-11-27T10:49:08.316893+00:00",
    "id": "38f910e862e586eb"
+  },
+  {
+   "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
+   "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-27T09:29:30+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "supply_chain"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "99bc87f8212c6dd2"
   },
   {
    "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
@@ -563,7 +902,7 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVVM0VlVNeEFEaDZBaXliTjBxYVkzV2FzOTNoNGNxTndVd3lJRDdWNW5QQW9vdUlJcFVieW5PTGJFcklhV3ZCZDhxMjMwdUNnaXVtZVllMTBuanBSdTNvUXhMZE1adUtUWUZDUjhjaFVzNU12c1FSdFdPdmZPNXhwNG1nMllLeWxwZnZkeHFnMTA?oc=5",
    "source": "Google News: TrendAI",
    "kind": "news",
-   "published": "2026-11-27T05:05:11+00:00",
+   "published": "2026-11-27T05:09:30+00:00",
    "summary": "Trend Micro warns $7.2B Black Friday Aussie shoppers grafa.com",
    "region": "",
    "vendors": [
@@ -595,7 +934,7 @@
    "id": "ca0dc6333c11694f"
   },
   {
-   "title": "Mente konkurrent drev med hærverk – nå må de selv punge ut",
+   "title": "Mente konkurrent drev med hærverk – må selv punge ut",
    "url": "https://www.digi.no/telekom/mente-konkurrent-drev-med-haerverk-na-ma-de-selv-punge-ut/7188503",
    "source": "digi.no",
    "kind": "news",
@@ -645,6 +984,43 @@
    "cvss": null,
    "first_seen": "2026-11-27T10:49:08.316893+00:00",
    "id": "875b913eba1346d0"
+  },
+  {
+   "title": "Cyberattack disrupts global news distribution platform at France’s AFP",
+   "url": "https://therecord.media/france-afp-hit-by-cyberattack",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-11-27T00:00:00+00:00",
+   "summary": "French international news agency Agence France-Presse was hit by a cyberattack Thursday, forcing it to take offline one of its main platforms for distributing news content to media organizations worldwide.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "f9571136225a9842"
+  },
+  {
+   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "url": "https://huggingface.co/blog/video-trainium3",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-11-27T00:00:00+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-27T15:26:52.598023+00:00",
+   "id": "2d7f8b4f8454af31"
   },
   {
    "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
@@ -815,7 +1191,7 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-11-26T15:13:41+00:00",
-   "summary": "The threat actors behind the PolinRider campaign have been observed planting a Python loader in GitHub repositories, as evidence emerges that the activity may have started as far back as February 2025. \"The loader hides in a small utils package or in conftest.py,\" SafeDep said in a report published this week. \"When Python imports the file, the loader reads the newest transaction that an",
+   "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
    "region": "",
    "vendors": [],
    "title_vendors": [],
@@ -3190,22 +3566,6 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "6c270107d3982041"
-  },
-  {
-   "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-   "source": "Dark Reading",
-   "kind": "news",
-   "published": "2026-11-24T21:36:11+00:00",
-   "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
-   "region": "",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "3b8d0a7e0d039061"
   },
   {
    "title": "Colorado says cyberattack took down myColorado app, warns 150,000 had data stolen",
