@@ -5,7 +5,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T14:26:07.421921+00:00",
+   "published": "2026-11-28T19:58:11.580786+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -25,7 +25,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T14:26:07.421906+00:00",
+   "published": "2026-11-28T19:58:11.580773+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -43,7 +43,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T14:26:07.421894+00:00",
+   "published": "2026-11-28T19:58:11.580761+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -63,7 +63,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T14:26:07.421881+00:00",
+   "published": "2026-11-28T19:58:11.580750+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -83,7 +83,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T14:26:07.421870+00:00",
+   "published": "2026-11-28T19:58:11.580739+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -105,7 +105,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T14:26:07.421857+00:00",
+   "published": "2026-11-28T19:58:11.580726+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -125,7 +125,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T14:26:07.421844+00:00",
+   "published": "2026-11-28T19:58:11.580714+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -147,7 +147,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T14:26:07.421830+00:00",
+   "published": "2026-11-28T19:58:11.580700+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -167,7 +167,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T14:26:07.421813+00:00",
+   "published": "2026-11-28T19:58:11.580671+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -185,7 +185,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T14:26:07.421769+00:00",
+   "published": "2026-11-28T19:58:11.580631+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -207,7 +207,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-28T14:26:07.266785+00:00",
+   "published": "2026-11-28T19:58:11.407153+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -225,7 +225,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-28T14:26:07.266771+00:00",
+   "published": "2026-11-28T19:58:11.407141+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -243,7 +243,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-28T14:26:07.266758+00:00",
+   "published": "2026-11-28T19:58:11.407128+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -255,6 +255,97 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "a846ec2672340383"
+  },
+  {
+   "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+   "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-28T18:46:09+00:00",
+   "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the study concludes. The article New study casts doubt on how AI companies test the safety systems meant to keep their agents in check appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-28T19:58:18.419510+00:00",
+   "id": "38002046302081c6"
+  },
+  {
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-28T17:45:59+00:00",
+   "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-28T19:58:18.419510+00:00",
+   "id": "259243c742ec04c6"
+  },
+  {
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-11-28T17:45:40+00:00",
+   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-28T19:58:18.419510+00:00",
+   "id": "8b6b82f76dc9d661"
+  },
+  {
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-28T15:32:49+00:00",
+   "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-28T19:58:18.419510+00:00",
+   "id": "2607e0272e790e8e"
+  },
+  {
+   "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+   "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-28T14:45:01+00:00",
+   "summary": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results. Tao hopes for a new division of labor where AI delivers the first rough solution and humans put it in context. The article Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\" appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-28T19:58:18.419510+00:00",
+   "id": "37efe7ecca9c8e6b"
   },
   {
    "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
