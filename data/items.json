@@ -5,7 +5,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-28T02:40:31.488014+00:00",
+   "published": "2026-11-28T11:39:48.077868+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -23,7 +23,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-28T02:40:31.488006+00:00",
+   "published": "2026-11-28T11:39:48.077857+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -41,7 +41,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-28T02:40:31.487997+00:00",
+   "published": "2026-11-28T11:39:48.077844+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -59,7 +59,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T02:40:30.794269+00:00",
+   "published": "2026-11-28T11:39:47.609324+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -79,7 +79,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T02:40:30.794259+00:00",
+   "published": "2026-11-28T11:39:47.609311+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -97,7 +97,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T02:40:30.794251+00:00",
+   "published": "2026-11-28T11:39:47.609299+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -117,7 +117,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T02:40:30.794242+00:00",
+   "published": "2026-11-28T11:39:47.609287+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -137,7 +137,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T02:40:30.794233+00:00",
+   "published": "2026-11-28T11:39:47.609275+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -159,7 +159,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T02:40:30.794224+00:00",
+   "published": "2026-11-28T11:39:47.609262+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -179,7 +179,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T02:40:30.794215+00:00",
+   "published": "2026-11-28T11:39:47.609250+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -201,7 +201,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T02:40:30.794204+00:00",
+   "published": "2026-11-28T11:39:47.609237+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -221,7 +221,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T02:40:30.794171+00:00",
+   "published": "2026-11-28T11:39:47.609221+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -239,7 +239,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T02:40:30.794144+00:00",
+   "published": "2026-11-28T11:39:47.609188+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -255,6 +255,98 @@
    "cvss": null,
    "first_seen": "2026-11-26T07:30:51.594965+00:00",
    "id": "55a04ecbb2dbf7c5"
+  },
+  {
+   "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+   "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-28T11:12:30+00:00",
+   "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't fix the problem. The article Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-28T11:39:55.112718+00:00",
+   "id": "6c1021b8f88b2f28"
+  },
+  {
+   "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+   "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-28T10:48:18+00:00",
+   "summary": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation. Google Deepmind, Meta, and MIT researchers are behind the startup as the race for general-purpose robotics AI accelerates. The article Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "deal"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-28T11:39:55.112718+00:00",
+   "id": "2709044ad7d0f3ef"
+  },
+  {
+   "title": "Saksøker Apple for tyveri av forretnings-hemmeligheter",
+   "url": "https://www.digi.no/it-bransjen/open-ai-saksoker-apple-for-tyveri-av-forretningshemmeligheter/7189711",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-28T08:53:10+00:00",
+   "summary": "Open AI har stevnet Apple for mange av de samme anklagene som gikk andre veien i juli.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-28T11:39:55.112718+00:00",
+   "id": "e5cd68f5e06b69f4"
+  },
+  {
+   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-28T08:08:11+00:00",
+   "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-28T11:39:55.112718+00:00",
+   "id": "ed56aac972a34714"
+  },
+  {
+   "title": "Svenske utfordrer gigantene med ny nettlesermotor: – Helt vilt",
+   "url": "https://www.digi.no/it-bransjen/svenske-utfordrer-gigantene-med-ny-nettlesermotor-helt-vilt/7189280",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-28T04:00:00+00:00",
+   "summary": "Google Chromium og motoren Blink har lenge vært det foretrukne valget på nettet. Nå lanseres et alternativ kalt Ladybug – utviklet av svensken Andreas Kling.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-28T11:39:55.112718+00:00",
+   "id": "12596f03e0a8204f"
   },
   {
    "title": "datasette-charts 0.4a0",
@@ -5178,7 +5270,7 @@
    "source": "Google News: TrendAI",
    "kind": "news",
    "published": "2026-11-24T07:53:31+00:00",
-   "summary": "Trend Micro (TMICY) Stock Price, Chart & Analysis www.debelegger.nl",
+   "summary": "Trend Micro (TMICY) Stock Price, Chart & Analysis debelegger.nl",
    "region": "",
    "vendors": [
     "trendai"
