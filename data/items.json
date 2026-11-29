@@ -1,65 +1,11 @@
 {
  "items": [
   {
-   "title": "Kryssord og spill",
-   "url": "https://www.digi.no/hjernetrim",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-29T01:15:18.478598+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "706081277ccfad0f"
-  },
-  {
-   "title": "Dagens Lunch",
-   "url": "https://www.tu.no/tegneserier/lunch",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-29T01:15:18.478585+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "de8a78ffc471816c"
-  },
-  {
-   "title": "Dagens Dunce",
-   "url": "https://www.digi.no/tegneserier/dunce",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-29T01:15:18.478570+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "a846ec2672340383"
-  },
-  {
    "title": "CrowdStrike Named a Leader in the 2026 IDC MarketScape for Worldwide Augmented Identity Security Solutions",
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T01:15:18.221973+00:00",
+   "published": "2026-11-29T08:48:51.092617+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -79,7 +25,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T01:15:18.221956+00:00",
+   "published": "2026-11-29T08:48:51.092597+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -97,7 +43,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T01:15:18.221942+00:00",
+   "published": "2026-11-29T08:48:51.092579+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -117,7 +63,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T01:15:18.221927+00:00",
+   "published": "2026-11-29T08:48:51.092562+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -137,7 +83,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T01:15:18.221913+00:00",
+   "published": "2026-11-29T08:48:51.092545+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -159,7 +105,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T01:15:18.221897+00:00",
+   "published": "2026-11-29T08:48:51.092527+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -179,7 +125,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T01:15:18.221881+00:00",
+   "published": "2026-11-29T08:48:51.092509+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -201,7 +147,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T01:15:18.221866+00:00",
+   "published": "2026-11-29T08:48:51.092490+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -221,7 +167,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T01:15:18.221847+00:00",
+   "published": "2026-11-29T08:48:51.092466+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -239,7 +185,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T01:15:18.221803+00:00",
+   "published": "2026-11-29T08:48:51.092427+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -255,6 +201,96 @@
    "cvss": null,
    "first_seen": "2026-11-26T07:30:51.594965+00:00",
    "id": "55a04ecbb2dbf7c5"
+  },
+  {
+   "title": "Kryssord og spill",
+   "url": "https://www.digi.no/hjernetrim",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-29T08:48:50.936634+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "706081277ccfad0f"
+  },
+  {
+   "title": "Dagens Lunch",
+   "url": "https://www.tu.no/tegneserier/lunch",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-29T08:48:50.936619+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "de8a78ffc471816c"
+  },
+  {
+   "title": "Dagens Dunce",
+   "url": "https://www.digi.no/tegneserier/dunce",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-29T08:48:50.936602+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "a846ec2672340383"
+  },
+  {
+   "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+   "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-11-29T08:30:58+00:00",
+   "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-29T08:49:00.741887+00:00",
+   "id": "8ca8ad8d11133602"
+  },
+  {
+   "title": "Skjult sensor i munnen lar deg styre KI-en din i hemmelighet",
+   "url": "https://www.digi.no/kunstig-intelligens/skjult-sensor-i-munnen-lar-deg-styre-ki-en-din-i-hemmelighet/7189756",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-29T07:37:31+00:00",
+   "summary": "Vil du kunne snakke og gi kommandoer uten faktisk å si noe høyt? Da kan dennne nye sensoren være akkurat det du trenger.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-29T08:49:00.741887+00:00",
+   "id": "dbde27db9e6511cb"
   },
   {
    "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
@@ -6376,6 +6412,22 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "680b35173b971311"
+  },
+  {
+   "title": "11 Automotive Cybersecurity Companies: The 2026 Buyer’s Verdict Guide",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLSHlZVHQxeHFtRGxJVktFQWg3VDRqNkY5ejlkMWZiVVg3enFJclN3RGcyTWI3dE1yajhPSlZrbWludUtDS1JjbzM2Yi16UDhzSm95VlNpU1M1T01CWV90ZTRzYXlQTEVxRlJya9IBckFVX3lxTE9vUV80NGV5dmdYRzd6dGJGY1dEZS1SWVZORlpUalpyZzhFdTlLcTdnYjRlY3hDTDBmUGVOWGphYnc4RS1DOC1UQ0kwZEJUMEZJYkNSbDF2UFAzaERxcmp4enpnUzZVbVFIbXpkemFpV2N5UQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-23T07:55:06+00:00",
+   "summary": "11 Automotive Cybersecurity Companies: The 2026 Buyer’s Verdict Guide GBHackers News",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-29T08:49:00.741887+00:00",
+   "id": "6879b983be7878e9"
   },
   {
    "title": "12 Medical Device (IoMT) Security Solutions: The 2026 Buyer’s Verdict Guide",
