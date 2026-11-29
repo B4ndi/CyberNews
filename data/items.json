@@ -1,11 +1,65 @@
 {
  "items": [
   {
+   "title": "Kryssord og spill",
+   "url": "https://www.digi.no/hjernetrim",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-29T14:27:25.793749+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "706081277ccfad0f"
+  },
+  {
+   "title": "Dagens Lunch",
+   "url": "https://www.tu.no/tegneserier/lunch",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-29T14:27:25.793739+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "de8a78ffc471816c"
+  },
+  {
+   "title": "Dagens Dunce",
+   "url": "https://www.digi.no/tegneserier/dunce",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-29T14:27:25.793727+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "a846ec2672340383"
+  },
+  {
    "title": "CrowdStrike Named a Leader in the 2026 IDC MarketScape for Worldwide Augmented Identity Security Solutions",
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T08:48:51.092617+00:00",
+   "published": "2026-11-29T14:27:25.142392+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -25,7 +79,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T08:48:51.092597+00:00",
+   "published": "2026-11-29T14:27:25.142378+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -43,7 +97,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T08:48:51.092579+00:00",
+   "published": "2026-11-29T14:27:25.142367+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -63,7 +117,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T08:48:51.092562+00:00",
+   "published": "2026-11-29T14:27:25.142355+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -83,7 +137,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T08:48:51.092545+00:00",
+   "published": "2026-11-29T14:27:25.142343+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -105,7 +159,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T08:48:51.092527+00:00",
+   "published": "2026-11-29T14:27:25.142330+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -125,7 +179,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T08:48:51.092509+00:00",
+   "published": "2026-11-29T14:27:25.142317+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -147,7 +201,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T08:48:51.092490+00:00",
+   "published": "2026-11-29T14:27:25.142304+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -167,7 +221,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T08:48:51.092466+00:00",
+   "published": "2026-11-29T14:27:25.142288+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -185,7 +239,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T08:48:51.092427+00:00",
+   "published": "2026-11-29T14:27:25.142246+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -203,58 +257,130 @@
    "id": "55a04ecbb2dbf7c5"
   },
   {
-   "title": "Kryssord og spill",
-   "url": "https://www.digi.no/hjernetrim",
-   "source": "digi.no",
+   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+   "source": "BleepingComputer",
    "kind": "news",
-   "published": "2026-11-29T08:48:50.936634+00:00",
-   "summary": "",
-   "region": "nordic",
+   "published": "2026-11-29T14:20:29+00:00",
+   "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+   "region": "",
    "vendors": [],
    "title_vendors": [],
    "cves": [],
-   "tags": [
-    "nordic"
-   ],
+   "tags": [],
    "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "706081277ccfad0f"
+   "first_seen": "2026-11-29T14:27:32.198715+00:00",
+   "id": "efd756497fadcc75"
   },
   {
-   "title": "Dagens Lunch",
-   "url": "https://www.tu.no/tegneserier/lunch",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-29T08:48:50.936619+00:00",
-   "summary": "",
-   "region": "nordic",
+   "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+   "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-29T14:00:22+00:00",
+   "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues. The article Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\" appeared first on The Decoder .",
+   "region": "",
    "vendors": [],
    "title_vendors": [],
    "cves": [],
    "tags": [
-    "nordic"
+    "ai_industry",
+    "ai_security"
    ],
    "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "de8a78ffc471816c"
+   "first_seen": "2026-11-29T14:27:32.198715+00:00",
+   "id": "8b3104494f90e343"
   },
   {
-   "title": "Dagens Dunce",
-   "url": "https://www.digi.no/tegneserier/dunce",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-29T08:48:50.936602+00:00",
-   "summary": "",
-   "region": "nordic",
+   "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+   "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-29T12:37:38+00:00",
+   "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages coding work tied to AI development appeared first on The Decoder .",
+   "region": "",
    "vendors": [],
    "title_vendors": [],
    "cves": [],
    "tags": [
-    "nordic"
+    "ai_industry",
+    "ai_security"
    ],
    "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "a846ec2672340383"
+   "first_seen": "2026-11-29T14:27:32.198715+00:00",
+   "id": "321f625cc7683ec8"
+  },
+  {
+   "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+   "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-29T11:12:57+00:00",
+   "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-29T14:27:32.198715+00:00",
+   "id": "4fb359c246a52668"
+  },
+  {
+   "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+   "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-29T10:14:12+00:00",
+   "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering whether their math moment has arrived appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-29T14:27:32.198715+00:00",
+   "id": "312b73ba78023b0f"
+  },
+  {
+   "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+   "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-29T09:35:23+00:00",
+   "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-29T14:27:32.198715+00:00",
+   "id": "ec72820f3f6fe8db"
+  },
+  {
+   "title": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
+   "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-29T09:00:10+00:00",
+   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to exploit that bug again. If the second agent can’t prove the bug is real or rule it out, Xalgorix keeps the finding and flags it for a person … More → The post Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-29T14:27:32.198715+00:00",
+   "id": "b6726712486603b9"
   },
   {
    "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
@@ -511,6 +637,22 @@
    "cvss": null,
    "first_seen": "2026-11-28T11:39:55.112718+00:00",
    "id": "12596f03e0a8204f"
+  },
+  {
+   "title": "What is CyberStrikeAI? The open-source AI hacking tool named in Switzerland's warning",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTVpmUy1pNE1yaVVmR2N6OXNJcS1FcUtIc0V6OFBDcU1YRDRGUDJrSVZEQXEyeGZSQXM3eTVqRXp0QU92VDBtME43eFhpaWxfVjZqQnJQUjUyLUs1OGl6QWVjZFJjdmxrY0h2MXBKeS12LWNQM1FEelpuVzVYeDhTTFpVWnhlX1Zsb05heGpJakFwb3RqMWZPeEVqTTJ6VTNSWldZY2NTcFQ5eklpNVNfMC1Jd1RpZw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-28T02:46:55+00:00",
+   "summary": "What is CyberStrikeAI? The open-source AI hacking tool named in Switzerland's warning Nacionale",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-29T14:27:32.198715+00:00",
+   "id": "eaed6b3f6060ba94"
   },
   {
    "title": "datasette-charts 0.4a0",
@@ -1362,6 +1504,22 @@
    "id": "62ce00fb3a46f09e"
   },
   {
+   "title": "Top 10 Best Business Email Compromise (BEC) Protection Tools in 2026 [Ranked & Scored]",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LLW9FUkRPZWlaWFExNjc5cUtQcEZuX3FwV1RxVUE4bHFpak9obXpCemJJOHRtbU1STE1pTG1nN2Fibmc3eEdndk03d3JLRDJScmk4V0xGRXJHT2oyWVFIRE1GQUXSAWRBVV95cUxPSy1vRVJET2VpWlhRMTY3OXFLUHBGbl9xcFdUcVVBOGxxaWpPaG16QnpiSTh0bW1NUkxNaUxtZzdhYm5nN3hHZ3ZNN3dyS0QyUnJpOFdMRkVyR09qMllRSERNRkFF?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-27T07:30:55+00:00",
+   "summary": "Top 10 Best Business Email Compromise (BEC) Protection Tools in 2026 [Ranked & Scored] CyberSecurityNews",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-29T14:27:32.198715+00:00",
+   "id": "808f8f15a504cda6"
+  },
+  {
    "title": "In 2027, “the agent did it” stops being an excuse",
    "url": "https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/",
    "source": "Help Net Security",
@@ -1736,6 +1894,38 @@
    "cvss": null,
    "first_seen": "2026-11-26T18:59:14.677125+00:00",
    "id": "8399c78e0a541262"
+  },
+  {
+   "title": "9766 Stock Price and Chart — TSE:9766",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vRmllY3YyY3ZSUVZtTm5KN2NXNzFVNUpGSmlheFBnTS0zMmJjX3NCSGR4Q21QOWNhM2pXeTVCRXVlZ1VJMnpxMGNXQlFyTUpiYXVwN0xvN0Y?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-26T16:40:02+00:00",
+   "summary": "9766 Stock Price and Chart — TSE:9766 TradingView",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-29T14:27:32.198715+00:00",
+   "id": "2dd554b647e6def0"
+  },
+  {
+   "title": "9684 Stock Price and Chart — TSE:9684",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYRjl6bnpNWUwtWGtHMXFDRkFaaEFUci1hc1ZSOUJhaUhfOUVxZ2VkbDgzT1Z4eHoyc2lqWTE3eGtkdXJUZDVlUlBPM0piT2ZNTEhSWGdJYk8?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-26T16:31:34+00:00",
+   "summary": "9684 Stock Price and Chart — TSE:9684 TradingView",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-29T14:27:32.198715+00:00",
+   "id": "0fab338f4ce09009"
   },
   {
    "title": "After OpenAI and Anthropic shut the door on their data, a Chinese AI developer is turning to Google and Meta instead",
