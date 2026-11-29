@@ -288,6 +288,21 @@
   },
   {
    "level": "critical",
+   "title": "Dogecoin price: Binance completes withdrawal recovery after October hack",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTXJQelNLUUQwQVRaSXd4RkFaY3FJa0FQdVJ3MWNua2hLd2RrbGxPNkk1ZXJVdFpneXdCaHdMaXJBMllCTXZjajFFOUJJUS1jMEpUMVp4WWxuR3liMDRUR0lNLVNQY0o4bFlEcEFMemtfQnhxc3pmcE1tcVEtVVRoVkJ5N1V2bzBZVWhZcm4yVTRKRDliY3ZyUEl0dWxOZWM3aUV5aEZFWktxY0ZQbTVFcndfcVE0QW9OY3RycEdZTW55TjRIVEhGX2hjSnN5Zw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-11-28T12:10:07+00:00",
+   "reason": "Binance: hack",
+   "id": "c0f22e34d4f1125c",
+   "first_seen": "2026-11-29T08:48:32.392673+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "CZ says Binance lost focus on security before $6.3B hack",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4VlVZT2xhWEE0aUxQUG1ERWhHaU9Rdk5NbnJNSHl0MFVBQlFkREhUYWdlSUxjY0VXZUlJMUY2N29FM2wxS0RKdWtoQ1lzZGxDU29reHVnWHc3WXJ4MXpLMC01VGpvWVpPMTFCQ1JHektZN3g4aE9hdUxVWQ?oc=5",
    "source": "Google News: Binance risk",
@@ -439,6 +454,21 @@
   },
   {
    "level": "critical",
+   "title": "Crypto Weekly Roundup: DOJ Targets Binance Hack Funds, UK Eyes DeFi",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWU5BeUVWaERvRF9NcWNhUUdCSnBPM0VtNllIVkhyYzNLQ0VJTGxDOEhJUGx4cUFpZzdGNGFqX1BTN3FRSTZldzJlOXZfVjNKaTNkRmVDTWdSbThHZ21vQmcxZHMzcVZrbDlhU2dhVU9mcHJuZVg3ZGxpRnRncVM3OHBsMXVaVE1CdERtSFhCdmw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-11-28T09:45:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "c3f88c0f24e370ca",
+   "first_seen": "2026-11-29T08:48:32.392673+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "Researchers trace Binance hack funds through THORChain—but swaps aren’t a payday",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDb3luZlVmRGVHS2NOeE9lNERZSjhWalZHeHZTdy1lS2JBcnpPcFFscnN0UjlYY2xNRjJsZVpLNTA0T0JJNnNiSGp6S20zVWNfV3c?oc=5",
    "source": "Google News: Binance risk",
@@ -543,6 +573,21 @@
    "incident": "binance:hack"
   },
   {
+   "level": "critical",
+   "title": "BNB price: Binance completes withdrawal recovery after October hack",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb0NfSmV0NXhDRHhBUjhtOWtRaGNDb282Z0k4U29hT3lnckZNa2ZBQVZGalFuOUppT3FEcG5DQmFPSUMtNVl2N0RGQXBJQ3h0bnJJYXNRakxQWkhIOEt0VWFHS2Y5S2ZXTFhRZWE1QWZNaU05UkRsTF9DU2RsaFFJUjZ2VkR1cE5Ec2V3MXluOG5HNjJEQW5ISnNjM1gtZ2ZoRzF0YXZEVGl1UWhJSlo2TENLdlNiektBaGRCOGxVMENMZWxDV00w?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-11-28T06:11:41+00:00",
+   "reason": "Binance: hack",
+   "id": "4a1d0e09482a4ff6",
+   "first_seen": "2026-11-29T08:48:32.392673+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "warning",
    "title": "Bitcoin slips below $60K, Binance restores withdrawals, SEC sets tokenized stock talks | Weekly recap",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KR3NoMXpqRHUwUmI0QWFCSzBqWlFlYjJrbnJPTThoZmRMX2t6QmJCV1Fielg5bDg0QV9tVnR0NHNiNEFORjRuQmU3NGowcGpXUVlDNmZ0RFlkeU5JNlZDam9OLWJBSnFHOGdpUi0tM3lNeHYwSVJEVllFWXRJSFU?oc=5",
@@ -568,6 +613,7 @@
    "first_seen": "2026-11-28T11:39:33.103733+00:00",
    "sent": false,
    "sources": [
+    "Google News: Binance risk",
     "Google News: exchange hacks"
    ],
    "incident": "okx:hack"
@@ -659,6 +705,21 @@
    "sent": false,
    "sources": [
     "Google News: exchange hacks"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Crypto News Today: DOJ Targets $1.1B in Binance Hack Funds as ETF Outflows Hit Records",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcmpoa2ZVcnU5NDdXQjM3dEFaNHRBM2tUckRzY2c3dWpvd1VqTUNHMGFYVlY1d3NxRjJhOVdHdFNVMDV0RjhxTmhuWVFFMlJrUDA2UnlsVG8xMGNkZl8xekFETmxjSlBzS3FLZ0J5ZUw5WDgzV1VFZkdRcFJzLVBJbktHbk1iNTc3UW5xb25OdjVyN3J3LVBNWnVGanJGcWhYc1k3WkY0VE8xNlFDelVlSA?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-11-27T20:45:22+00:00",
+   "reason": "Binance: Hack",
+   "id": "c472245c6238c136",
+   "first_seen": "2026-11-29T08:48:32.392673+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
    ],
    "incident": "binance:hack"
   },
@@ -859,6 +920,21 @@
   },
   {
    "level": "critical",
+   "title": "Binance Ends Four-Week Withdrawal Freeze as North Korea Hack Probe Continues",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTjVLWE1tQmZrNVZ6VGt6cmZrcFg1X1dFYVhkMkdXUTJCZUdid2UyZmp5QVJ0djJoejdUMXU0TFJraHlHeVJsdUhtY3F6TV9yMVhtQU1HM284MzlKRnBqU3pTUXpDaEI3Rl9oakE0Q2thVGt4S05mZEk2dzRmSkxVMnpqMDZjendhcnNFd3FrTS1UY0xRdjB1cU56UlgzUnhFRkE?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-11-27T14:00:21+00:00",
+   "reason": "Binance: Hack",
+   "id": "15c890658055c49f",
+   "first_seen": "2026-11-29T08:48:32.392673+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack",
    "url": "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack",
    "source": "Decrypt",
@@ -869,6 +945,22 @@
    "sent": false,
    "sources": [
     "Decrypt",
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Lifts Withdrawal Suspension Four Weeks After $6.3 Billion Hack",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdVNHdE1hSzhyVWozdE1wYkEyT1RtbnJ4RURSYkNXN3hWNnEzSEhIWEtmOXhXTTI4YWtRaFVIZkk2WVVVWGlUaHkyT3FSQnRUaDJuQ1FqR1NpeXBqVWhrY1hOZk1NTFBOR056ZzdiWTlVajI5LUU2ZEo0YUZoMklxWFRQNFV6bDJtaUFUVTA2a1lfckkxNXpxZTBFSUwtYTVSaUFoWmhMNjdNVWRIaFZDSFFwQ1hnTFptLWJISEh3SFNwVmhXdEx5OXY4eXdiUlVsTVk4OF93?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-11-27T12:58:01+00:00",
+   "reason": "Binance: Hack",
+   "id": "3ad454546da4d644",
+   "first_seen": "2026-11-29T08:48:32.392673+00:00",
+   "sent": false,
+   "sources": [
     "Google News: Binance risk"
    ],
    "incident": "binance:hack"
@@ -975,6 +1067,7 @@
    "first_seen": "2026-11-27T19:55:45.871578+00:00",
    "sent": false,
    "sources": [
+    "Google News: Binance risk",
     "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
@@ -1033,6 +1126,21 @@
    "reason": "Binance: Hack",
    "id": "66b6a573e7ae0005",
    "first_seen": "2026-11-27T19:55:45.871578+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Hack 2026 Update: Launderers Move Stolen Funds via THORChain",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUzVCWTZQWXhqZnNfR2Qwb3dPUEVKU19fMEZwZ0kyWDdNeDhvVGNGQThDdVFzYXg3cnpNYTJEUmtwd0hQQXVuNjctbjdjaTlxcGtUTVNVNlEwSjZ4NDNodkVhNW1QOS1xTWNrODdMTEUwWEpxVUpsOWdOOW9rbndFWThnUm5nV0IyMTV0LVpn?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-11-27T09:42:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "ff6505521fe6c6e2",
+   "first_seen": "2026-11-29T08:48:32.392673+00:00",
    "sent": false,
    "sources": [
     "Google News: Binance risk"
