@@ -1,11 +1,65 @@
 {
  "items": [
   {
+   "title": "Kryssord og spill",
+   "url": "https://www.digi.no/hjernetrim",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-29T01:15:18.478598+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "706081277ccfad0f"
+  },
+  {
+   "title": "Dagens Lunch",
+   "url": "https://www.tu.no/tegneserier/lunch",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-29T01:15:18.478585+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "de8a78ffc471816c"
+  },
+  {
+   "title": "Dagens Dunce",
+   "url": "https://www.digi.no/tegneserier/dunce",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-29T01:15:18.478570+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "a846ec2672340383"
+  },
+  {
    "title": "CrowdStrike Named a Leader in the 2026 IDC MarketScape for Worldwide Augmented Identity Security Solutions",
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T19:58:11.580786+00:00",
+   "published": "2026-11-29T01:15:18.221973+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -25,7 +79,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T19:58:11.580773+00:00",
+   "published": "2026-11-29T01:15:18.221956+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -43,7 +97,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T19:58:11.580761+00:00",
+   "published": "2026-11-29T01:15:18.221942+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -63,7 +117,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T19:58:11.580750+00:00",
+   "published": "2026-11-29T01:15:18.221927+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -83,7 +137,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T19:58:11.580739+00:00",
+   "published": "2026-11-29T01:15:18.221913+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -105,7 +159,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T19:58:11.580726+00:00",
+   "published": "2026-11-29T01:15:18.221897+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -125,7 +179,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T19:58:11.580714+00:00",
+   "published": "2026-11-29T01:15:18.221881+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -147,7 +201,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T19:58:11.580700+00:00",
+   "published": "2026-11-29T01:15:18.221866+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -167,7 +221,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T19:58:11.580671+00:00",
+   "published": "2026-11-29T01:15:18.221847+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -185,7 +239,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-28T19:58:11.580631+00:00",
+   "published": "2026-11-29T01:15:18.221803+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -201,60 +255,6 @@
    "cvss": null,
    "first_seen": "2026-11-26T07:30:51.594965+00:00",
    "id": "55a04ecbb2dbf7c5"
-  },
-  {
-   "title": "Kryssord og spill",
-   "url": "https://www.digi.no/hjernetrim",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-28T19:58:11.407153+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "706081277ccfad0f"
-  },
-  {
-   "title": "Dagens Lunch",
-   "url": "https://www.tu.no/tegneserier/lunch",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-28T19:58:11.407141+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "de8a78ffc471816c"
-  },
-  {
-   "title": "Dagens Dunce",
-   "url": "https://www.digi.no/tegneserier/dunce",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-28T19:58:11.407128+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "a846ec2672340383"
   },
   {
    "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
@@ -439,6 +439,24 @@
    "cvss": null,
    "first_seen": "2026-11-28T11:39:55.112718+00:00",
    "id": "ed56aac972a34714"
+  },
+  {
+   "title": "datasette-charts-pie 0.1a0",
+   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-11-28T06:28:23+00:00",
+   "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-29T01:15:28.439103+00:00",
+   "id": "03ae51522c063f07"
   },
   {
    "title": "Svenske utfordrer gigantene med ny nettlesermotor: – Helt vilt",
@@ -2916,6 +2934,22 @@
    "id": "e13089d7b52c9b0a"
   },
   {
+   "title": "AI Is Exposing Problems Security Has Lived With for Years",
+   "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-11-25T14:06:06+00:00",
+   "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-29T01:15:28.439103+00:00",
+   "id": "7968afa19ba35d1b"
+  },
+  {
    "title": "Tysk politi dropper kontroversiell Palantir-krigsprogramvare",
    "url": "https://www.digi.no/digitalisering-og-offentlig-it/tysk-politi-dropper-kontroversiell-palantir-krigsprogramvare/7188587",
    "source": "digi.no",
@@ -4029,6 +4063,22 @@
    "cvss": null,
    "first_seen": "2026-11-26T07:30:51.594965+00:00",
    "id": "d8d6777ecf090783"
+  },
+  {
+   "title": "What Chasing the Holy Grail of Hacking Was Like",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-11-24T23:30:19+00:00",
+   "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-29T01:15:28.439103+00:00",
+   "id": "cd4d25c27a801ea8"
   },
   {
    "title": "Three LLM inflection points in twelve months",
@@ -6489,6 +6539,26 @@
    "cvss": null,
    "first_seen": "2026-11-25T10:01:05.678294+00:00",
    "id": "11f6bcaeea0d1892"
+  },
+  {
+   "title": "Trend Micro Incorporated Stock Price Today | 4704/JPY Live Chart & News",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrOWlqM1pJeGxwQUZqWmZ3ZVRMLUhuZW9xNl94OURrd3B1ZlpON2FrWEdtS29pVkpKQmhPdmp1T0RRTnJSSENxekxhWG9PdE1pUEF4RkI1U1gtanhSeS1UMQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-22T08:00:00+00:00",
+   "summary": "Trend Micro Incorporated Stock Price Today | 4704/JPY Live Chart & News Traders Union",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-29T01:15:28.439103+00:00",
+   "id": "861598ee8a88d67b"
   },
   {
    "title": "Så mange nye jobber vil kunstig intelligens skape",
