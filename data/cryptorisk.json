@@ -259,6 +259,21 @@
   },
   {
    "level": "info",
+   "title": "Bybit withholds full postmortem on $1.46 billion hack over security risks",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNm03OEw5ZVo3alFlUTd1TUZzY1hpcjhNNnRBYjdwbm1XTzhpQ1hXOUdjQ2hRVWh5VmhheWFVamFrQW9VVTFVZXF6ZFhUeE1kdU5PUHZkdDBzRGZuNzRqU0FUVDhYWUpTRjU2M3JLTkpzVTJ4QTZVQVlmM3NpZnhpOTg1Ukx2T2hiTE1WWVJfWkhXWDlrTVhBMzdYTGo2SWw1a3c?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-11-28T14:11:25+00:00",
+   "reason": "other exchange: hack",
+   "id": "64d4b57cc9096685",
+   "first_seen": "2026-11-30T00:06:58.005503+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "bybit:hack"
+  },
+  {
+   "level": "info",
    "title": "Bybit crypto exchange will not release report on $1.46 billion hack — CoinDesk",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYjJjVXd2MzRtb0xJdUM5dEl3V0dUZVgyQjRnWHJiZ05MdjlkSUhhUkxmWV9GN3dsM0ZmVjVoRG9Hbi1rSUJXRU9qcnlsblhEdGRMNWd5U18zX0hRREowUzl1TFFaTEZDVWxDaDltd0tHcGd0SzRneGJ6UlVtR2pzbVUxbnRLZXhSMzA3VzJZcjRlZHBxMEN1Zk9nSFZ6SW9fcDNUSw?oc=5",
    "source": "Google News: exchange hacks",
