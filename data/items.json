@@ -5,7 +5,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-29T17:46:16.943528+00:00",
+   "published": "2026-11-30T00:07:18.242093+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -23,7 +23,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-29T17:46:16.943518+00:00",
+   "published": "2026-11-30T00:07:18.242082+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -41,7 +41,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-29T17:46:16.943505+00:00",
+   "published": "2026-11-30T00:07:18.242069+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -59,7 +59,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T17:46:16.534173+00:00",
+   "published": "2026-11-30T00:07:17.820680+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -79,7 +79,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T17:46:16.534160+00:00",
+   "published": "2026-11-30T00:07:17.820666+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -97,7 +97,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T17:46:16.534148+00:00",
+   "published": "2026-11-30T00:07:17.820654+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -117,7 +117,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T17:46:16.534137+00:00",
+   "published": "2026-11-30T00:07:17.820643+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -137,7 +137,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T17:46:16.534126+00:00",
+   "published": "2026-11-30T00:07:17.820631+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -159,7 +159,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T17:46:16.534114+00:00",
+   "published": "2026-11-30T00:07:17.820618+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -179,7 +179,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T17:46:16.534102+00:00",
+   "published": "2026-11-30T00:07:17.820593+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -201,7 +201,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T17:46:16.534090+00:00",
+   "published": "2026-11-30T00:07:17.820580+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -221,7 +221,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T17:46:16.534073+00:00",
+   "published": "2026-11-30T00:07:17.820563+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -239,7 +239,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-29T17:46:16.534030+00:00",
+   "published": "2026-11-30T00:07:17.820518+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -257,12 +257,48 @@
    "id": "55a04ecbb2dbf7c5"
   },
   {
-   "title": "A 21-member cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-11-29T23:58:09+00:00",
+   "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T00:07:34.808965+00:00",
+   "id": "c14e84e29b082da2"
+  },
+  {
+   "title": "sqlite-utils 4.2.2",
+   "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-11-29T22:28:22+00:00",
+   "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T00:07:34.808965+00:00",
+   "id": "ce156a41a2a42c06"
+  },
+  {
+   "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
    "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
    "source": "The Decoder",
    "kind": "ai",
-   "published": "2026-11-29T15:40:31+00:00",
-   "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger. The article A 21-member cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier appeared first on The Decoder .",
+   "published": "2026-11-29T19:04:31+00:00",
+   "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger. The article An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier appeared first on The Decoder .",
    "region": "",
    "vendors": [],
    "title_vendors": [],
@@ -691,6 +727,24 @@
    "cvss": null,
    "first_seen": "2026-11-28T11:39:55.112718+00:00",
    "id": "12596f03e0a8204f"
+  },
+  {
+   "title": "datasette-charts 0.5a0",
+   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-11-28T02:50:55+00:00",
+   "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a calendar heat map demo in Datasette Lite, showing the publish dates of releases in the Datasette package ecosystem.…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T00:07:34.808965+00:00",
+   "id": "60df473c175f5612"
   },
   {
    "title": "What is CyberStrikeAI? The open-source AI hacking tool named in Switzerland's warning",
@@ -6141,6 +6195,22 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "1ab128c432ff969e"
+  },
+  {
+   "title": "Factbox-From Symantec to Zscaler, the biggest cybersecurity acquisitions",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV19OTEF6bE9aVW5wd0MwVmo1RExyaWxxcGtrVTFveUNmQkxLT3h1MTNUZk4zYXhQaUNOTWZveXlpWXR2b3FuOXFtR2FkTXpySXdMajM1ZjFkTzBwa2FNRURxaGJ0SXpLbGxWdzA1dFVjZ1IxN0dUSlZwZlZQSlJuY0RjMnJuVzZNSnJrYzlGdzRuX0V0SzBSYVUyUmY2NkF1dUE?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-23T17:44:42+00:00",
+   "summary": "Factbox-From Symantec to Zscaler, the biggest cybersecurity acquisitions WKZO",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-30T00:07:34.808965+00:00",
+   "id": "9a28fb2c1d74ca93"
   },
   {
    "title": "RoboTrack: Point tracking for real-world robotic manipulation",
