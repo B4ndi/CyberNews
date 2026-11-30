@@ -5,7 +5,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-30T08:10:11.228338+00:00",
+   "published": "2026-11-30T08:37:32.804467+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -23,7 +23,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-30T08:10:11.228330+00:00",
+   "published": "2026-11-30T08:37:32.804456+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -41,7 +41,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-30T08:10:11.228319+00:00",
+   "published": "2026-11-30T08:37:32.804443+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -59,7 +59,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:10:11.086408+00:00",
+   "published": "2026-11-30T08:37:31.832973+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -79,7 +79,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:10:11.086398+00:00",
+   "published": "2026-11-30T08:37:31.832951+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -97,7 +97,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:10:11.086390+00:00",
+   "published": "2026-11-30T08:37:31.832932+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -117,7 +117,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:10:11.086382+00:00",
+   "published": "2026-11-30T08:37:31.832913+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -137,7 +137,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:10:11.086374+00:00",
+   "published": "2026-11-30T08:37:31.832893+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -159,7 +159,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:10:11.086365+00:00",
+   "published": "2026-11-30T08:37:31.832873+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -179,7 +179,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:10:11.086356+00:00",
+   "published": "2026-11-30T08:37:31.832853+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -201,7 +201,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:10:11.086346+00:00",
+   "published": "2026-11-30T08:37:31.832832+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -221,7 +221,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:10:11.086334+00:00",
+   "published": "2026-11-30T08:37:31.832804+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -239,7 +239,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:10:11.086288+00:00",
+   "published": "2026-11-30T08:37:31.832749+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -255,6 +255,43 @@
    "cvss": null,
    "first_seen": "2026-11-26T07:30:51.594965+00:00",
    "id": "55a04ecbb2dbf7c5"
+  },
+  {
+   "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+   "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-11-30T08:22:53+00:00",
+   "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T08:37:41.009498+00:00",
+   "id": "9413ce11cce457bd"
+  },
+  {
+   "title": "Mulig angrep på programvaregigant: Norske selskaper følger utviklingen tett",
+   "url": "https://www.digi.no/sikkerhet/norske-selskaper-folger-mulig-sap-angrep-tett/7189868",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-30T08:04:28+00:00",
+   "summary": "Hydro, Coop, Hemit og Aker BP følger tett med etter at programvaregiganten SAP skal ha blitt utsatt for et angrep.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T08:37:41.009498+00:00",
+   "id": "cc6dd57c1204b7b6"
   },
   {
    "title": "AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete",
