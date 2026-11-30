@@ -1,11 +1,65 @@
 {
  "items": [
   {
+   "title": "Kryssord og spill",
+   "url": "https://www.digi.no/hjernetrim",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-30T21:22:44.147945+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "706081277ccfad0f"
+  },
+  {
+   "title": "Dagens Lunch",
+   "url": "https://www.tu.no/tegneserier/lunch",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-30T21:22:44.147935+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "de8a78ffc471816c"
+  },
+  {
+   "title": "Dagens Dunce",
+   "url": "https://www.digi.no/tegneserier/dunce",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-30T21:22:44.147923+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "a846ec2672340383"
+  },
+  {
    "title": "Inside Falcon AI Gateway: One Control Point for AI Traffic",
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T17:16:12.220038+00:00",
+   "published": "2026-11-30T21:22:44.046472+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -23,7 +77,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T17:16:12.220030+00:00",
+   "published": "2026-11-30T21:22:44.046460+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -43,7 +97,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T17:16:12.220021+00:00",
+   "published": "2026-11-30T21:22:44.046447+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -63,7 +117,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T17:16:12.220012+00:00",
+   "published": "2026-11-30T21:22:44.046435+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -85,7 +139,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T17:16:12.220004+00:00",
+   "published": "2026-11-30T21:22:44.046423+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -105,7 +159,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T17:16:12.219995+00:00",
+   "published": "2026-11-30T21:22:44.046410+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -127,7 +181,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T17:16:12.219986+00:00",
+   "published": "2026-11-30T21:22:44.046397+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -147,7 +201,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T17:16:12.219977+00:00",
+   "published": "2026-11-30T21:22:44.046383+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -165,7 +219,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T17:16:12.219960+00:00",
+   "published": "2026-11-30T21:22:44.046361+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -187,7 +241,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T17:16:12.219939+00:00",
+   "published": "2026-11-30T21:22:44.046325+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -203,58 +257,212 @@
    "id": "17d9c02171bd1ced"
   },
   {
-   "title": "Kryssord og spill",
-   "url": "https://www.digi.no/hjernetrim",
-   "source": "digi.no",
+   "title": "Ghana warns of cyberattacks on financial system amid banking disruptions",
+   "url": "https://therecord.media/ghana-cyberattack-financial-system",
+   "source": "The Record",
    "kind": "news",
-   "published": "2026-11-30T17:16:12.101931+00:00",
-   "summary": "",
-   "region": "nordic",
+   "published": "2026-11-30T21:15:00+00:00",
+   "summary": "Ghana’s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country’s central bank warned.",
+   "region": "",
    "vendors": [],
    "title_vendors": [],
    "cves": [],
-   "tags": [
-    "nordic"
-   ],
+   "tags": [],
    "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "706081277ccfad0f"
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "b4ac4b64127006b2"
   },
   {
-   "title": "Dagens Lunch",
-   "url": "https://www.tu.no/tegneserier/lunch",
-   "source": "digi.no",
+   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+   "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+   "source": "BleepingComputer",
    "kind": "news",
-   "published": "2026-11-30T17:16:12.101922+00:00",
-   "summary": "",
-   "region": "nordic",
+   "published": "2026-11-30T20:18:59+00:00",
+   "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+   "region": "",
    "vendors": [],
    "title_vendors": [],
    "cves": [],
    "tags": [
-    "nordic"
+    "breach",
+    "eu"
    ],
    "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "de8a78ffc471816c"
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "673003d00ddaad4f"
   },
   {
-   "title": "Dagens Dunce",
-   "url": "https://www.digi.no/tegneserier/dunce",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-30T17:16:12.101913+00:00",
-   "summary": "",
-   "region": "nordic",
+   "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+   "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-30T20:00:35+00:00",
+   "summary": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to more than 10 GW and launch its first Starmind satellite in 2027. The article SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August appeared first on The Decoder .",
+   "region": "",
    "vendors": [],
    "title_vendors": [],
    "cves": [],
    "tags": [
-    "nordic"
+    "ai_industry"
    ],
    "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "a846ec2672340383"
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "903bb66aa632beb3"
+  },
+  {
+   "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+   "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-30T19:38:08+00:00",
+   "summary": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds. Sam Altman, Greg Brockman, and OpenAI say they would rather forgo superintelligence \"than build it in a way that surrenders humanity’s control over its own future.\" The article OpenAI would rather have no superintelligence than one that takes control from humanity appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "eb0fad5dcaad8b02"
+  },
+  {
+   "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+   "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-11-30T19:36:32+00:00",
+   "summary": "An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "54346e3ca581f1a6"
+  },
+  {
+   "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+   "url": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-11-30T19:15:23+00:00",
+   "summary": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "7ff1590fc7207426"
+  },
+  {
+   "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+   "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-30T19:10:31+00:00",
+   "summary": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now. The article Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "41d8b4af0dd3a005"
+  },
+  {
+   "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+   "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-11-30T18:55:41+00:00",
+   "summary": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "a4f4766283a1bc3c"
+  },
+  {
+   "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-11-30T18:38:45+00:00",
+   "summary": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "fe5e955290a45ae5"
+  },
+  {
+   "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+   "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-11-30T18:27:07+00:00",
+   "summary": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in AI-Assisted Attack appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "7813c8af0ad22a07"
+  },
+  {
+   "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+   "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-30T17:53:41+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "b4b4304da4422384"
+  },
+  {
+   "title": "How agents are reshaping software engineering",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "source": "Google AI Blog",
+   "kind": "ai",
+   "published": "2026-11-30T17:00:00+00:00",
+   "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "8aca65860ea3c350"
   },
   {
    "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
@@ -273,6 +481,22 @@
    "cvss": null,
    "first_seen": "2026-11-30T17:16:21.359264+00:00",
    "id": "36ca70b15eec0f2f"
+  },
+  {
+   "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+   "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-30T16:38:52+00:00",
+   "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "b1fc74a6628a0ef6"
   },
   {
    "title": "The Best Cyber Monday Cybersecurity Deals Can Save You Up to 86% Off Trend Micro, 75% Off Norton, and More",
@@ -829,6 +1053,68 @@
    "id": "ca4672140bbbae46"
   },
   {
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-11-30T12:00:00+00:00",
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Information Disclosure Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-125160",
+    "CVE-2026-61500"
+   ],
+   "tags": [
+    "regulation",
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "abe2cb94c351aff7"
+  },
+  {
+   "title": "KEV: TYPO3 TYPO3 CMS — TYPO3 CMS Information Disclosure Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+   "source": "CISA KEV",
+   "kind": "kev",
+   "published": "2026-11-30T12:00:00+00:00",
+   "summary": "CVE-2026-125160 added to CISA's Known Exploited Vulnerabilities catalog on 2026-11-30. TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (federal due date 2026-12-14).",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-125160"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "5f54df98e356541e"
+  },
+  {
+   "title": "KEV: Rejetto HTTP File Server (HFS) — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+   "source": "CISA KEV",
+   "kind": "kev",
+   "published": "2026-11-30T12:00:00+00:00",
+   "summary": "CVE-2026-61500 added to CISA's Known Exploited Vulnerabilities catalog on 2026-11-30. Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (federal due date 2026-12-03).",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-61500"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "c6956696e23826bb"
+  },
+  {
    "title": "Com group leader gets 14.5 years for blackmailing young girls",
    "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
    "source": "BleepingComputer",
@@ -1115,6 +1401,25 @@
    "id": "dc762176ac053687"
   },
   {
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-11-30T08:00:00+00:00",
+   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "56ed04547c658dca"
+  },
+  {
    "title": "Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents",
    "url": "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/",
    "source": "Help Net Security",
@@ -1232,6 +1537,42 @@
    "cvss": null,
    "first_seen": "2026-11-30T08:10:19.854631+00:00",
    "id": "fe05d4975d7224b2"
+  },
+  {
+   "title": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "42e75c4eeacc3a39"
+  },
+  {
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-11-30T00:00:00+00:00",
+   "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "e1c113cf7eac76ad"
   },
   {
    "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
@@ -1947,7 +2288,7 @@
    "id": "2aeb5c7ea9b3194e"
   },
   {
-   "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+   "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
    "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
    "source": "Dark Reading",
    "kind": "news",
@@ -2049,22 +2390,6 @@
    "cvss": null,
    "first_seen": "2026-11-27T15:26:52.598023+00:00",
    "id": "4a82d3723014bbc0"
-  },
-  {
-   "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-   "source": "Dark Reading",
-   "kind": "news",
-   "published": "2026-11-27T14:00:00+00:00",
-   "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
-   "region": "",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "3b8d0a7e0d039061"
   },
   {
    "title": "FIFA hacked, cybercriminals claim access to sensitive internal records",
@@ -2323,6 +2648,24 @@
    "id": "62401e0e429c10c8"
   },
   {
+   "title": "Chinese and North Korean state hackers add ARTEX AI framework to their arsenal",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZmFIZkQ5YXhaTnd3RURxdDlkUG1OM3JaOE1uNlJ0TUxiX1lUaEFzMkNCNHdZQkZtbm41WU84SlN6azNEVEowRWsxdmlwZFVjQ1NvSF9zX1NNdFJoLWFLc184anhWc0dQLXhaaGtScHBCZEZkVzhER1FpaFItQVllZ05YTWQ2RzhZcWV4YW5aUlRVM240SXFZZmotdE5NWjJFR3Z1bg?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-27T11:06:57+00:00",
+   "summary": "Chinese and North Korean state hackers add ARTEX AI framework to their arsenal Help Net Security",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T21:22:51.300066+00:00",
+   "id": "fc6be1c6f1fe4eb6"
+  },
+  {
    "title": "Black Friday Meets AI Shopping: Trend AI, Cohesity & Fastly",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY3RiVGZaNWk0T3ZDTnE5VHZuRG1USm9kYm1NOFRXMzE5Q0xSX05mM0N6d0dzYW51b083NTZISUFmbXp6YmRxTmNBLUpYYjgzYmNqSkRtbUF3VUpxRGpCVWhaQVFpazY3SkFtM2tSMlZEVXlkMDNzSVhWN29yQ01kMS1Jc0xQaF8tRmVGajBRSGFXTjVkNGVNUE1LODh0UQ?oc=5",
    "source": "Google News: TrendAI",
@@ -2482,22 +2825,6 @@
    "id": "564b5565654ac562"
   },
   {
-   "title": "Top 10 Best Business Email Compromise (BEC) Protection Tools in 2026 [Ranked & Scored]",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MlFGek9uajFjRWktclNmcFA2OUJGejMtalU5ZnpqbUtZUXlibGl6NWR4M0tmMlRJcDJKb0NCM0hTODBaMWtsc2hiZnBPanBmV1B1YjR0dWpNY1NwT0tn0gFkQVVfeXFMT0stb0VSRE9laVpYUTE2NzlxS1BwRm5fcXBXVHFVQThscWlqT2htekJ6Ykk4dG1tTVJMTWlMbWc3YWJuZzd4R2d2TTd3cktEMlJyaThXTEZFckdPajJZUUhETUZBRQ?oc=5",
-   "source": "Google News: Darktrace",
-   "kind": "news",
-   "published": "2026-11-27T09:30:35+00:00",
-   "summary": "Top 10 Best Business Email Compromise (BEC) Protection Tools in 2026 [Ranked & Scored] CyberSecurityNews",
-   "region": "",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "first_seen": "2026-11-27T10:49:08.316893+00:00",
-   "id": "38f910e862e586eb"
-  },
-  {
    "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
    "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
    "source": "The Hacker News",
@@ -2603,6 +2930,22 @@
    "cvss": null,
    "first_seen": "2026-11-29T14:27:32.198715+00:00",
    "id": "808f8f15a504cda6"
+  },
+  {
+   "title": "Top 10 Best Business Email Compromise (BEC) Protection Tools in 2026 [Ranked & Scored]",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MlFGek9uajFjRWktclNmcFA2OUJGejMtalU5ZnpqbUtZUXlibGl6NWR4M0tmMlRJcDJKb0NCM0hTODBaMWtsc2hiZnBPanBmV1B1YjR0dWpNY1NwT0tn0gFkQVVfeXFMT0stb0VSRE9laVpYUTE2NzlxS1BwRm5fcXBXVHFVQThscWlqT2htekJ6Ykk4dG1tTVJMTWlMbWc3YWJuZzd4R2d2TTd3cktEMlJyaThXTEZFckdPajJZUUhETUZBRQ?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-27T07:23:34+00:00",
+   "summary": "Top 10 Best Business Email Compromise (BEC) Protection Tools in 2026 [Ranked & Scored] CyberSecurityNews",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-27T10:49:08.316893+00:00",
+   "id": "38f910e862e586eb"
   },
   {
    "title": "In 2027, “the agent did it” stops being an excuse",
@@ -3477,7 +3820,7 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-11-26T07:02:34+00:00",
-   "summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states",
+   "summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states",
    "region": "",
    "vendors": [],
    "title_vendors": [],
@@ -5477,6 +5820,22 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "6c270107d3982041"
+  },
+  {
+   "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-11-24T21:36:11+00:00",
+   "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "3b8d0a7e0d039061"
   },
   {
    "title": "Colorado says cyberattack took down myColorado app, warns 150,000 had data stolen",
