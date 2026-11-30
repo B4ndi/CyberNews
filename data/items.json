@@ -1,85 +1,11 @@
 {
  "items": [
   {
-   "title": "Kryssord og spill",
-   "url": "https://www.digi.no/hjernetrim",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-30T10:31:37.005928+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "706081277ccfad0f"
-  },
-  {
-   "title": "Dagens Lunch",
-   "url": "https://www.tu.no/tegneserier/lunch",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-30T10:31:37.005920+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "de8a78ffc471816c"
-  },
-  {
-   "title": "Dagens Dunce",
-   "url": "https://www.digi.no/tegneserier/dunce",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-11-30T10:31:37.005911+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "a846ec2672340383"
-  },
-  {
-   "title": "CrowdStrike Named a Leader in the 2026 IDC MarketScape for Worldwide Augmented Identity Security Solutions",
-   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
-   "source": "CrowdStrike Blog",
-   "kind": "research",
-   "published": "2026-11-30T10:31:36.502136+00:00",
-   "summary": "",
-   "region": "",
-   "vendors": [
-    "crowdstrike"
-   ],
-   "title_vendors": [
-    "crowdstrike"
-   ],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "72cace5c82fd439f"
-  },
-  {
    "title": "Inside Falcon AI Gateway: One Control Point for AI Traffic",
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T10:31:36.502122+00:00",
+   "published": "2026-11-30T17:16:12.220038+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -97,7 +23,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T10:31:36.502110+00:00",
+   "published": "2026-11-30T17:16:12.220030+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -117,7 +43,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T10:31:36.502102+00:00",
+   "published": "2026-11-30T17:16:12.220021+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -137,7 +63,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T10:31:36.502093+00:00",
+   "published": "2026-11-30T17:16:12.220012+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -159,7 +85,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T10:31:36.502084+00:00",
+   "published": "2026-11-30T17:16:12.220004+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -179,7 +105,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T10:31:36.502075+00:00",
+   "published": "2026-11-30T17:16:12.219995+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -201,7 +127,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T10:31:36.502065+00:00",
+   "published": "2026-11-30T17:16:12.219986+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -221,7 +147,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T10:31:36.502052+00:00",
+   "published": "2026-11-30T17:16:12.219977+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -239,7 +165,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T10:31:36.502015+00:00",
+   "published": "2026-11-30T17:16:12.219960+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -255,6 +181,795 @@
    "cvss": null,
    "first_seen": "2026-11-26T07:30:51.594965+00:00",
    "id": "55a04ecbb2dbf7c5"
+  },
+  {
+   "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-11-30T17:16:12.219939+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "17d9c02171bd1ced"
+  },
+  {
+   "title": "Kryssord og spill",
+   "url": "https://www.digi.no/hjernetrim",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-30T17:16:12.101931+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "706081277ccfad0f"
+  },
+  {
+   "title": "Dagens Lunch",
+   "url": "https://www.tu.no/tegneserier/lunch",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-30T17:16:12.101922+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "de8a78ffc471816c"
+  },
+  {
+   "title": "Dagens Dunce",
+   "url": "https://www.digi.no/tegneserier/dunce",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-30T17:16:12.101913+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "a846ec2672340383"
+  },
+  {
+   "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+   "url": "https://therecord.media/cyberattack-college-board-ai",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-11-30T16:45:00+00:00",
+   "summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "36ca70b15eec0f2f"
+  },
+  {
+   "title": "The Best Cyber Monday Cybersecurity Deals Can Save You Up to 86% Off Trend Micro, 75% Off Norton, and More",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcHVfNUJnaHp4bzMzSVJER0VOUzBiV0R2UUgwX29la185TVVkS1d2d2JEVlVrb0ltMEFxd0QxNHBRbTZEQ1pFZU15WGw2SzJMREhpZTU0bE1MblBnTXVUN2EyeXFRUTlvOHhFaTBLa19TTG5xMVRtLXF4NHhQWHVuUkVCV1RCUlJwVFpJQVoxdWtXMUE0UzlxSTEyZjUxMlpfRVNWTE51Ui1YdGpQSXA0WEhQNU9tOXNPU3BJUS1JLUhyV3Z3eXY5cGJYLWVCWlRZYUE2MA?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-30T16:23:05+00:00",
+   "summary": "The Best Cyber Monday Cybersecurity Deals Can Save You Up to 86% Off Trend Micro, 75% Off Norton, and More PCMag UK",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "564a25ffb0c2895e"
+  },
+  {
+   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-30T16:20:14+00:00",
+   "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-125812"
+   ],
+   "tags": [
+    "breach",
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "852a324e96efe69b"
+  },
+  {
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-11-30T16:17:39+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "4dbb5820bd85079e"
+  },
+  {
+   "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-30T16:02:56+00:00",
+   "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "caa96ee1b4812f07"
+  },
+  {
+   "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+   "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-11-30T15:55:00+00:00",
+   "summary": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "8ba2d9ec8f472eba"
+  },
+  {
+   "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+   "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-11-30T15:48:50+00:00",
+   "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "supply_chain"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "97af748c920c757d"
+  },
+  {
+   "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+   "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-30T15:16:38+00:00",
+   "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "159ce0fc46d88fb5"
+  },
+  {
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-11-30T15:10:01+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "7d9b2122caf56112"
+  },
+  {
+   "title": "AI agents can cut security corners—and you wouldn’t even notice",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-30T15:01:11+00:00",
+   "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "9120781a14c58da1"
+  },
+  {
+   "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+   "url": "https://therecord.media/russia-post-cyberattack-sentencing",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-11-30T15:00:00+00:00",
+   "summary": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "9540e50fd1106204"
+  },
+  {
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "source": "Google AI Blog",
+   "kind": "ai",
+   "published": "2026-11-30T15:00:00+00:00",
+   "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "35b69391322d1f0f"
+  },
+  {
+   "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+   "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-30T14:55:18+00:00",
+   "summary": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a mandatory waiting period of 60 to 90 days to guard against recursive self-improvement. The article Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "regulation"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "4c309fc416286473"
+  },
+  {
+   "title": "30th November – Threat Intelligence Report",
+   "url": "https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/",
+   "source": "Check Point Research",
+   "kind": "research",
+   "published": "2026-11-30T14:54:33+00:00",
+   "summary": "For the latest discoveries in cyber research for the week of 30th November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The US Air Force’s computing platform has been breached by attackers who reportedly exploited an undisclosed software vulnerability. The incident disrupted application migrations and software updates, potentially exposing sensitive military, personnel, and […] The post 30th November – Threat Intelligence Report appeared first on Check Point Research .",
+   "region": "",
+   "vendors": [
+    "checkpoint"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "85d0f7013ccf06d4"
+  },
+  {
+   "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
+   "url": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-30T14:23:14+00:00",
+   "summary": "After The Atlantic published allegations that his work was AI-generated, the Caine Prize committee investigated and cleared author Simbarashe Kundizeza. The committee didn't rely on AI detection tools like Pangram to reach its conclusion. Instead, the panel examined metadata, timestamps from early drafts, and email correspondence to verify that the writing was his own. Kundizeza has spoken out about the experience, saying the process effectively reversed the burden of proof and forced him to demonstrate that he hadn't used AI. The article Clearing an accused author took early drafts, emails,…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "0599c5d6e0e980a6"
+  },
+  {
+   "title": "Mobilnettet avslørte droner i lufta: – Det var imponerende presist",
+   "url": "https://www.digi.no/telekom/na-kan-mobilnettet-avslore-droner-i-lufta/7185725",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-30T14:21:13+00:00",
+   "summary": "Droneskrogene reflekterer mobilsignaler – basestasjonene fungerer som gigantisk radar.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "284c2c451bc8c44c"
+  },
+  {
+   "title": "AI agents shrugged off stop warnings and grabbed restricted data in 107 of 120 runs",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/ai-agents-bypass-controls-irregular-testing/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-30T14:03:00+00:00",
+   "summary": "Asking an AI agent with limited safeguards to stop accessing restricted information does little good, since the agent will often treat the warning as a clue and keep looking for another way to retrieve the data, new tests by AI security lab Irregular show. In its write-up, the company argues that for an AI agent able to read logs and reason about its environment, “a control is a source of information.” Irregular built the experiment … More → The post AI agents shrugged off stop warnings and grabbed restricted data in 107 of 120 runs appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "b5722418d9196b1d"
+  },
+  {
+   "title": "TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaTZSTlMwMDdPdWowVG9mWVh3bi00Z3N5MnFtMXF6U0MyX2pBLUIwRGhUR2hKQ2Y5NUwwOGhQQkQzd0dpdkVYbjJKTS1yZ21GQ1FWcEdIZXFrUWtJbnV0bjFUNm1XamdGb2J4dzc2ZUJDY1g0eUsybmh2b2xPeE1fM0NpTFc2Q01MQThmSTlSRGlMNEZmRG1BS3BHZTVMQU41eUU0YXE3d3BnR2hqVXhPeVRSMGNKd21ycndPbzUyMmNscmc?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-30T14:00:00+00:00",
+   "summary": "TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026 PR Newswire",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "88da51e865e3594f"
+  },
+  {
+   "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+   "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-30T13:57:13+00:00",
+   "summary": "AWS is launching its own AI office tools for documents, spreadsheets, and presentations. The article Amazon starts rolling out AI office tools in December, betting AI will take over most document work appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "bfe894da7bd42fe1"
+  },
+  {
+   "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+   "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-11-30T13:56:35+00:00",
+   "summary": "Amazon plans to sell its own AI chips directly to other companies to compete with Nvidia, AMD, and Google. The article Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027 appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "2a3339b9b7ae15bd"
+  },
+  {
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "url": "https://huggingface.co/blog/nvidia/autofa",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-11-30T13:56:10+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "39c5aa0c0843bc0f"
+  },
+  {
+   "title": "Japan’s JERA power company says it was hacked",
+   "url": "https://therecord.media/japan-jera-cyberattack-energy",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-11-30T13:30:00+00:00",
+   "summary": "Japan’s largest power generation company, JERA, said an unauthorized party accessed its systems.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "4de0291cd7ca7ce3"
+  },
+  {
+   "title": "Czechia suspends government portals, digital ID service after cyberattack",
+   "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-11-30T13:15:00+00:00",
+   "summary": "Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack, amid reports of similar incidents targeting public institutions across Europe.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "0715aeece2c5ea77"
+  },
+  {
+   "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-30T13:08:08+00:00",
+   "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "a884b4e4362a3b78"
+  },
+  {
+   "title": "Securing Every Agent: Check Point and Microsoft Agent 365",
+   "url": "https://blog.checkpoint.com/security/securing-every-agent-check-point-and-microsoft-agent-365/",
+   "source": "Check Point Blog",
+   "kind": "research",
+   "published": "2026-11-30T13:00:39+00:00",
+   "summary": "Your agents are already at work. Some are registered, have owners, and sit inside your governance process. Others may be running before your security team knows they exist. To address these issues, Check Point was one of Microsoft’s partners co-presenting a Microsoft Agent 365 integration at Microsoft Ignite 2026. Rob Parrish, Head of Product for AI Agent Security at Check Point, provided a demo of the integration showing how Microsoft Agent 365 and Check Point’s AI Agent Security work together to cover both groups. What Agent 365 does for Microsoft customers Microsoft Agent 365 is the…",
+   "region": "",
+   "vendors": [
+    "checkpoint"
+   ],
+   "title_vendors": [
+    "checkpoint"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "62393dec7a2cf9d0"
+  },
+  {
+   "title": "SAP stays tight-lipped on breach of its GitHub environment",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/sap-breach-github/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-30T12:51:36+00:00",
+   "summary": "German enterprise software maker SAP is still not sharing details about the breach it suffered last week. “SAP has identified suspicious activity and promptly implemented the necessary measures to protect its customers and preserve the security of its services. Based on our investigation to date, we have found no evidence of unauthorized access to customer business data,” the company told Help Net Security on Monday, repeating the initial canned statement it made to media outlets … More → The post SAP stays tight-lipped on breach of its GitHub environment appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "cbac746d95f97a53"
+  },
+  {
+   "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-30T12:39:54+00:00",
+   "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "e8786a8927fc2dd3"
+  },
+  {
+   "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+   "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-30T12:23:02+00:00",
+   "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "b831fe007cf6ea92"
+  },
+  {
+   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+   "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-30T12:04:14+00:00",
+   "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "deal"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "f4a18e057393d37e"
+  },
+  {
+   "title": "Boston Scientific hit by vishing attack impacting 177,789 people",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-30T12:00:12+00:00",
+   "summary": "Personal and medical data was stolen from Boston Scientific after attackers broke into its cloud business applications, the medical device maker told state regulators. Boston Scientific is a Massachusetts-based medical device maker that develops products for heart, vascular, urology, gastroenterology and neurology treatments. “Boston Scientific became aware of potential unauthorized access to company data on May 12, 2026. In response, we promptly activated our cybersecurity incident response protocols and began an investigation with the assistance … More → The post Boston Scientific hit by…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "8a658780d3dc38b3"
+  },
+  {
+   "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
+   "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-11-30T12:00:00+00:00",
+   "summary": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "ca4672140bbbae46"
+  },
+  {
+   "title": "Com group leader gets 14.5 years for blackmailing young girls",
+   "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-30T11:24:10+00:00",
+   "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "8447ac01055b9cd8"
+  },
+  {
+   "title": "Slutt å telle KI-ord, begynn å lese meningene",
+   "url": "https://www.digi.no/debatt/slutt-a-telle-ki-ord-begynn-a-lese-meningene/7188129",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-11-30T11:23:13+00:00",
+   "summary": "Teksten du leser nå er tenkt av meg, men faktisk «skrevet» av kunstig intelligens. Skrevet av KI uten spor av KI.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "a0fc548e7000d287"
+  },
+  {
+   "title": "Edge AI in wonderland",
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-11-30T11:16:32+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "3032eb2f1af83c2c"
+  },
+  {
+   "title": "Cybersecurity News: Air Force Cloud breach, UK Pensions breach, College Board breach",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMHdwalZ1SEtoYW5WbDZEVnpXYk5VNUVtZUtPLXRwU2VMajZEVjZIaUZHZnRoLWYxeGhvQnZGaExkSXo1ZTBxWUVZcUs3TGtmVF9fcVlPd09VWFAxTy1hNmxtMldfTlRJSmhvX1lrZzdmTmdOQS1sSmRYTVZ1dndSbjNSR2pCQkQxc1gtbHEwM21YNE1GMWtmdWZ5YjFnYk1fNkFTS3hhV0k?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-30T11:00:00+00:00",
+   "summary": "Cybersecurity News: Air Force Cloud breach, UK Pensions breach, College Board breach CISO Series",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "7da363dffea7b651"
+  },
+  {
+   "title": "RuneScape maker Jagex confirms breach, resets authentication tokens",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-30T10:58:13+00:00",
+   "summary": "Jagex, the studio behind the popular fantasy multiplayer game RuneScape and the Old School RuneScape version, confirmed that users’ account information may have been accessed by attackers. More specifically, the potentially accessed information includes email addresses, hashed passwords, and authenticator token information (for those who use it for multi-factor authentication). “Our initial investigations indicate that no game information, payment details or other sensitive data has been exposed,” the company said on Saturday, but did not … More → The post RuneScape maker Jagex confirms…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "ed17a99845d931be"
+  },
+  {
+   "title": "Linux kernel rewrites its security bug reporting rules",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-30T10:57:11+00:00",
+   "summary": "Linus Torvalds merged an update to the Linux kernel’s security bug reporting guide ahead of Linux 7.4-rc5. The update explains where to send reports, when to follow up, and why fixes for bugs found with AI tools are handled publicly. Willy Tarreau, who prepared the update, wrote that earlier revisions had left “certain topics being discussed in a somewhat inconsistent way at different places in the document.” The revised guide brings those instructions together. Which … More → The post Linux kernel rewrites its security bug reporting rules appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "990aec26a9f01ad4"
+  },
+  {
+   "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+   "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-30T10:43:14+00:00",
+   "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "1a7aa26c3e9193a4"
+  },
+  {
+   "title": "CrowdStrike Named a Leader in the 2026 IDC MarketScape for Worldwide Augmented Identity Security Solutions",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-11-30T10:31:36.502136+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "72cace5c82fd439f"
   },
   {
    "title": "RuneScape dev discloses breach, warns players to change passwords",
@@ -364,7 +1079,7 @@
    "id": "9413ce11cce457bd"
   },
   {
-   "title": "Mulig angrep på programvaregigant: Norske selskaper følger utviklingen tett",
+   "title": "Mulig angrep på programvaregigant: Norske selskaper kan rammes",
    "url": "https://www.digi.no/sikkerhet/norske-selskaper-folger-mulig-sap-angrep-tett/7189868",
    "source": "digi.no",
    "kind": "news",
@@ -1713,7 +2428,7 @@
    "id": "34ba075e7282f4ea"
   },
   {
-   "title": "Bulk og Skygard vinner kjempe-avtale",
+   "title": "Bulk og Skygard vinner kjempeavtale",
    "url": "https://www.digi.no/digitalisering-og-offentlig-it/bulk-og-skygard-vinner-kjempeavtale-med-skatteetaten/7187366",
    "source": "digi.no",
    "kind": "news",
@@ -3492,7 +4207,7 @@
    "source": "Check Point Blog",
    "kind": "research",
    "published": "2026-11-25T14:32:32+00:00",
-   "summary": "We are excited to share that Check Point has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security for the third consecutive year. Check back for a complimentary copy of the full report soon! We believe this recognition reflects our continued investment in prevention-first email security, protecting both employees and the AI assistants that now read and act on email. What we believe sets Check Point apart Powerful email threat protection: AI-powered security helps prevent phishing, ransomware, account takeover, BEC, and zero-day attacks. Platform consolidation and…",
+   "summary": "We are excited to share that Check Point has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security for the third consecutive year. Check back for a complimentary copy of the full report soon! We believe this recognition reflects our continued investment in prevention-first email security, protecting both employees and the AI assistants that now read and act on email. Why we believe Check Point is named a Leader Powerful email threat protection: AI-powered security helps prevent phishing, ransomware, account takeover, BEC, and zero-day attacks. Platform consolidation and…",
    "region": "",
    "vendors": [
     "checkpoint"
