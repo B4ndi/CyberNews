@@ -2,6 +2,66 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "Binance Gets Bhutan Approval In Principle, Not License, From 26-Day-Old Central Bank After $6B Hack",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbXVEbVdMbFFuNlZaRE4xZF9pdFBuYmJ4VElMOVhQa2lHbWlYUW40WVpCZG9PcjM1cGY1U01jaXpsZURIMHdJbjVTUU5xUjNvOS1qTWw5bFdLREVYbUZkdUs0WVlSZGlqc2ZQcGEwMGl4RU1iT0RBXzF3aTNZcEg3eHBFOFprOXBPMnpYc3BES2FUam96cnpGU0xFZXdKdDQxN0xOYUxIQWJyV0U3S0JwU0hWQTlmbmIxWU4zeWNWaTNCOXo2ZUE3dEctQl80TU9fSm92RHBjbDJyeTA?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-11-30T06:31:01+00:00",
+   "reason": "Binance: Hack",
+   "id": "2d965c5f5b825443",
+   "first_seen": "2026-11-30T08:09:54.052412+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "After Binance’s $6.3 Billion Hack, Changpeng Zhao Warns About More Attacks on Crypto in the Coming Months",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVhxNC1GUVpZQjFQRi1lcDFmUmI5QnB2NW9HM0pnSHAzS2E3V0xFVEZyU1hGTnZnaDA4a2hTQm5wbHdCZXNNSDl2UFlxRnNEZXh5SlVSUzJ3bUxTVUNneXhIekdDa00zN08wMlBDZU5TaXQwMDJoVmdhSFBZYV9PQ0tuc2o4VUtweW9LTF9nTUg5Y011WlJlT1BUVklZcFY4dXF6dTQtNlk?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-11-30T06:04:13+00:00",
+   "reason": "Binance: Hack",
+   "id": "70248f0195a56943",
+   "first_seen": "2026-11-30T08:09:54.052412+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Bybit Completes Review of $1.46 Billion Hack",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGZrNmx3aHU3UmRQdHB2Sk53VnZubVFwS3VYeGs1UlBvTGhwaFN5SDB3dzhkbU1BdUVFQmtNS19YSFlhZjhxLTRoOFRpVXZJcVVMMUVSX2xEbXJXTW9xUHdaeGo5NThuZ1JHSGQ3ejBSSjd4enQ2Z1RwRHJRM21OdEFhNTNKRkd4SEE?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-11-30T05:44:47+00:00",
+   "reason": "other exchange: Hack",
+   "id": "3749351f890fd772",
+   "first_seen": "2026-11-30T08:09:54.052412+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "bybit:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Hack: AI’s Role in Wallet-Signing Access",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSXIwbmpTR2x4eTJXa1h0ZVFpTXFOU181Q3M1U0xlamFJeUNPUl8tV1VRSk9RTC1iLTZQUGw4M0VqM3A2cGR6eFJnS1BwMUNIWExXcDBBMmdlSGZ5QWptOEQ5SDZKUUZHaWdGc0FBaHRCZ196Wk5XQTRaMlVxaVZ0bXQ4akg?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-11-30T04:10:25+00:00",
+   "reason": "Binance: Hack",
+   "id": "bad1d4e1d1341f01",
+   "first_seen": "2026-11-30T08:09:54.052412+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "The $6.3 Billion Binance Hack Exposes a Deeper Problem With Privileged Access",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRXp3aDM0SG5qOFh0QzFEbGFzTU15VW9mRjRvTjh1T0NvNlExa0RxQ2FOb2w5dFowN05FRW9mU0hqNXU4NWtsRGlSRFg4cVpSWUhCdXhUQ2NGVmZaendWYVF6RVRmRGdfLTBYMEMweFo1X2E2NWNvRmZ6LXNOSHh6Ym1Ybld2dEdpVEtORHVkUHFfeE5jVm5aSGVwZlhoU0dF?oc=5",
    "source": "Google News: Binance risk",
@@ -72,6 +132,21 @@
    "sent": false,
    "sources": [
     "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Gone in 20 minutes: Inside $6.3 billion Binance heist's 'frantic' first-hour",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZXZFWHFWZ08xam9adzFBN2FJOWZGdFRzSjB1OWtWaWE0THdLa0MyVlpsN0daMFB6WVFMSmpDS0hBWVdLeEVIX28zUGhqVkNSaDQ4UzdaMmJqTlBDRExLNmlOdmRRZWFwV2RvX3pjaFZEbWxPR2NsZXM0YTNURFIwSEprdDZ6UXhPTlJtUC1sNndFLWRQdzg0cWZTWG50eVNBSUVFazNrV0J1dklWeGE1SlBfQm1Jel9HbThVMXlQbE9XMnBLUlpGa2I3Ylk?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-11-29T04:57:30+00:00",
+   "reason": "Binance: heist",
+   "id": "5f47fd3a1063cec2",
+   "first_seen": "2026-11-30T08:09:54.052412+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
@@ -162,7 +237,8 @@
    "first_seen": "2026-11-28T19:57:52.960736+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
@@ -180,6 +256,21 @@
     "Google News: Binance risk"
    ],
    "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Bybit Won't Publish the $1.46B Hack Report It Promised",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb21NelRLNEhtd3hEOUFXOURrTUlZbVkwNjNiUk5lUF8wUXRydWxSQ29RbUdLR2k2MDVNejJQQlBpS2piV2ZLTUR5Zk95WEFPNHhoQzVlZnZxVnotYlZRZzNZZDU2WnVmbS1mQVQyQzhLbjBUa1QxOFFSalB3VE5OSmYwamFqb0U?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-11-28T15:26:14+00:00",
+   "reason": "other exchange: Hack",
+   "id": "018f1b8bb1676621",
+   "first_seen": "2026-11-30T08:09:54.052412+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "bybit:hack"
   },
   {
    "level": "critical",
