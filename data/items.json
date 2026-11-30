@@ -5,7 +5,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-30T08:37:32.804467+00:00",
+   "published": "2026-11-30T10:31:37.005928+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -23,7 +23,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-30T08:37:32.804456+00:00",
+   "published": "2026-11-30T10:31:37.005920+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -41,7 +41,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-30T08:37:32.804443+00:00",
+   "published": "2026-11-30T10:31:37.005911+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -59,7 +59,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:37:31.832973+00:00",
+   "published": "2026-11-30T10:31:36.502136+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -79,7 +79,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:37:31.832951+00:00",
+   "published": "2026-11-30T10:31:36.502122+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -97,7 +97,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:37:31.832932+00:00",
+   "published": "2026-11-30T10:31:36.502110+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -117,7 +117,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:37:31.832913+00:00",
+   "published": "2026-11-30T10:31:36.502102+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -137,7 +137,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:37:31.832893+00:00",
+   "published": "2026-11-30T10:31:36.502093+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -159,7 +159,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:37:31.832873+00:00",
+   "published": "2026-11-30T10:31:36.502084+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -179,7 +179,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:37:31.832853+00:00",
+   "published": "2026-11-30T10:31:36.502075+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -201,7 +201,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:37:31.832832+00:00",
+   "published": "2026-11-30T10:31:36.502065+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -221,7 +221,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:37:31.832804+00:00",
+   "published": "2026-11-30T10:31:36.502052+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -239,7 +239,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T08:37:31.832749+00:00",
+   "published": "2026-11-30T10:31:36.502015+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -255,6 +255,94 @@
    "cvss": null,
    "first_seen": "2026-11-26T07:30:51.594965+00:00",
    "id": "55a04ecbb2dbf7c5"
+  },
+  {
+   "title": "RuneScape dev discloses breach, warns players to change passwords",
+   "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-30T10:10:14+00:00",
+   "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T10:31:49.188010+00:00",
+   "id": "a16c980f95350e8f"
+  },
+  {
+   "title": "Boston Scientific Data Breach Exposes 177,000 People",
+   "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-11-30T10:02:45+00:00",
+   "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T10:31:49.188010+00:00",
+   "id": "4fbf34829f3683df"
+  },
+  {
+   "title": "MadApe phishing kit steals Microsoft 365 access without ever asking for a password",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-11-30T09:52:24+00:00",
+   "summary": "A previously undocumented phishing kit called MadApe is giving its operators access to Microsoft 365 accounts without collecting a password on any of its phishing pages, Group-IB’s threat intelligence team has revealed. The kit abuses Microsoft’s Device Code authentication. If the sign-in completes and access controls allow it, the operators can receive an access token and, where supported, a refresh token, opening a path to the victim’s mailbox and files. Group-IB researchers Mansour Alhmoud and … More → The post MadApe phishing kit steals Microsoft 365 access without ever asking for a…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-30T10:31:49.188010+00:00",
+   "id": "dbcd5a8bfae56808"
+  },
+  {
+   "title": "easyDNS data breach exposes customer personal info, AWS keys",
+   "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-30T08:53:56+00:00",
+   "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T10:31:49.188010+00:00",
+   "id": "5d885b0f565e29e0"
+  },
+  {
+   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+   "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-11-30T08:51:11+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "crypto"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T10:31:49.188010+00:00",
+   "id": "53c93a9854fb470c"
   },
   {
    "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
@@ -665,7 +753,7 @@
    "id": "8ca8ad8d11133602"
   },
   {
-   "title": "Skjult sensor i munnen lar deg styre KI-en din i hemmelighet",
+   "title": "Lar deg styre KI-en din i hemmelighet",
    "url": "https://www.digi.no/kunstig-intelligens/skjult-sensor-i-munnen-lar-deg-styre-ki-en-din-i-hemmelighet/7189756",
    "source": "digi.no",
    "kind": "news",
@@ -885,7 +973,7 @@
    "id": "03ae51522c063f07"
   },
   {
-   "title": "Svenske utfordrer gigantene med ny nettlesermotor: – Helt vilt",
+   "title": "Utfordrer gigantene med ny nettlesermotor: – Helt vilt",
    "url": "https://www.digi.no/it-bransjen/svenske-utfordrer-gigantene-med-ny-nettlesermotor-helt-vilt/7189280",
    "source": "digi.no",
    "kind": "news",
