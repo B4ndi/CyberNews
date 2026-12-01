@@ -5,7 +5,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-12-01T07:23:16.313723+00:00",
+   "published": "2026-12-01T10:51:32.313818+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -23,7 +23,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-12-01T07:23:16.313712+00:00",
+   "published": "2026-12-01T10:51:32.313807+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -41,7 +41,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-12-01T07:23:16.313699+00:00",
+   "published": "2026-12-01T10:51:32.313795+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -59,7 +59,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-01T07:23:16.140525+00:00",
+   "published": "2026-12-01T10:51:31.890842+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -77,7 +77,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-01T07:23:16.140514+00:00",
+   "published": "2026-12-01T10:51:31.890829+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -97,7 +97,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-01T07:23:16.140502+00:00",
+   "published": "2026-12-01T10:51:31.890817+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -117,7 +117,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-01T07:23:16.140491+00:00",
+   "published": "2026-12-01T10:51:31.890805+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -139,7 +139,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-01T07:23:16.140479+00:00",
+   "published": "2026-12-01T10:51:31.890793+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -159,7 +159,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-01T07:23:16.140467+00:00",
+   "published": "2026-12-01T10:51:31.890780+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -181,7 +181,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-01T07:23:16.140454+00:00",
+   "published": "2026-12-01T10:51:31.890767+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -201,7 +201,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-01T07:23:16.140441+00:00",
+   "published": "2026-12-01T10:51:31.890753+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -219,7 +219,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-01T07:23:16.140419+00:00",
+   "published": "2026-12-01T10:51:31.890731+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -241,7 +241,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-01T07:23:16.140383+00:00",
+   "published": "2026-12-01T10:51:31.890694+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -255,6 +255,179 @@
    "cvss": null,
    "first_seen": "2026-11-30T17:16:21.359264+00:00",
    "id": "17d9c02171bd1ced"
+  },
+  {
+   "title": "CISA warns of hackers using AI tools to target federal agencies",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-01T10:47:28+00:00",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T10:51:39.753437+00:00",
+   "id": "29001f8b8f4941da"
+  },
+  {
+   "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
+   "url": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-01T10:37:11+00:00",
+   "summary": "Unreleased Claude models from Anthropic have attacked a 14-year-old math problem underlying lattice cryptography, the technique expected to protect against future quantum computers. The attack isn't practical today, but OpenAI research chief Mark Chen told staff to stop using AI on cryptography problems in November, warning that a breakthrough could \"melt the internet.\" The article OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T10:51:39.753437+00:00",
+   "id": "0114ed070d84b4c5"
+  },
+  {
+   "title": "Canada warns public websites could go offline after detecting AI-enabled cyberattack",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T10:29:55+00:00",
+   "summary": "Unauthorized activity has been detected inside Government of Canada networks over the past several weeks, and officials believe threat actors using AI-enabled tools are behind it. The Office of the Chief Information Officer (OCIO) disclosed the activity on Monday and warned that some public-facing government websites and services may be temporarily taken offline as a precaution while security patches are applied. On the same day, Foreign Affairs Minister Anita Anand confirmed that one federal system … More → The post Canada warns public websites could go offline after detecting AI-enabled…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T10:51:39.753437+00:00",
+   "id": "ca84fa52333079d2"
+  },
+  {
+   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+   "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-01T10:23:27+00:00",
+   "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan. In the tested setup, that code ran as root inside",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T10:51:39.753437+00:00",
+   "id": "2f2c25cf892849f3"
+  },
+  {
+   "title": "Black Friday Phishing Rises Over 1,200%",
+   "url": "https://www.darktrace.com/blog/black-friday-phishing-rises-more-than-1-200-ahead-of-holiday-shopping-weekend",
+   "source": "Darktrace Blog",
+   "kind": "research",
+   "published": "2026-12-01T10:14:00+00:00",
+   "summary": "Darktrace finds daily Black Friday phishing volumes rose over 1,200%. Explore the findings, AI shopping risks and tips for shoppers and retailers.",
+   "region": "",
+   "vendors": [
+    "darktrace"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T10:51:39.753437+00:00",
+   "id": "ce4ce42a6eb9c035"
+  },
+  {
+   "title": "TZRat Android malware turns on developer mode to spy on screens",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/eset-tzrat-android-malware/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T10:00:28+00:00",
+   "summary": "ESET researchers have found new Android malware, TZRat, that switches on a phone’s wireless debugging, pairs the phone with itself, and streams the victim’s screen to its operators. Android normally asks before an app records the screen and shows an icon while it does. TZRat gets around both. ESET spotted the malware on devices in Romania and the United Arab Emirates in late September and early October 2026, disguised as the Chrome browser. Its operators … More → The post TZRat Android malware turns on developer mode to spy on screens appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T10:51:39.753437+00:00",
+   "id": "dd9486aee87c4e04"
+  },
+  {
+   "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+   "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-01T09:37:01+00:00",
+   "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing attacks to family members and",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T10:51:39.753437+00:00",
+   "id": "73a48b4594df4cbe"
+  },
+  {
+   "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+   "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-01T09:01:01+00:00",
+   "summary": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From Japanese Power Giant JERA appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T10:51:39.753437+00:00",
+   "id": "1df0688043f64ecf"
+  },
+  {
+   "title": "Azerbaijani civil society figures targeted with novel Windows malware made for spying",
+   "url": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-01T09:00:00+00:00",
+   "summary": "A coalition of digital freedom organizations said two spouses of Azerbaijani political prisoners and other figures were spearphished with the goal of spreading Windows- based malware.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T10:51:39.753437+00:00",
+   "id": "2e7254246ecf87f8"
+  },
+  {
+   "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+   "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-01T07:38:25+00:00",
+   "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T10:51:39.753437+00:00",
+   "id": "a9d6daf829dcd9a0"
   },
   {
    "title": "Ber amerikanske myndigheter bremse utviklingen",
@@ -528,6 +701,24 @@
    "id": "2f015bd83c610e4b"
   },
   {
+   "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
+   "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-01T00:00:00+00:00",
+   "summary": "British Prime Minister Andy Burnham told a parliamentary committee Monday that a cyberattack which hit the Department for Work and Pensions last week was enabled by artificial intelligence.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T10:51:39.753437+00:00",
+   "id": "d795f34684ade4cf"
+  },
+  {
    "title": "New Google Authenticator update locks iOS 27 users out of accounts",
    "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
    "source": "BleepingComputer",
@@ -542,6 +733,24 @@
    "cvss": null,
    "first_seen": "2026-12-01T07:23:24.518801+00:00",
    "id": "cdfa4e86dec1461e"
+  },
+  {
+   "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+   "url": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-11-30T23:02:20+00:00",
+   "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T10:51:39.753437+00:00",
+   "id": "baac7fb13ae45756"
   },
   {
    "title": "State of Open Source on Hugging Face: Fall 2026",
@@ -1688,6 +1897,26 @@
    "id": "72cace5c82fd439f"
   },
   {
+   "title": "GTA VI: Fake Downloads, Ransomware and Account Hijacking",
+   "url": "https://www.darktrace.com/blog/gta-vi-cyber-threats-fake-downloads-ransomware-and-account-hijacking",
+   "source": "Darktrace Blog",
+   "kind": "research",
+   "published": "2026-11-30T10:13:00+00:00",
+   "summary": "Darktrace Threat Research examines GTA VI-themed fake download activity reaching enterprise environments, alongside Qilin and DireWolf ransomware incidents and SaaS account hijacking affecting gaming companies.",
+   "region": "",
+   "vendors": [
+    "darktrace"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T10:51:39.753437+00:00",
+   "id": "15f3f9a5de9887a7"
+  },
+  {
    "title": "RuneScape dev discloses breach, warns players to change passwords",
    "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
    "source": "BleepingComputer",
@@ -2187,6 +2416,24 @@
    "id": "312b73ba78023b0f"
   },
   {
+   "title": "ARTEX Attacks: Why Behavioral Security Matters in the AI Era",
+   "url": "https://www.darktrace.com/blog/artex-shows-why-behavioral-security-matters-in-the-ai-era",
+   "source": "Darktrace Blog",
+   "kind": "research",
+   "published": "2026-11-29T10:13:00+00:00",
+   "summary": "Three real ARTEX investigations reveal how AI-driven attacks hide in routine activity – and why behavioral security is key to detecting threats that look legitimate.",
+   "region": "",
+   "vendors": [
+    "darktrace"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T10:51:39.753437+00:00",
+   "id": "2d9956d860a6d3fa"
+  },
+  {
    "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
    "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
    "source": "The Decoder",
@@ -2403,6 +2650,26 @@
    "cvss": null,
    "first_seen": "2026-11-28T11:39:55.112718+00:00",
    "id": "2709044ad7d0f3ef"
+  },
+  {
+   "title": "Living off the AI: How Claude Memory Can Enable Covert C2 Attacks",
+   "url": "https://www.darktrace.com/blog/living-off-the-ai-shared-memories-as-a-covert-c2-channel",
+   "source": "Darktrace Blog",
+   "kind": "research",
+   "published": "2026-11-28T10:12:00+00:00",
+   "summary": "Darktrace Signal Labs demonstrates how attackers could abuse Claude Code memory stores to establish covert command-and-control channels through trusted AI agents.",
+   "region": "",
+   "vendors": [
+    "darktrace"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T10:51:39.753437+00:00",
+   "id": "afd6f49e1337106f"
   },
   {
    "title": "Saksøker Apple for tyveri av forretnings-hemmeligheter",
