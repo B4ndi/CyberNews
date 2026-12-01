@@ -2,6 +2,96 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "Wallets linked to the Binance hack moved about ...",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2w5MWJnQnVpM3ExTXRjdGROaE5IM1RBR29iQ2hLREJ4Vk92RWw1ODdGX195ZXpQT2ZXaVVFSkxRakpkV0p3NGZzTWYwZlJIRGVLWEtXV3pCRDZlTUdjY3V5SEhualNJRjFYc21xdjhCUEt5S2pQdHU3anFxN0plNk1ZLVlQUEs5UmxsUlpiV2ZhdkZCUUljcThqeDR5TFk5dnltcA?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-01T10:35:52+00:00",
+   "reason": "Binance: hack",
+   "id": "127ebb713b9d54da",
+   "first_seen": "2026-12-01T10:51:11.441592+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Hacker Moves $55.73 Million in Ethereum-Based Funds, Uses THORChain",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zQnBRY1IyZU12bGdHTWtCRXZrMW1qMHdIT3lLRGVnMU1rRmQwX0lvdUE2YmZ5WG1sa0VubFF5WEQ0alpxSDlyc0kyaWcwT0tjMERyZA?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-01T10:33:38+00:00",
+   "reason": "Binance: Hacker",
+   "id": "fd304cc6385a45f0",
+   "first_seen": "2026-12-01T10:51:11.441592+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance Restructures SAFU After A $6.3B Hack",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVW5lSUFUTnoyZnctRWVnOVh6X2RRaTg5T0dZSnNldWVmbEdlcDR0UU9yeEVIU3JMZjA0R0J1a1R6Xzlxc1ljWHV3bnRVeG1Td1pZeFBuc1lhNmozV2ZOWUFRRjJVcUlQUWJCalgxYkdCcXdUaThaRVM2R0xRSE5CSQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-01T09:05:00+00:00",
+   "reason": "Binance: 'Hack' (denial/indirect)",
+   "id": "5340c3d94f4e1192",
+   "first_seen": "2026-12-01T10:51:11.441592+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Bitcoin falls 23% due to ETF outflows, interest rate worries, tech sell-off, Binance hack, and leverage liquidations.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWjR1d1hDZHNDWi1fRzBQa1BnQUs2UVFfaDJaNTFWQThDc194cE0zUEE2b0ZSd0pmeWI0NnhzNzlMeXk2YUxpaTBQa1VzZDFEbTN6dklHVnZqcVd2d19hcTVILUh6UUotU3lmY0hYNTVlS3dETUMxYWdMSXNBbWN2eDZJbXVVQ3dURXZZ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-01T03:08:14+00:00",
+   "reason": "Binance: hack",
+   "id": "77e86269bf102b0e",
+   "first_seen": "2026-12-01T10:51:11.441592+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Founder blames hack on Binance ‘complacency’",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0SFFYaDFuMU1KQjhFT0ZUcmxiMlZmOHdyUFNEMkhnZUVsZ0FaUElVNmxGYmxsaXQ5cjlUOGNCdVAzZ1lHcTYycQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-01T01:45:16+00:00",
+   "reason": "Binance: hack",
+   "id": "f19456f075fdb274",
+   "first_seen": "2026-12-01T10:51:11.441592+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "What the Binance Hack Revealed: How to Store Cryptocurrency More Safely and Avoid Scammers",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcGZGY2xTbkE5VnR4M0diclJOZEw5RVRRVko0bHVNV21xdV9xTG9qZmpRZTAxcDIteXF4X0dyODliU1hJamZ5ckk4T0lTSE5VTFRMSWsyWVg2Z3owLThHdkl6R21Lb1llT2NZLVNSRUJqWTlCNlk0SUhQMkpnRFhHVk1FYXdSWFZjSkxpUk1VR2FSVTBCM2tpd2NXU1hTdEtMdnlNVmlTN0VQd1lzX3Y0eklINm5NaFMxNjR6d0ZpYm5oUQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-11-30T18:19:31+00:00",
+   "reason": "Binance: Hack",
+   "id": "c9a4e5602acefd2d",
+   "first_seen": "2026-12-01T10:51:11.441592+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "United States moves to recover $1.1B in cryptocurrency assets stolen in Binance hack",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUEs3Uno2QVBoakpmZzdISEduaVRtbWl6ZnNvOWtaRlk3dUdldVdkTnA3MHpDZUFYLXhQbzBpTjFSY2RMMTMwdXAtbFc0WUZudHFOc29MLVJkZzdhNVotSGlUUHNxX3FaUjFNVFQtazdaVkxRZGVYZmJqQUluWTlLRno0S2VVUzlRUmdMcmJQMFhLY3U5SldYdzM3dS1WWUNrUjhfVzYxMGNjQkRPYmRRNkJPdw?oc=5",
    "source": "Google News: Binance risk",
