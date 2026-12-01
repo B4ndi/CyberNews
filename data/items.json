@@ -5,7 +5,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-30T21:22:44.147945+00:00",
+   "published": "2026-12-01T07:23:16.313723+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -23,7 +23,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-30T21:22:44.147935+00:00",
+   "published": "2026-12-01T07:23:16.313712+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -41,7 +41,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-11-30T21:22:44.147923+00:00",
+   "published": "2026-12-01T07:23:16.313699+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -59,7 +59,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T21:22:44.046472+00:00",
+   "published": "2026-12-01T07:23:16.140525+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -77,7 +77,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T21:22:44.046460+00:00",
+   "published": "2026-12-01T07:23:16.140514+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -97,7 +97,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T21:22:44.046447+00:00",
+   "published": "2026-12-01T07:23:16.140502+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -117,7 +117,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T21:22:44.046435+00:00",
+   "published": "2026-12-01T07:23:16.140491+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -139,7 +139,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T21:22:44.046423+00:00",
+   "published": "2026-12-01T07:23:16.140479+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -159,7 +159,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T21:22:44.046410+00:00",
+   "published": "2026-12-01T07:23:16.140467+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -181,7 +181,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T21:22:44.046397+00:00",
+   "published": "2026-12-01T07:23:16.140454+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -201,7 +201,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T21:22:44.046383+00:00",
+   "published": "2026-12-01T07:23:16.140441+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -219,7 +219,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T21:22:44.046361+00:00",
+   "published": "2026-12-01T07:23:16.140419+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -241,7 +241,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-11-30T21:22:44.046325+00:00",
+   "published": "2026-12-01T07:23:16.140383+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -255,6 +255,362 @@
    "cvss": null,
    "first_seen": "2026-11-30T17:16:21.359264+00:00",
    "id": "17d9c02171bd1ced"
+  },
+  {
+   "title": "Ber amerikanske myndigheter bremse utviklingen",
+   "url": "https://www.digi.no/kunstig-intelligens/ber-amerikanske-myndigheter-bremse-utviklingen/7190261",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-12-01T07:07:50+00:00",
+   "summary": "Anthropic og Open AI ber amerikanske myndigheter bremse KI-utviklingen før det er for sent.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "68eabaadd1289d99"
+  },
+  {
+   "title": "Issuerd: An open-source, OpenID-certified alternative to Keycloak",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/issuerd-open-source-keycloak-alternative/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T07:00:29+00:00",
+   "summary": "Issuerd, an open-source identity and login server written in Rust and built to replace Keycloak, has passed the OpenID Foundation’s certification tests. Issuerd ships as a single program with no Java underneath, follows the same realm model and admin API your team already knows, and costs nothing under the Apache-2.0 license. What the certificate covers OpenID certification means Issuerd’s login flows passed the foundation’s official conformance tests, across 11 profiles covering sign-in, session handling, and … More → The post Issuerd: An open-source, OpenID-certified alternative to…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "38344be554dc85bf"
+  },
+  {
+   "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+   "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-01T07:00:00+00:00",
+   "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "f39a9aa894ea78db"
+  },
+  {
+   "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+   "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-01T06:56:20+00:00",
+   "summary": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "788cf6f110d4a1bf"
+  },
+  {
+   "title": "AI agents now hunt leaked GitHub secrets faster than teams can revoke them",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T06:30:17+00:00",
+   "summary": "In a case Microsoft disclosed in early November 2026, an AI agent using an open-source AI pentesting framework searched public GitHub, found a leaked application client secret, and signed in to Microsoft Entra ID as a service principal. Five minutes after the search started, the agent began pulling data from Azure Key Vault. That intrusion was published by the Microsoft Threat Intelligence team, as part of a campaign built on ARTEX, an open-source AI penetration … More → The post AI agents now hunt leaked GitHub secrets faster than teams can revoke them appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "da2d5ec52b663c8d"
+  },
+  {
+   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-01T06:26:48+00:00",
+   "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "2319b562f8e886ec"
+  },
+  {
+   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-01T06:20:22+00:00",
+   "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-125812"
+   ],
+   "tags": [
+    "breach",
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "ce6b0e4dd120da97"
+  },
+  {
+   "title": "The attacks that worked in 2026 didn’t break anything",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/sweet-security-application-security-threats/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T06:00:20+00:00",
+   "summary": "For most of the history of application security, attacks were loud. Somebody stuffed a SQL statement into a login form, a buffer overflowed, or a process did something it had no business doing. Something broke, and if you were watching, you saw it. I spent part of my career in observability, and that whole discipline is built on the same principle. When something goes wrong, it leaves a mark. Error rates climb, latency spikes and … More → The post The attacks that worked in 2026 didn’t break anything appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "9dc3b96a38a3c388"
+  },
+  {
+   "title": "Raspberry Pi OS images get daily patches in a race against AI-assisted attackers",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/raspberry-pi-os-images-daily-patches/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T05:58:43+00:00",
+   "summary": "Raspberry Pi rebuilds its Raspberry Pi OS download images every day, and it has taken the Chromium and Firefox web browsers out of them. Simon Long of Raspberry Pi said that an older image left un-updated could expose new users to well-known security holes. “The majority of vulnerabilities are being found in web browsers like Chromium and Firefox,” he added. Until now, Raspberry Pi refreshed its images whenever it made significant changes, usually every few … More → The post Raspberry Pi OS images get daily patches in a race against AI-assisted attackers appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "814afb288a85e69c"
+  },
+  {
+   "title": "Phishing operator targeting US banks exposed by malware on his own computers",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/kela-u-s-banks-phishing-report/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T05:30:01+00:00",
+   "summary": "A phishing campaign used 818 domains to target customers of more than 170 U.S. banks and credit unions, most of them regional or community institutions, in the weeks before the holiday shopping season, according to KELA. The company linked one of the campaign’s servers to an operator using records collected by malware that had infected the person’s own computers. It said it shared the operator’s probable identity and supporting evidence with law enforcement. How the … More → The post Phishing operator targeting US banks exposed by malware on his own computers appeared first on Help Net…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "d5169bed6db630f4"
+  },
+  {
+   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+   "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-01T05:27:31+00:00",
+   "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "8efba2c14378f0b2"
+  },
+  {
+   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-01T05:10:24+00:00",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
+   "region": "",
+   "vendors": [
+    "checkpoint"
+   ],
+   "title_vendors": [
+    "checkpoint"
+   ],
+   "cves": [
+    "CVE-2026-61500"
+   ],
+   "tags": [
+    "breach",
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "a514f13b09a4650f"
+  },
+  {
+   "title": "Cybersecurity jobs available right now: December 1, 2026",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/cybersecurity-jobs-available-right-now-december-1-2026/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T05:00:38+00:00",
+   "summary": "Cyber Security Analyst Dunnes Stores | Ireland | On-site – View job details As a Cyber Security Analyst, you will lead complex incident investigations, design and validate detection use cases, and drive vulnerability and attack surface management. You will also mentor junior analysts and support cybersecurity initiatives across IT. Cyber Security Technical Specialist Evolito | United Kingdom | On-site – View job details As a Cyber Security Technical Specialist, you will design and review security … More → The post Cybersecurity jobs available right now: December 1, 2026 appeared first on…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "07367c416dfc0ea4"
+  },
+  {
+   "title": "Nær halvparten av datasenter-strømmen gikk til kryptoutvinning",
+   "url": "https://www.digi.no/datasenter/nkom-rapport-naer-halvparten-av-datasenter-strommen-gikk-til-kryptoutvinning/7189876",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-12-01T04:00:00+00:00",
+   "summary": "Fire kryptoutvinnere sto for rundt 40 prosent av strømforbruket til alle norske datasentre i 2025.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "a231be8e7d7c6ed5"
+  },
+  {
+   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+   "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-01T02:29:47+00:00",
+   "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "2f015bd83c610e4b"
+  },
+  {
+   "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-30T23:16:29+00:00",
+   "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "cdfa4e86dec1461e"
+  },
+  {
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-11-30T22:15:02+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "e093bb0035b60f22"
+  },
+  {
+   "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+   "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-11-30T22:09:52+00:00",
+   "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "20a4663b755eb863"
+  },
+  {
+   "title": "Google to stop blocking search history for users who opt not to share it for AI training",
+   "url": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-11-30T21:30:00+00:00",
+   "summary": "Since the summer, Google users who didn't want their search results to train AI have lost those results. After protests, the company says it has a new, user-friendly policy.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "2def65af9a4a8cbe"
+  },
+  {
+   "title": "Turnitin confirms student data exposed in education platform breach",
+   "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-11-30T21:26:26+00:00",
+   "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "54d68ac6d42f0f4a"
   },
   {
    "title": "Ghana warns of cyberattacks on financial system amid banking disruptions",
@@ -271,6 +627,22 @@
    "cvss": null,
    "first_seen": "2026-11-30T21:22:51.300066+00:00",
    "id": "b4ac4b64127006b2"
+  },
+  {
+   "title": "The CISO's Evolving Role: From Risk to Resilience",
+   "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-11-30T20:48:18+00:00",
+   "summary": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "5b29f335800fd040"
   },
   {
    "title": "German drugstore dm discloses Bazaarvoice customer data breach",
@@ -308,6 +680,45 @@
    "cvss": null,
    "first_seen": "2026-11-30T21:22:51.300066+00:00",
    "id": "903bb66aa632beb3"
+  },
+  {
+   "title": "Week Progress",
+   "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-11-30T19:57:27+00:00",
+   "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "1896c9221e1d7fab"
+  },
+  {
+   "title": "Streamlining Security Operations with the Darktrace Platform Portal: November 2026 Enhancements",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ2JPZEJlYy1qdU5EaFc5VHlqdXdPcVlwSXdIVGJFR1ZFMUtTZHdOcXBOTjdmUkRKRlBBRk00ODJOZzQ5LTFMN05oV1FPSTJObGVldE43N1F2Y1k5N01FM2h4bFdfemU0M3g1eWF5TngxMXlTSlNpVVNJSXk4b3FWRG9GUTVLMTI4VXlvb3gxejFDejIyelJzYU05ck5ESnhXV1k3ZGM4S2I5UjliNW1wWV9uN0ZwbWhJcDZ6UXozSEJzdWM?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-11-30T19:48:15+00:00",
+   "summary": "Streamlining Security Operations with the Darktrace Platform Portal: November 2026 Enhancements Darktrace",
+   "region": "",
+   "vendors": [
+    "darktrace"
+   ],
+   "title_vendors": [
+    "darktrace"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "52a04366b0af759d"
   },
   {
    "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
@@ -447,6 +858,28 @@
    "id": "b4b4304da4422384"
   },
   {
+   "title": "The Best Antivirus and Security Deals on Cyber Monday: Save Up to 86% Off Trend Micro, 75% Off Norton, and More",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcHVfNUJnaHp4bzMzSVJER0VOUzBiV0R2UUgwX29la185TVVkS1d2d2JEVlVrb0ltMEFxd0QxNHBRbTZEQ1pFZU15WGw2SzJMREhpZTU0bE1MblBnTXVUN2EyeXFRUTlvOHhFaTBLa19TTG5xMVRtLXF4NHhQWHVuUkVCV1RCUlJwVFpJQVoxdWtXMUE0UzlxSTEyZjUxMlpfRVNWTE51Ui1YdGpQSXA0WEhQNU9tOXNPU3BJUS1JLUhyV3Z3eXY5cGJYLWVCWlRZYUE2MA?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-30T17:43:57+00:00",
+   "summary": "The Best Antivirus and Security Deals on Cyber Monday: Save Up to 86% Off Trend Micro, 75% Off Norton, and More PCMag UK",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "564a25ffb0c2895e"
+  },
+  {
    "title": "How agents are reshaping software engineering",
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
    "source": "Google AI Blog",
@@ -497,28 +930,6 @@
    "cvss": null,
    "first_seen": "2026-11-30T21:22:51.300066+00:00",
    "id": "b1fc74a6628a0ef6"
-  },
-  {
-   "title": "The Best Cyber Monday Cybersecurity Deals Can Save You Up to 86% Off Trend Micro, 75% Off Norton, and More",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcHVfNUJnaHp4bzMzSVJER0VOUzBiV0R2UUgwX29la185TVVkS1d2d2JEVlVrb0ltMEFxd0QxNHBRbTZEQ1pFZU15WGw2SzJMREhpZTU0bE1MblBnTXVUN2EyeXFRUTlvOHhFaTBLa19TTG5xMVRtLXF4NHhQWHVuUkVCV1RCUlJwVFpJQVoxdWtXMUE0UzlxSTEyZjUxMlpfRVNWTE51Ui1YdGpQSXA0WEhQNU9tOXNPU3BJUS1JLUhyV3Z3eXY5cGJYLWVCWlRZYUE2MA?oc=5",
-   "source": "Google News: TrendAI",
-   "kind": "news",
-   "published": "2026-11-30T16:23:05+00:00",
-   "summary": "The Best Cyber Monday Cybersecurity Deals Can Save You Up to 86% Off Trend Micro, 75% Off Norton, and More PCMag UK",
-   "region": "",
-   "vendors": [
-    "trendai"
-   ],
-   "title_vendors": [
-    "trendai"
-   ],
-   "cves": [],
-   "tags": [
-    "eu"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-30T17:16:21.359264+00:00",
-   "id": "564a25ffb0c2895e"
   },
   {
    "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
@@ -1113,6 +1524,25 @@
    "cvss": null,
    "first_seen": "2026-11-30T21:22:51.300066+00:00",
    "id": "c6956696e23826bb"
+  },
+  {
+   "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-11-30T12:00:00+00:00",
+   "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activities. As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-01T07:23:24.518801+00:00",
+   "id": "cf153f4c073b254d"
   },
   {
    "title": "Com group leader gets 14.5 years for blackmailing young girls",
