@@ -5,7 +5,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-12-01T10:51:32.313818+00:00",
+   "published": "2026-12-02T00:08:42.611873+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -23,7 +23,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-12-01T10:51:32.313807+00:00",
+   "published": "2026-12-02T00:08:42.611862+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -41,7 +41,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-12-01T10:51:32.313795+00:00",
+   "published": "2026-12-02T00:08:42.611847+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -53,6 +53,1486 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "a846ec2672340383"
+  },
+  {
+   "title": "CrowdStrike Is Building the Engine of the Agentic SOC with Falcon Next-Gen SIEM",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-02T00:08:42.156310+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "f0ed0fdc40d96a21"
+  },
+  {
+   "title": "NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-02T00:08:42.156297+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "8236f5eb74b094df"
+  },
+  {
+   "title": "Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-02T00:08:42.156286+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "6efc22951138a3c2"
+  },
+  {
+   "title": "Reprioritizing Automated Leads with CrowdStrike Signal",
+   "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-02T00:08:42.156273+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "cbf383c5a42e1074"
+  },
+  {
+   "title": "Securing Employees’ AI Use Requires a Unified Architecture",
+   "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-02T00:08:42.156262+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-26T08:13:32.636466+00:00",
+   "id": "f6f7fcdada17bb3c"
+  },
+  {
+   "title": "CrowdStrike Accelerates the Shift to the Agentic SOC",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-02T00:08:42.156243+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T07:30:51.594965+00:00",
+   "id": "55a04ecbb2dbf7c5"
+  },
+  {
+   "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-02T00:08:42.156231+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "17d9c02171bd1ced"
+  },
+  {
+   "title": "CrowdStrike Secures AI Agents and the AWS Workloads Behind Them",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-02T00:08:42.156218+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "93637123856546bc"
+  },
+  {
+   "title": "How Session Token Theft Works and How CrowdStrike Stops It",
+   "url": "https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-02T00:08:42.156202+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "3ab7284b137b1126"
+  },
+  {
+   "title": "Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-02T00:08:42.156163+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "884cab89a3931851"
+  },
+  {
+   "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+   "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-01T23:59:01+00:00",
+   "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "950eee3f42c89b6c"
+  },
+  {
+   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-01T21:59:05+00:00",
+   "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "b685aab28bc33f94"
+  },
+  {
+   "title": "Anthropic's lattice cryptography papers: Frequently asked questions about what they mean for post-quantum security",
+   "url": "https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security",
+   "source": "Tenable Blog",
+   "kind": "research",
+   "published": "2026-12-01T21:53:46+00:00",
+   "summary": "Anthropic has published four theoretical papers on lattice cryptography, the math behind the new post-quantum standards ML-KEM and ML-DSA. The headline result is real, but it has no practical effect on today's security. Here's what was found, what it doesn't mean, and what to keep doing. Key takeaways There is no practical impact. The new quantum algorithm is \"galactic\": faster than known attacks only for key sizes far larger than any in use. For ML-KEM and ML-DSA as deployed, it is dramatically slower than existing attacks. Keep migrating to post-quantum cryptography. The real, unchanged…",
+   "region": "",
+   "vendors": [
+    "tenable"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "31538d98c94cbf0c"
+  },
+  {
+   "title": "ty 1.0",
+   "url": "https://simonwillison.net/2026/Dec/1/ty/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-01T21:53:09+00:00",
+   "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "65d50cc0e29f8cad"
+  },
+  {
+   "title": "Canada Spots AI Threats to Government Networks",
+   "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-01T21:33:10+00:00",
+   "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "0e2edf667d8db465"
+  },
+  {
+   "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+   "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-01T21:12:55+00:00",
+   "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "747ab31a612218e1"
+  },
+  {
+   "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+   "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-01T21:09:18+00:00",
+   "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "ef90db223412a48c"
+  },
+  {
+   "title": "AT Protocol: The Spaces Public Beta is Now Live",
+   "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-01T20:48:54+00:00",
+   "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "a72faa6ecb7af703"
+  },
+  {
+   "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
+   "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-01T20:36:00+00:00",
+   "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR for generative AI features. New AI reports cover YouTube, Instagram, TikTok, and X, and Property Groups combine all channels into one overview. The article Google is finally showing website owners how much traffic AI-powered search actually sends them appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "06b9327b46adde54"
+  },
+  {
+   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-01T20:35:25+00:00",
+   "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "55646f42a8eb4530"
+  },
+  {
+   "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
+   "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-01T20:34:41+00:00",
+   "summary": "Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro. According to Amazon, Ergo leads US open-weight models on coding benchmarks such as DeepSWE (74.2 percent) and FrontierSWE v2 (31.5 percent), but trails the top Chinese models slightly. The license isn't fully open, though. AI providers with more than $20 million in revenue need a separate agreement with Amazon. The article Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "20495446b8371246"
+  },
+  {
+   "title": "UK probes suspected AI-powered cyberattack on pensions department",
+   "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-01T19:59:41+00:00",
+   "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "4939d779215ebe12"
+  },
+  {
+   "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+   "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-01T19:57:20+00:00",
+   "summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and wants to use the UK's G20 presidency to push for an agreement on human control. The article UK AI Security Institute warns AI-driven model development is outpacing safeguards appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "40d4ffc3962d7603"
+  },
+  {
+   "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
+   "url": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-01T19:30:00+00:00",
+   "summary": "VKontakte, often described as Russia’s equivalent of Facebook, returned to the App Store disguised as an app for dog owners. The company called it the “biggest update yet.”",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "ae177087e50378cf"
+  },
+  {
+   "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
+   "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-01T19:25:00+00:00",
+   "summary": "Italy's Privacy Guarantor said security provider Sicuritalia broke worker protection laws by automatically detecting their geographic location every two minutes without proper disclosure.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "regulation"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "7fd544ad9b708b44"
+  },
+  {
+   "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
+   "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-01T18:39:00+00:00",
+   "summary": "Cook County Illinois' Circuit Court faced a cyberattack and subsequent disruptions on Thanksgiving, and Alabama's state pension system had to take its site offline.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "b66418eba9c48f7d"
+  },
+  {
+   "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+   "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-01T18:19:21+00:00",
+   "summary": "Google wants to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper. Beyond research, the agent would send emails, shop, and call businesses. That would require tightly linking services such as Search, Gemini, Chrome, and Workspace and would leave open questions about privacy and Google's ad business. The article Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "829fef51e0ab9d2d"
+  },
+  {
+   "title": "Tech startup founders get FBI warning about emerging crypto theft scam",
+   "url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-01T18:09:00+00:00",
+   "summary": "Cryptocurrency fraudsters are targeting tech startup founders by learning from public data about them, earning their trust and then finalizing with a meeting in-person, the FBI says.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "crypto"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "888ac6df2541e040"
+  },
+  {
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-01T18:07:57+00:00",
+   "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "5e84e990510ace5b"
+  },
+  {
+   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-01T17:50:15+00:00",
+   "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "45b0dd984ab14c1c"
+  },
+  {
+   "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+   "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-01T17:08:05+00:00",
+   "summary": "Nvidia announced the Nemotron 4 model family at GTC, designed for long-running code and knowledge agents. The multimodal models are supposed to deliver up to five times higher throughput while staying fast even as context windows grow. Nemotron 4 Super, the first variant, is set to ship in early 2027. The article Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "d356c8e2aa65e615"
+  },
+  {
+   "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
+   "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-01T16:59:00+00:00",
+   "summary": "The federal cyber agency published a brief advisory on agentic offensive frameworks (AOFs), saying it has observed platforms like Artex and Cairn used in a range of attacks on government agencies.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "4458a1356a35b744"
+  },
+  {
+   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+   "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-01T16:50:26+00:00",
+   "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "72366b3fa03c2c2b"
+  },
+  {
+   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-01T16:31:45+00:00",
+   "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-97631"
+   ],
+   "tags": [
+    "ai_industry",
+    "ai_security",
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "c91957f1152d9adb"
+  },
+  {
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-01T16:30:00+00:00",
+   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "574d73863e278ecf"
+  },
+  {
+   "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+   "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-01T16:10:33+00:00",
+   "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "e7cc222a91a1def9"
+  },
+  {
+   "title": "Quoting Josh Dunsterville",
+   "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-01T16:10:18+00:00",
+   "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "84c55c0383d437a7"
+  },
+  {
+   "title": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
+   "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-01T16:01:18+00:00",
+   "summary": "GITEX GLOBAL runs December 7 through 11 in Dubai, bringing together more than 6,000 exhibitors and around 200,000 industry visitors. US giants like Microsoft and Nvidia will share floor space with China's Huawei and Chinese robotics manufacturers, a geopolitical coexistence that's become rare at tech events. THE DECODER will be reporting on the ground. The article GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "0c7579f326f86249"
+  },
+  {
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-12-01T15:56:55+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "8ce253a3f85cd04a"
+  },
+  {
+   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-12-01T15:50:26+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "9481c9bad7bc5229"
+  },
+  {
+   "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+   "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-01T15:42:30+00:00",
+   "summary": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "b05bf7cff1fded1c"
+  },
+  {
+   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-01T15:40:23+00:00",
+   "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "7533c27b713da020"
+  },
+  {
+   "title": "Bjørvika City: Utviklet GTA for konsulentbransjen",
+   "url": "https://www.digi.no/it-bransjen/bjorvika-city-lagde-gta-for-konsulentbransjen/7189390",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-12-01T15:07:09+00:00",
+   "summary": "Spillet har over 100.000 kodelinjer, men spillskaper Ole Rødland har ikke skrevet en eneste av dem selv.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "38dd09e2c6fdca3b"
+  },
+  {
+   "title": "Why the Service Desk Must Rethink Identity Verification",
+   "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-01T15:01:11+00:00",
+   "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "ffb1310ae17ec04d"
+  },
+  {
+   "title": "Huntress Managed ESPM discovers remote access tools across Windows endpoints",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/huntress-managed-espm-discovers-remote-access-tools-across-windows-endpoints/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T14:32:49+00:00",
+   "summary": "Huntress has announced the availability of Managed Endpoint Security Posture Management (ESPM), expanding its Agentic Security Platform with end-to-end protection for endpoints. Built from the ground up, Managed ESPM empowers customers to proactively stop attacks like remote monitoring and management (RMM) abuse and ClickFix while also providing visibility into potential vulnerabilities. Huntress brings Managed ESPM to market less than a year after opening Early Access, offering a fully managed solution for strengthening Windows endpoint security … More → The post Huntress Managed ESPM…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "3bcfe28890c2f531"
+  },
+  {
+   "title": "Japan's largest power company JERA hacked, operations unaffected",
+   "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-01T14:18:36+00:00",
+   "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "61209818faef07ea"
+  },
+  {
+   "title": "How to turn legacy remediation playbooks into AI agents and share them with everyone",
+   "url": "https://www.tenable.com/blog/share-agentic-ai-skills-remediation-cyberagents-exchange",
+   "source": "Tenable Blog",
+   "kind": "research",
+   "published": "2026-12-01T14:00:00+00:00",
+   "summary": "Most remediation knowledge remains locked in dusty playbooks. At Tenable, we believe in democratizing exposure fixes by transforming them into agentic AI skills, MCPs, and AI playbooks, and sharing them publicly via the CyberAgents Exchange. Learn how you can contribute to, and benefit from, this effort. Key takeaways Agentic AI is ideally suited for streamlining, scaling, and accelerating remediation, especially for IaC security findings. Unlike rigid legacy remediation playbooks, AI agents can read code, deeply analyze policies, and autonomously draft fixes. When using AI agents to…",
+   "region": "",
+   "vendors": [
+    "tenable"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "133a3e446d52abb6"
+  },
+  {
+   "title": "The Com recruiter who helped train others to terrorize young girls jailed for 14 and a half years",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/the-com-sextortion-recruiter-jailed-uk/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T13:53:58+00:00",
+   "summary": "A 20-year-old from Sunderland who recruited leaders for a group within The Com so they could be taught to extort young girls has been sentenced to 14 years and six months in custody. Beau-Jack Mensforth was prosecuted by the UK’s Crown Prosecution Service (CPS) after an investigation by Northumbria Police. He pleaded guilty to 17 charges, among them participating in the activities of an organized crime group, three counts of blackmail, two counts of sexual … More → The post The Com recruiter who helped train others to terrorize young girls jailed for 14 and a half years appeared first on…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "a8b43473e1f275bb"
+  },
+  {
+   "title": "ARTEX, Cairn and friends: How to defend against agentic offensive frameworks",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T13:51:20+00:00",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has joined other national cybersecurity agencies in advising organizations on how to defend themselves against attackers using agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. “As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations,” the agency said, … More → The post ARTEX,…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "bc50902c68c93efe"
+  },
+  {
+   "title": "Traefik Labs adds policy-aware failover and audit trails to AI inference grids",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/traefik-distributed-intelligent-inference/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T13:43:57+00:00",
+   "summary": "Traefik Labs introduced Distributed Intelligent Inference (DII), a reference architecture that governs the AI grid: the growing fleet of inference sites that agencies and enterprises build wherever they can secure power. DII gives every person and AI agent one endpoint and applies one policy to every request at every site. Traefik Labs developed it with Spectro Cloud, and it uses NVIDIA NeMo Switchyard to recommend the model for each prompt. Power availability decides where AI … More → The post Traefik Labs adds policy-aware failover and audit trails to AI inference grids appeared first on…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "4a54a59f33d9b768"
+  },
+  {
+   "title": "easyDNS Data Breach Impacts Customer Information",
+   "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-01T13:37:38+00:00",
+   "summary": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "26752a98fd125cb4"
+  },
+  {
+   "title": "Salesforce lets agencies train AI models within their own security boundaries",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/salesforce-missionforce-foundry/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T13:36:50+00:00",
+   "summary": "Salesforce has launched Missionforce Foundry, a new sovereign platform from Missionforce that enables government, national security, and regulated organizations to build mission-ready applications and autonomous agents and to train and customize their own specialized models, including secure open weight models, using their own data and under their own control. Missionforce’s approach to sovereignty means agencies and organizations in regulated industries retain ownership of the operational and learning loop of their models, data, agents, and applications, … More → The post Salesforce lets…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "cab1d3f41c1ab061"
+  },
+  {
+   "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+   "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-01T13:29:36+00:00",
+   "summary": "OpenAI is reportedly struggling to close its $20 billion funding round as investors hesitate after Anthropic's record $100 billion IPO. Its target valuation dropped from $1.4 trillion to $1.25 trillion, and the deadline was extended. Meanwhile, OpenAI reportedly spends $13.5 billion a quarter, nearly 24 times as much as Anthropic. The article OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "deal"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "1b49b4899dfec666"
+  },
+  {
+   "title": "Cobalt pairs AI scanning with expert validation between scheduled pentests",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/cobalt-continuous-pentest/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T13:29:12+00:00",
+   "summary": "Cobalt has launched Cobalt Continuous Pentest, available now in early access, with general availability planned for Q1 2027. The new offering delivers continuous offensive security testing for an organization’s most critical and frequently updated applications, with ongoing coverage between scheduled tests. It combines AI-driven scanning, validation and curation with human-led pentests, all triggered as the attack surface changes. Cobalt Continuous Pentest is designed for the AI reality where threat actors exploit 29% of new critical … More → The post Cobalt pairs AI scanning with expert…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "486ba3128711fecb"
+  },
+  {
+   "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-01T13:27:50+00:00",
+   "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "8113a7be409b911f"
+  },
+  {
+   "title": "Spectro Cloud previews PaletteAI Agent Launchpad for air-gapped AI deployments",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/spectro-cloud-paletteai-agent-launchpad/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T13:20:03+00:00",
+   "summary": "Spectro Cloud has announced PaletteAI Agent Launchpad for running and governing AI agents, including disconnected, air-gapped and sovereign environments. Agent Launchpad is available now in early preview. Agents are reaching production faster than the controls to govern them. An agent that calls tools, spends tokens and reaches into systems of record is both an identity and a budget line, and most organizations are running them as neither. For federal agencies and regulated enterprises, the prompts, … More → The post Spectro Cloud previews PaletteAI Agent Launchpad for air-gapped AI…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "66345cf26b0ce5c2"
+  },
+  {
+   "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+   "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-01T13:17:08+00:00",
+   "summary": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "eb16e172a2619ad1"
+  },
+  {
+   "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-01T13:08:08+00:00",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "574375ba0b11aae2"
+  },
+  {
+   "title": "TrendAI Forecast: AI, Outages and Cybercrime as a Servant",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GM1kzajg2aks0SXYtSDJpWEE0bXBtZGl1TG5YSnpROTdNQW9rR2ZyQU83TnJka2NaRHUxMlVFazRQNFdYNHZFc3FGNWY1aUtjeUlrZEdiQTdhZDFINjJXQk4tekI?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-01T13:03:26+00:00",
+   "summary": "TrendAI Forecast: AI, Outages and Cybercrime as a Servant Cyber Magazine",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "feb0748cab43e252"
+  },
+  {
+   "title": "Er vi late, naive eller bare dumme?",
+   "url": "https://www.digi.no/debatt/er-vi-late-naive-eller-bare-dumme/7189983",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-12-01T13:01:31+00:00",
+   "summary": "Et av de tristeste eksemplene på unødvendig digital avhengighet er når staten forsøker å kvele de få øyene vi har av digital uavhengighet.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "b172166f7be7c0e5"
+  },
+  {
+   "title": "SASE Has to Protect More Than the Login",
+   "url": "https://blog.checkpoint.com/security/sase-has-to-protect-more-than-the-login/",
+   "source": "Check Point Blog",
+   "kind": "research",
+   "published": "2026-12-01T13:00:42+00:00",
+   "summary": "Modern Work Creates Risk Before, During, and After the Connection Connecting a user from an approved device to an authorized application can be secure. But it’s just one aspect of everyday work that needs protection. A user could start by browsing the internet, move data into a SaaS platform, connect a third-party application, or use an AI tool to complete a task. None of that is unusual. But any of it can introduce risk that authentication alone can’t address. SASE began as a way to connect and protect distributed users and locations. Its role now extends across the full working […] The…",
+   "region": "",
+   "vendors": [
+    "checkpoint"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "e8680ffbc04a9764"
+  },
+  {
+   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-01T12:36:27+00:00",
+   "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "breach",
+    "supply_chain"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "31d74a7dcc44ed76"
+  },
+  {
+   "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+   "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-01T12:31:34+00:00",
+   "summary": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year. The chipmaker says the hardware matches the compute density of an Earth-based rack while taking up a third of the space. But lenders are pushing back against sending AI chips used as loan collateral into orbit. The article Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "3d25f3a5f22b5da7"
+  },
+  {
+   "title": "Hackers grab dm shoppers’ personal data through Bazaarvoice breach",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T12:31:11+00:00",
+   "summary": "Online shoppers of German drugstore chain dm had their personal information exposed in a cyberattack on Bazaarvoice, a third-party service that runs the retailer’s product reviews, the retailer told its customers. Bazaarvoice is a Texas-based company behind the star ratings and customer reviews shoppers see on thousands of online stores. Its software lets brands and retailers collect and display user-generated content on their e-commerce sites. Between October 15 and 22, 2026, attackers accessed the first … More → The post Hackers grab dm shoppers’ personal data through Bazaarvoice breach…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "84253d84a83081ce"
+  },
+  {
+   "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+   "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-01T12:28:12+00:00",
+   "summary": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. The article Codex gains browser and desktop control, letting it build and test web apps autonomously appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "fb328273330fbe2f"
+  },
+  {
+   "title": "UK Tech Innovation Takes Centre Stage at GITEX Global 2026 in Dubai",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMVhoQUVNaEhuY2gyOF91Wjg4S1Z5dm4wMjVTZi1pajY2alpuT1NWbDFxR3Uza3FsOVZTRnlJSjIyNVIzLURJeWJiN0ZoV3c3eDdUZjhOWXRKV0x5QjFaRnZxV2VhUDd4TV9VdFRWYlUtbGZJMVlGVVJ5bEhhbDVyTmdtTWpJUmstWFh5dUIzbExsZHN1YkFTRTdxN0FWN2pKSEtfdHh5YkQ?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-12-01T12:19:36+00:00",
+   "summary": "UK Tech Innovation Takes Centre Stage at GITEX Global 2026 in Dubai FF News",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "e14b4845126467b6"
+  },
+  {
+   "title": "TrendAI Releases 2027 Security Forecast at AWS re:Invent 2026",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWnJQSHI3NWdjR1A2VzZGdjBSQkUtZTVZVk5pVDE4c1l5SUZTdkZpQlRkUzJSOHdRc1VCcWdqSFpmMHh3S28zOHF4UVREeF9FMG5DeDVVdzVXbWJHaTRqSDJCUnY2QlB5MzJtZldiR1JDR0lqME0xN3FwVEYxVkhpMVlSVXIxcTNxWlNZZnNyN3NiUzjSAZMBQVVfeXFMUFpyUEhyNzVnY0dQNlc2RnYwUkJFLWU1WVZOaVQxOHNZeUlGU3ZGaUJUZFMyUjh3UXNVQnFnakhaZjB4d0tvMzhxeFFURHhfRTBuQ3g1VXc1V21iR2k0akgyQlJ2NkJQeTMybWZXYkdSQ0dJajBNMTdxcFRGMVZIaTFZUlVyMXEzcVpTWWZzcjdzYlM4?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-01T12:03:52+00:00",
+   "summary": "TrendAI Releases 2027 Security Forecast at AWS re:Invent 2026 SMEStreet",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "fe47c9ed1a40548a"
+  },
+  {
+   "title": "Nextgen Healthcare Mirth Connect",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-01T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink <26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062) CVSS Vendor Equipment v3 9.8 Innovar Healthcare BridgeLink 3 Vulnerabilities Use of Default Credentials, Insufficiently Protected Credentials, Weak Password Requirements Background Critical Infrastructure Sectors: Healthcare and Public…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-128050",
+    "CVE-2026-128061",
+    "CVE-2026-128062"
+   ],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "9620fa574c60c8bb"
+  },
+  {
+   "title": "OFFIS DCMTK (DICOM Toolkit)",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-01T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7.0 (CVE-2026-125130, CVE-2026-126500) CVSS Vendor Equipment v3 9.1 OFFIS DCMTK Toolkit 2 Vulnerabilities Missing Authorization, Partial String Comparison Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-125130",
+    "CVE-2026-126500"
+   ],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "a46c3832b06021f2"
+  },
+  {
+   "title": "WAGO OS Linux",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-01T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are affected: custom wago_os_linux <4.10.0 (70) installed on CC100 0751-9x01 (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on Edge Controller 0752-8303-8000-0002 (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on PFC100 G2 0750-811x-xxxx-xxxx…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-80466",
+    "CVE-2026-88850"
+   ],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "9cd64834af79fb4e"
+  },
+  {
+   "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-01T11:56:28+00:00",
+   "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "bb161343e76599c7"
+  },
+  {
+   "title": "TrendAI examines the impact of the Agentic AI business shift",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTjdSQ3hTVGJlU3FaZW1Bam9wTnZIdzFPd1ZlWjJ6Qmtia0g3bzZFbFh0TjAwVFNVVVVxd21XM0dxVER6M2xVaW44N00wZ0xzNVE3R1o1ZTk2b0c1VzNXTFVFc1N5M0EtTFVwTjFIMVNfTHVWYTYyekVrS3l5eVRGN1BqT2NuVjBFUEhIWHhjSXd6eDQ1blFKMnVmZS1wSmc?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-01T11:34:22+00:00",
+   "summary": "TrendAI examines the impact of the Agentic AI business shift TahawulTech.com",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "babc6085a5aedd52"
+  },
+  {
+   "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+   "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-01T11:33:30+00:00",
+   "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an increasingly competitive market. Hiring more",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "ed5681c5ccc07e12"
+  },
+  {
+   "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+   "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-01T11:22:16+00:00",
+   "summary": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "29a693f72c663e01"
+  },
+  {
+   "title": "Boomi Autopilot gives AI agents a live map of enterprise data flows",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/boomi-autopilot/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T11:15:00+00:00",
+   "summary": "Boomi has announced Boomi Autopilot, which uses AI agents to build, test, deploy, monitor, and secure integrations and automations. The agents work with the expanded Boomi Data Control Plane, which governs what data automated actions can use and supports human oversight. Boomi Autopilot automatically discovers vulnerabilities such as stale credentials and forgotten connections before they become incidents, freeing teams to accelerate modernization and AI growth. It also clears project backlogs and optimizes integration estates, while … More → The post Boomi Autopilot gives AI agents a live…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "d195376c865b2087"
+  },
+  {
+   "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+   "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-01T11:11:46+00:00",
+   "summary": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "6c6175be1a8db7fc"
+  },
+  {
+   "title": "TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMFJoeE5ycXAtY2RGZnVhdTFIVGVaV2dCRmJRbkZMVUY5Tm42OE5vSDVmcG1SZFJoU2dVeGlYVmc1MGdVZDQxZmtCdFpidlU5am9VZ1o2cjNkS1prcW5QSHRhcGRCSUpCcF9pQ3pkS0gtOTNGWUVuWkJGaDZKTldjamNhSC1zNTJjRlF0eEZrbUxxdy1fNUpJ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-01T11:08:21+00:00",
+   "summary": "TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026 IT Voice Media",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "ae3efa613438aceb"
+  },
+  {
+   "title": "GitHub Copilot brings multiple AI reviewers to the same code change",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-01T11:03:12+00:00",
+   "summary": "GitHub Copilot now gives the same code change to several AI reviewers, then combines their findings into one review. Each reviewer works independently, so one might catch a bug another misses. The company has updated its Lite and Balanced code review tiers and added a more thorough tier called Max. Separate runs of the same model can spot different bugs, and models from different providers can pick up issues their peers miss. GitHub tested GPT-6.1 … More → The post GitHub Copilot brings multiple AI reviewers to the same code change appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "3946ea018d335703"
+  },
+  {
+   "title": "Encryption review panel, Pacific Blue Cross attack, JERA breach",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oX19DVzNzUENzWjNaUXo2bk8xRGxUenhJaVh1eUh0OHlsLTdhUzB5MEg3d0RWcG1sdXUyTXpfemR6M3diSGVVQThxbFZpdjI2Qm5WQUMybk9sREZXZ09VR1piTW1ZLTl6S2c?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-12-01T11:00:00+00:00",
+   "summary": "Encryption review panel, Pacific Blue Cross attack, JERA breach CISO Series",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "509e4ce3f8538c8a"
+  },
+  {
+   "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+   "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-01T10:59:57+00:00",
+   "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "8704d1021947f4b3"
   },
   {
    "title": "Inside Falcon AI Gateway: One Control Point for AI Traffic",
@@ -111,150 +1591,6 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "aee65bc8ab681b47"
-  },
-  {
-   "title": "CrowdStrike Is Building the Engine of the Agentic SOC with Falcon Next-Gen SIEM",
-   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
-   "source": "CrowdStrike Blog",
-   "kind": "research",
-   "published": "2026-12-01T10:51:31.890805+00:00",
-   "summary": "",
-   "region": "",
-   "vendors": [
-    "crowdstrike"
-   ],
-   "title_vendors": [
-    "crowdstrike"
-   ],
-   "cves": [],
-   "tags": [
-    "ai_security"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "f0ed0fdc40d96a21"
-  },
-  {
-   "title": "NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform",
-   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
-   "source": "CrowdStrike Blog",
-   "kind": "research",
-   "published": "2026-12-01T10:51:31.890793+00:00",
-   "summary": "",
-   "region": "",
-   "vendors": [
-    "crowdstrike"
-   ],
-   "title_vendors": [
-    "crowdstrike"
-   ],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "8236f5eb74b094df"
-  },
-  {
-   "title": "Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity",
-   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
-   "source": "CrowdStrike Blog",
-   "kind": "research",
-   "published": "2026-12-01T10:51:31.890780+00:00",
-   "summary": "",
-   "region": "",
-   "vendors": [
-    "crowdstrike"
-   ],
-   "title_vendors": [
-    "crowdstrike"
-   ],
-   "cves": [
-    "CVE-2026-114938"
-   ],
-   "tags": [],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "6efc22951138a3c2"
-  },
-  {
-   "title": "Reprioritizing Automated Leads with CrowdStrike Signal",
-   "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
-   "source": "CrowdStrike Blog",
-   "kind": "research",
-   "published": "2026-12-01T10:51:31.890767+00:00",
-   "summary": "",
-   "region": "",
-   "vendors": [
-    "crowdstrike"
-   ],
-   "title_vendors": [
-    "crowdstrike"
-   ],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "cbf383c5a42e1074"
-  },
-  {
-   "title": "Securing Employees’ AI Use Requires a Unified Architecture",
-   "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
-   "source": "CrowdStrike Blog",
-   "kind": "research",
-   "published": "2026-12-01T10:51:31.890753+00:00",
-   "summary": "",
-   "region": "",
-   "vendors": [
-    "crowdstrike"
-   ],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "first_seen": "2026-11-26T08:13:32.636466+00:00",
-   "id": "f6f7fcdada17bb3c"
-  },
-  {
-   "title": "CrowdStrike Accelerates the Shift to the Agentic SOC",
-   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
-   "source": "CrowdStrike Blog",
-   "kind": "research",
-   "published": "2026-12-01T10:51:31.890731+00:00",
-   "summary": "",
-   "region": "",
-   "vendors": [
-    "crowdstrike"
-   ],
-   "title_vendors": [
-    "crowdstrike"
-   ],
-   "cves": [],
-   "tags": [
-    "ai_security"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-26T07:30:51.594965+00:00",
-   "id": "55a04ecbb2dbf7c5"
-  },
-  {
-   "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
-   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
-   "source": "CrowdStrike Blog",
-   "kind": "research",
-   "published": "2026-12-01T10:51:31.890694+00:00",
-   "summary": "",
-   "region": "",
-   "vendors": [
-    "crowdstrike"
-   ],
-   "title_vendors": [
-    "crowdstrike"
-   ],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "first_seen": "2026-11-30T17:16:21.359264+00:00",
-   "id": "17d9c02171bd1ced"
   },
   {
    "title": "CISA warns of hackers using AI tools to target federal agencies",
@@ -701,6 +2037,24 @@
    "id": "2f015bd83c610e4b"
   },
   {
+   "title": "datasette 1.0a45",
+   "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-01T00:04:32+00:00",
+   "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "6c1c45ac166e3076"
+  },
+  {
    "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
    "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
    "source": "The Record",
@@ -953,7 +2307,7 @@
    "source": "Dark Reading",
    "kind": "news",
    "published": "2026-11-30T19:36:32+00:00",
-   "summary": "An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
+   "summary": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
    "region": "",
    "vendors": [],
    "title_vendors": [],
@@ -1139,6 +2493,26 @@
    "cvss": null,
    "first_seen": "2026-11-30T21:22:51.300066+00:00",
    "id": "b1fc74a6628a0ef6"
+  },
+  {
+   "title": "The Best Antivirus and Security Deals on Cyber Monday: Save Up to 86% Off Trend Micro, 75% Off Norton, and More",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcURPTnZkZDVXWTNib2NmTTVqcUw2eDQtbGFfcU5zRUVsM2Y3STVTcmJRYTRHWmJtWm0tVUdyVGlBUS10Zkg0b1FYeFY5M29KS1JVeWxVQm83MGpLOVhjVTYzMnNhekZWOWYwdFRlQWVQQ2RTZktXTnhia25sOTJVQW9fRnVQdFpaZkVxa1lROTUxdTg?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-30T16:24:11+00:00",
+   "summary": "The Best Antivirus and Security Deals on Cyber Monday: Save Up to 86% Off Trend Micro, 75% Off Norton, and More PCMag",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "2cf7309d6565ff7c"
   },
   {
    "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
@@ -2079,6 +3453,22 @@
    "id": "56ed04547c658dca"
   },
   {
+   "title": "Cybersecurity Forecasts for 2027: Will Security Updates Become a Risk?",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZWxFcjZjY1lxdmxROExjS2FIdW8zUkFIRGN0N0RGN2pQZ1VrOWRMWEFDWDhKN3dkSkJjaFZxbWRkNE1kUFhhZjFyMU5nTEdMWVJMdU84TVoydmxua2ktWXkxVV9QMmpkWHhTR0pIMjFNMmxSVm5OZ3lWT3AwOWlTb05WODc0cHhQX1h5ZEVzdEFqZVpaSHRBVzU5RXRVWm42R2lOMlBtV1R2ckY3Mmc0Y2VELVY3QjU1elRNb1ZNRG5VU0M0Y1FRYndBWnFaaXRLbDFmcw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-30T08:00:00+00:00",
+   "summary": "Cybersecurity Forecasts for 2027: Will Security Updates Become a Risk? www.organisator.ch",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "b306bead3a172d96"
+  },
+  {
    "title": "Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents",
    "url": "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/",
    "source": "Help Net Security",
@@ -2234,12 +3624,12 @@
    "id": "e1c113cf7eac76ad"
   },
   {
-   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "title": "Lenny's Podcast: Coding is solved—now what do we do?",
    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
    "source": "Simon Willison",
    "kind": "ai",
    "published": "2026-11-29T23:58:09+00:00",
-   "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these…",
+   "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics…",
    "region": "",
    "vendors": [],
    "title_vendors": [],
