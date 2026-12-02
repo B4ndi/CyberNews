@@ -5,7 +5,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-12-02T00:08:42.611873+00:00",
+   "published": "2026-12-02T08:57:59.678550+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -23,7 +23,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-12-02T00:08:42.611862+00:00",
+   "published": "2026-12-02T08:57:59.678539+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -41,7 +41,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-12-02T00:08:42.611847+00:00",
+   "published": "2026-12-02T08:57:59.678526+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -59,7 +59,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-02T00:08:42.156310+00:00",
+   "published": "2026-12-02T08:57:59.621192+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -81,7 +81,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-02T00:08:42.156297+00:00",
+   "published": "2026-12-02T08:57:59.621179+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -101,7 +101,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-02T00:08:42.156286+00:00",
+   "published": "2026-12-02T08:57:59.621166+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -123,7 +123,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-02T00:08:42.156273+00:00",
+   "published": "2026-12-02T08:57:59.621154+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -143,7 +143,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-02T00:08:42.156262+00:00",
+   "published": "2026-12-02T08:57:59.621142+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -161,7 +161,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-02T00:08:42.156243+00:00",
+   "published": "2026-12-02T08:57:59.621124+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -183,7 +183,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-02T00:08:42.156231+00:00",
+   "published": "2026-12-02T08:57:59.621112+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -203,7 +203,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-02T00:08:42.156218+00:00",
+   "published": "2026-12-02T08:57:59.621097+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -225,7 +225,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-02T00:08:42.156202+00:00",
+   "published": "2026-12-02T08:57:59.621081+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -245,7 +245,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-02T00:08:42.156163+00:00",
+   "published": "2026-12-02T08:57:59.621041+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -257,6 +257,158 @@
    "cvss": null,
    "first_seen": "2026-12-02T00:08:58.503622+00:00",
    "id": "884cab89a3931851"
+  },
+  {
+   "title": "Android’s strictest security mode gets a three-hour timeout",
+   "url": "https://www.helpnetsecurity.com/2026/12/02/android-advanced-protection-features-update/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-02T08:55:47+00:00",
+   "summary": "Google is updating Advanced Protection on Android with a three-hour pause and support for managed devices. The changes are rolling out to Android 17 devices that receive the December quarterly platform release. Advanced Protection turns back on automatically when the pause ends. Organizations can enable the standard protections through Android Enterprise policies. Google is moving intrusion logging, USB protection, and the option to disable automatic Wi-Fi reconnection into a set of expert features that users … More → The post Android’s strictest security mode gets a three-hour timeout…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T08:58:08.060292+00:00",
+   "id": "1032428e5a396f84"
+  },
+  {
+   "title": "Google upgrades Android security and scam protection features",
+   "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-02T08:54:02+00:00",
+   "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T08:58:08.060292+00:00",
+   "id": "5876b16a3c95e13c"
+  },
+  {
+   "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+   "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-02T08:15:56+00:00",
+   "summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T08:58:08.060292+00:00",
+   "id": "09d73153465db3ff"
+  },
+  {
+   "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-02T07:00:00+00:00",
+   "summary": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T08:58:08.060292+00:00",
+   "id": "53e617a37535ef5e"
+  },
+  {
+   "title": "If you can’t patch a medical device, change everything around it",
+   "url": "https://www.helpnetsecurity.com/2026/12/02/davy-preuveneers-ku-leuven-hospital-cybersecurity/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-02T06:30:11+00:00",
+   "summary": "In this Help Net Security interview, Davy Preuveneers, Innovation Manager at KU Leuven, compares how banks and hospitals handle security. Banks add friction to protect customers from AI-written phishing, while hospitals relax controls so clinicians are never locked out of patient records. He looks back at his 2008 paper on mobile phones and diabetes care and explains why he would stop treating the phone as a trusted device. He also covers anomaly detection for odd … More → The post If you can’t patch a medical device, change everything around it appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T08:58:08.060292+00:00",
+   "id": "ee805b390192cdfc"
+  },
+  {
+   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-02T06:22:12+00:00",
+   "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T08:58:08.060292+00:00",
+   "id": "3a51881186ac34b4"
+  },
+  {
+   "title": "TrendAI Reveals Key Cybersecurity Threats for 2027 at AWS re:Invent 2026",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0FXNWNuMTBGZTVRX283SGdLV010M3BrRk9fOVlsbWhMbDlNQUFWeVlVeHk3Y0NNcV9NbGlpdUsxRHlrLWJxMjFYX0JIdXdWZnoxYTdsdEg4NWlGM1FzOU01aWZDeDdZUVVRSUxoQ1o0TUplTzFlWjMzenJVUUJkSGY1VjFtT3ZuN01uekdxQ1hHMTJHZkJLSXFUUW9ReWhKazJmUTVadG1KajNaQ01iRDYwQdIBwAFBVV95cUxQMEdmeGJvU012ZEpMWVpHZTB4a1NodHNoRkUxc0Q5anM4T1pMRlRiVXZZS1FsbzhDQ01CYlIzQWgxSHRVcVZFazhLU2p3ZzhsYWpzOGt0SGNZbUtudmh6ajdZME5lclF1N1lrczlMVzRjWVZQR0F0T1E3V2g0bnE5cTZkaHMwVlBiSFk1QWJYVkQzVml5U3hMVlZQYVlZcDVwWFhnb0VUMWFPLXlqNjJNWEFkWGRqU29GcW9XdjBkYXc?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-02T05:45:46+00:00",
+   "summary": "TrendAI Reveals Key Cybersecurity Threats for 2027 at AWS re:Invent 2026 digital terminal",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T08:58:08.060292+00:00",
+   "id": "f540c4b5ed63e9fe"
+  },
+  {
+   "title": "Two device types account for more than 93% of targeted IoT attacks",
+   "url": "https://www.helpnetsecurity.com/2026/12/02/zscaler-iot-malware-attacks-report/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-02T05:00:11+00:00",
+   "summary": "Zscaler blocked more than 7.4 million malware transactions involving Internet of Things (IoT) devices from September 2025 through August 2026, according to its 2026 ThreatLabz report. Routers and cameras accounted for more than 93% of attacks aimed at specific devices in the analyzed customer data. Mirai accounted for 92.9% of the unique malware payloads observed. The malware first appeared a decade ago and remains active despite repeated takedown efforts. It recruits compromised devices into a … More → The post Two device types account for more than 93% of targeted IoT attacks appeared…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T08:58:08.060292+00:00",
+   "id": "95563ffd336e2b33"
+  },
+  {
+   "title": "– Noen vil ikke vite om deres informasjon er berørt",
+   "url": "https://www.digi.no/it-bransjen/jobber-fortsatt-med-a-kartlegge-filene-etter-dataangrepet/7190359",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-12-02T04:00:00+00:00",
+   "summary": "1300 innsyn i filmaterialet etter dataangrepet mot Lørenskog har kostet kommunen 1,65 millioner kroner.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T08:58:08.060292+00:00",
+   "id": "39d6fc44f2f82b26"
   },
   {
    "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
@@ -275,6 +427,24 @@
    "cvss": null,
    "first_seen": "2026-12-02T00:08:58.503622+00:00",
    "id": "950eee3f42c89b6c"
+  },
+  {
+   "title": "datasette 1.0a46",
+   "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-01T23:08:10+00:00",
+   "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez : Tags: datasette",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T08:58:08.060292+00:00",
+   "id": "6b603d60703f95d7"
   },
   {
    "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
@@ -1409,6 +1579,24 @@
    "cvss": null,
    "first_seen": "2026-12-02T00:08:58.503622+00:00",
    "id": "ed5681c5ccc07e12"
+  },
+  {
+   "title": "Persistent Launches AI Engineering Program with Microsoft to Scale Agentic AI",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbjV4b2k5X3g1a2lDRWc0NVZXQ1FIZ2dFYnhKTFVZNkwtT1JpNkVVQmRnU0dDZXdlYURsQ1BrQjZ2NGhOMnBEVzhYZGQyTHJrRnpzWHNaN1NUTDR3clhnTWJtM0RzRmpZMUxJX3h5QVdTSGk1UHF2cllkVDhsYnBrUVFFNU56a1dRb1BxYmxsOHN1b2ZnOGtzeS1uS29uWUpiS1VLSEFLbWtvN0dyRXZXbGtPdHl4ZHpUVUU1WDV3UEd0S2Z2Y2tPbVFJdTlUbXlQbGgyQ1psT2c5LTIxdEwzbjc5YzFtZ1dmVHc5SWFJTQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-01T11:28:39+00:00",
+   "summary": "Persistent Launches AI Engineering Program with Microsoft to Scale Agentic AI IT Voice Media",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T08:58:08.060292+00:00",
+   "id": "f3560cf97ff1c1da"
   },
   {
    "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
