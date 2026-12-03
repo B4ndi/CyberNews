@@ -2,6 +2,683 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "Binance clears a key voting threshold to recover 8,426 ETH and 74.5 million ARB frozen after hack",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWFlTNDgtVkVaVlJQekhmNXdmdzRXVTNKRWNVdXFwaHVZbDBfUHhSa0xDbVlnWkFSaXJBWW9aXzRZTWxhbHpoSGh5SnEyZWdudlpvVERMRVM1ZnZYdzZ6M0s5RVprV3kxd1RfVnNqNS1Lby1KcWdfMnRoNnFJTUVxWDNCcU9LYjBjX0djSjR0NnotN1BRcllVNkNkcmRCakNrcHNqaWZ5VEx3OHI0U21LZ19WajFzVDBEWUFQQnln?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-03T07:30:00+00:00",
+   "reason": "Binance: hack",
+   "id": "659c3c4257b441f7",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance hack: reported BitGo receipt and USD1 transfer",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbm9hNmYteHZZZE1HSWJYWFMyZXBfSTYyXy10Zzg1ZVpqdTBFcUdON1A4QmhCb1dXS1pGckNpbUoxVmFjaWNfWkdYTTFEQmp5SVp6RFRnYTZlckYxNzVDZ1RTQVZrYWNTNmJIdlpKb25oSlA3QTdhLTJFSWoxQ19LbXpHejQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-03T07:28:10+00:00",
+   "reason": "Binance: hack",
+   "id": "35aa162079fa701f",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Hack: $27.8 Million in Frozen Funds Returned to the Exchange",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVHJqU2llMy01RVZCeHlWQTMxV24zVmF1dnZLZWs2dWl1SW9vYjdLWkVyeW0xQkFONUFjTllRcHdPY0Fmb2QxUXJyU0VGM0VzekRfRmZyRkZNaHFuZTBjOWFpUzhPclJBZkNqbmNtdlNpa1VSZEJnRUtkTEFXN3g0RTc5dUhfXzZ6M1BndUlDbGl2U0gyb1RJZzE4MEY5RVU?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-03T07:05:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "deab2714bdaf0fcb",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance claws back first slice of $6.3 billion it lost in North Korean heist",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYklDOEExaDJPRDFGQk90d3VOdk1jbGFFVDN3LXBUWWtJbFp4QXRBV3lLLW5VOTdwd3VQeFduR0dORTZXVUw4eDEtZnI5UWxodzBHaDdQQ1RNV1QtSDY0bEx1UUFBQmFiLUtVZEFUdHU2WENUNFh1NDBZMXk2Q0FkTHpCQlNjOE5CNm10M1lGLUZQZW9DeEdnV1lNU2FibWlFYTVpVmxZM09HZzJmcEtHY1EtNHpFWTBiS01oMXJrYnpWYm9VbGFZ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-03T06:55:33+00:00",
+   "reason": "Binance: heist",
+   "id": "8ad9a21b56631dc9",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "BNB price: Binance begins recovery of frozen assets from October hack",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcVhOdUlSQ2NhRmE3amNHNl80bnNUNEFKZjQ0VkpIVi1tTlBZbXNDUlBfYm1pUGlTM0pScGNBTWdqOURGdzFYcGZGVjlmcHpJY1EtVFpUd0VhZEV4di1PMFpESnhfcUZCR0RUUHRMeGpBRzVGM1R6QnZ1TmlFcDZPeXI0aVBhWDJfS3ZFa2dvUWhnX0FHNmJtSHg2dVZxT2lfblZLN2lmMURCX25NZWJaWmVMVWtaUkQ5RUJGSjU1Vmg1RzZDNjRVbG5B?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-03T06:07:57+00:00",
+   "reason": "Binance: hack",
+   "id": "9dc739da18903acb",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Restores 95% of $6.3B Hack Losses as Withdrawals Resume in Phases",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGJuX2psUDdQeXRST0tfakZiaDc2WUZoVEU4NThVS0tzSEtrQm1JT3FQTXNWUVloR3NubkRoRHRkeTA2OUVDRHJ4S0RpUHMzamI2X280MmVIdXBBLTJPcTJsM2FsRDdLUjYxRlJtdG5rd19PbmdhRnF5SmtpcWVkYk5TbUo2d1F1U2xFZjVtVmVsNEpxUEppMlNyMldaczlsV1V5VlY4bDc?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-03T04:43:15+00:00",
+   "reason": "Binance: Hack",
+   "id": "4462a090775d161d",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance hack recovery — North Korean Crypto Heist Recovers $28M",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jOG1rYjFjeHB3YnNybkFJWkZtQXJMOVdZamE1bUZFVzE3VjhKZ2IyVl93bVlMTHQ3ZVZMMldleEh6WnB1OGtyaG9vM09ZZmM5VXFhejlwOFlKOUd6bTE1VUg0eHFpaDlWcURqVg?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-03T03:09:52+00:00",
+   "reason": "Binance: 'hack' (denial/indirect)",
+   "id": "de2ff6b4c10e16aa",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "WLFI Returns 27.8M Frozen USD1 to Binance From Hacker Wallet",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DdktjQkhOS2haM0tYeWxkdFNKSE5QMml3cFRZOGNSQWhSa2lTWlRxWDZETUk1ZWpYRDRXSHBmRk96Q3YxMjREeFFGWUJDbzh3OVRxYzJSOGZfdw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-03T02:23:34+00:00",
+   "reason": "Binance: 'Hacker' (denial/indirect)",
+   "id": "6f615e228819f4b0",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance CEO Apologizes for $6.3 Billion Hack: \"I Take Responsibility\"",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UTlUtRm5JNTZjbWpQWS1haS01Q3k0cHBrTVhDdF9zclI4QWJDU041bjItZ0tvZFZuZEhDSk9peW9kcUdSSGtGLVJwd1NrRklqOEtmYjR2QWJvVU01TTBpRFlvR0kwRlZ3VTdiRmZTUUpPNmRXNEE?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-03T00:55:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "cb1aaac740a0e3ff",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance serves $6.3B hack suspects court orders via Bitcoin dust",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4X0M2dHV3Sm1MZXNqN2Q2aC10YlEtU19mQk1ER2N3SEE3eGs1WTlkd040cTJka1kwa2ZObWFJQlFldGZ1ZXJoSDBrVEFXc0dNZWlKc28tSEh4T01IRHM3N1h3d1NjOTdIZ0t4NzBIVWNpT080enlxUHI1dmJEeXc?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-03T00:42:29+00:00",
+   "reason": "Binance: hack",
+   "id": "2ea4ddbf62fe813b",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance co-CEO apologizes for $6.3b North Korea-linked hack",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWHBwUk1qT0JueloyOU9kQjI2blJ6ai1OQVl6cktoYTVrQVdGUk9QLTVSUFRpRUtHcmJaQjFGeExMVHRQWVE3WFJXUkZQdFUxVlRKVVNpTllpZDVPMEJyeWlfV0t1eEZzd3Zub1VYeHNwSjZ4eGxPbWRCWmJrZU43WnRybWsyLUFPb3pj?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-03T00:26:00+00:00",
+   "reason": "Binance: hack",
+   "id": "d4a1076c7b22ce57",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Trump-Backed WLFI Uses Same Power Justin Sun Sued Over on Binance Hacker",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uTWFZeGVnTFhZekZ3bTBLTlp5MFdpRXRTNFhDanJPdzIwYnZoeV9zVlJNWVNwRFIxWlRoRjloRFZORzFFamI2am51TGtKYmI4RFdMY1k2VE9PR0xQWVZxdWRaTkFmY0ZKVWUzS1Y3eVg?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T21:10:06+00:00",
+   "reason": "Binance: Hacker",
+   "id": "c6a2858933fadfa7",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Begins Recovering Frozen Hack Funds, Links 27.8M USD1 Transfer",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ1FLbzk1Mlo3NjlNem82YnhYd21ZOF9PN2kwWUw2ejN5MkVWWkpRck10emdKYlR1NERXR2xXNk5ZZVNnQTA4OU1vSkZ6T1lEeFhEVWVsdzB3UmR1VHI0QUd6MFNOQzVrOGdqaTZ6MXNxQ3RtYXVGNlR2TEk4cWlwSDF1eHNCYkpCVGh2UXdvNUtncjQtS0NZRTZ6QkQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T20:59:51+00:00",
+   "reason": "Binance: Hack",
+   "id": "f87bc3dc99bc7c00",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance CEO Apologizes for $6.3B Hack as SAFU Rebuild Faces Delay",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM01iSjRvZ3M4Y0JmbWhzbXRrbnlaX25PN3BNSVJlaFJCTE9LSE9DTElyWHQ0MGh1d1BTZmU2TWVfQkhRLXdmR2NQci1ucENwSVdXajJDUHc1RDJPYVpVQ2g3YUNhVzRVNWVGQXJQR0dRWVU2SDNzUVQ4bU16OHlIclRZUjFMOFVHSy03REFrUDBLa0psMmhkcjhtRXd4YWphTWc?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T18:56:15+00:00",
+   "reason": "Binance: 'Hack' (denial/indirect)",
+   "id": "ab11d6d5e4a9f759",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance hack USD1 transfer: what reports show",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzUzb3ZnU3JXTzBmOFpvcFFiNmplQkIxNTd5SkIxeFZjeHpUU3ltM0dEU2pDbVVYUGMyeHB6d25nSVpVbE5maDhKc1hYR2tjdWU5RVA5RV9JVlA5dDhDc3VBeFVCYmVnWlZEVHdpdjk0VnM4YTJmZ3RVWkFRUGZOM2ZObE4xeFNZSEhEWmV0elp2a3Yz?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T18:18:14+00:00",
+   "reason": "Binance: hack",
+   "id": "6b22bf9c71d6fe8a",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance co-CEO apologizes for $6.3 billion hack — CoinDesk",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUm8zZ1Roc0h4ZG81ZXpCdXlnX1I4eDR2V0NsX0pQbmZPb3lmVk5qWUx3WnlRR252NElNTndNQVg0V19KSGZTek1wQjBMZ0lmWF9WQUVMdjBram1IMjg1RWV3b3otWG5PLTFIWVF6V2R6Y2F3OU85aTVwYVlQaEFrekFfLWRWbDM4YXBrVV9KR21MZnZEMV9FTEZQQTM2STdUbXE4WFRvbkMwWE9zajZV?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T17:42:48+00:00",
+   "reason": "Binance: hack",
+   "id": "1f1505a567dee986",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Frozen USD1 from Binance hack returned to exchange",
+   "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-02T17:41:57+00:00",
+   "reason": "Binance: hack",
+   "id": "89fc52da4138e5cf",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Cointelegraph",
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
+   "url": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
+   "source": "Decrypt",
+   "published": "2026-12-02T17:36:03+00:00",
+   "reason": "Binance: Hackers",
+   "id": "b298b730f083ef27",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Decrypt"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "World Liberty Moves $27.8M in Frozen Binance Hack Funds",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRjBteENkenlRT19aYktSQXhvN05UU2RBN3ZQMUFmY3EyRWJHVkZyV0pNY1VMOVZlLXdsTEllTUFIdlc3Vm01S0lEN3BnZFkyNGxnNm44a1ZKTFR2V19JVl9ZTXRTeTJvYXZtc0VfWW5KOVRDUXZPVmpMSVUxbWszQ2lQTzhrNElE?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T17:29:36+00:00",
+   "reason": "Binance: Hack",
+   "id": "6802aceb616cad8f",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance Recovers $27.8M in USD1 as $6.34B Hack Cleanup Grinds On",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxN1RobWE3Ym91WXJGMUl5c2pWdEhxcVluQkJibERoaUNTdUdLbnJLMnVIbWlGNVpVRUdxdUJjUFptbEFwWmJmdFh5c2hsT0swcWFlTF95dXZOcEE5XzdmNUlpZEdybFhBYlE5U3NSbWJRWjZRc3c?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T17:25:00+00:00",
+   "reason": "Binance: 'Hack' (denial/indirect)",
+   "id": "3fcc028fc4f904c2",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance co-CEO Richard Teng apologizes after late October $6.3B hack",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbWVSY2VNX2lGdWtYVmJ0UFl2SjhLSXU5b0NpbjNCRFNveU55a1pVSjhjcnZUWEoxdFJRYWZEMXdZT1o1LTZGQ3VZZl96T1hlNks4dzZ2bkQ2U1ZVMHJSLWlLdnJ3STNvSzNmbV9LZ1BVc2ZHQXlKNHl3Z1NXYWlLbkNROFZsTGVqclFOVUFVVHY3cUZ4WmI4cXZxdm9YdEdTZkJ5ZGZPV0xQWUVBZzlpc0xrcVg?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T17:21:57+00:00",
+   "reason": "Binance: hack",
+   "id": "d68ae83e785582b8",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance CEO Apologizes for $6.3 Billion Hack, Gives No Timeline for Restoring SAFU",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80RDlpSXpJaW90cVR3R0l4bWxWLUN6MUNJQUdIN3JKRmpsWnh3aEJGYmRZcFJzRVFsR1M4MXExVHg4bEotZHQzNGlsOW82UWhkQS12Yg?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T17:17:28+00:00",
+   "reason": "Binance: 'Hack' (denial/indirect)",
+   "id": "b661f2fb41325d14",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance co-CEO Richard Teng apologizes for $6.34 billion hack as SAFU fund sits at $500 million",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wWnpwXy1uZFRtZTM5cTNOaGd6N2pWOXdlT2RYQ2ZKVkFHTEFLZzlRY083dmNsZUtTeWdXSGF6ZGEtR1FoUDFVa3VlRndhMFdZSGRFVVZCeXQ4MGFSSWZkV0t1dUFTd2pjUW13TGNDNWtJTmho?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T16:58:40+00:00",
+   "reason": "Binance: 'hack' (denial/indirect)",
+   "id": "0d72446f4d5bae5a",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+   "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+   "source": "CoinDesk",
+   "published": "2026-12-02T16:54:36+00:00",
+   "reason": "Binance: hack",
+   "id": "4ade2db7a09fec56",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "CoinDesk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Richard Teng apologizes for $6.3 billion Binance breach as safety fund sits half full",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORExZTlo1R28za2Y1RnJ2QXBDNHZRNTVzODdITnBMRnMtM1loNllnQlFvLW8xVTdoM2ZzM29XUmlLTTZUYWs0elpGQzZWSlhNb3pwV0NMUVU3bFIxLXhNRlVzbEtBOHE2MTUtM1JxNGtlQnU4ekVaT2dIeUw1UjBYWnlaRmduSHNWcEtIRVJPTlEyaGZJMUIxT0E3Sl9KaDlwUDZMaEtZb242TDdGbmgycHpBaURYOGJkOEFaNTZraEhzRFJ4ZFhncVZJdW9UMXYzQldvTnBwak0?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T16:54:36+00:00",
+   "reason": "Binance: breach",
+   "id": "33295357fdefd921",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Announces Recovery of Large Amount Related to Hack Attack",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvekJuOGhSanpFQ1prY3BIMFhfYmtMaXZGcVFJbG9wNXp6cEhtZjVQMFJucWdKWUgzdEVpNzkzakprSDRQSWQ5STAtSG15M2V1SmRraDZLNA?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T16:52:56+00:00",
+   "reason": "Binance: Hack",
+   "id": "207d8e1ce412f20e",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "USD1 Issuer Moves $27.8M Out of Binance Hacker Wallet",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWGp3cnVCV2JZVlBibmtDYTViN0hKZlR4NHZWYWM1ZzBwdFFzcnRSUEEwLTFiOG9GOTlyb1RCQkhiSG9FWlNGWHhiQ0k5OTlrVElKTmpXTmpwSlBLZXdTRkpzZHR2RGxVOVV0OEQ1SjlRcmkzRElmM2tTUXB3SjdwYTRpUGtDQQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T16:31:13+00:00",
+   "reason": "Binance: Hacker",
+   "id": "894e7de24fec6ce4",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Receives $27.8M USD1 From BitGo in Hack Recovery Effort",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTnBnYWFMVEtWNUMxNzBvU0VsWFNIcS1RRzhuQzRBNHNKM3ZqTjRNMU1HTnZQYkd3M0lpU01IN3J5LWxNTDVtZWZVYTRMeGRwLUVhRURnUWFDaXhLcmhNZWRuOWR1ejdzRm1FbnkwZ1dESnYxcVlDRWlmNjJ3NkN1UTRTdkY5V0ZPTFVtSmVBblNrbThLWVl6NVM1NklHQXVqOUlv?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T16:01:41+00:00",
+   "reason": "Binance: Hack",
+   "id": "419d8c5e670a7f81",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Serves Court Order to Bitcoin Hackers Through 23,444 Tiny Payments",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10ZG4tcEpMckFJSlpzYTBRSWItRTB6NGNnYUFJc0NvTjhBc3JCOGxCSGtMSkVybWRmTnlNNFhLa1JwaE1NZmF3QmVFdjMtYkh1a2FuQUpmS1phZnd2ZkUxeTk0akVlbTFHd3dyc3JhY3VHaFNtcDI1cHJqOWc3QQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T15:45:01+00:00",
+   "reason": "Binance: Hackers",
+   "id": "8dab32373009adb8",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Just Received Funds From BitGo, Begins Recovering Hacked Assets",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTQ3QVBGdENMaUxJODE5S1IxbEJsVVAwNGY4a1RLQ2VwRHpLRUJkeXNKY0x3a3V3Qi1Za2JWczZMR09hdVc2eS1qQUJkeHJ3b3A2ZEhsRGctWUQ0VGxVZHBJaWlHX2FHbDhQNjBMYU9NQVhXOWZYc2xmMUs2clo4SHhjOEM5R0dFMmp2aTQzOGU5TFdaTXJfRg?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T15:44:00+00:00",
+   "reason": "Binance: Hacked",
+   "id": "c073301f7bd18ecd",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+   "url": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-02T15:00:00+00:00",
+   "reason": "other exchange: hack",
+   "id": "2a37f15ff9da12a3",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Cointelegraph"
+   ],
+   "incident": "bybit:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Issues New Update on $6.3 Billion Hack as Frozen Asset Recovery Begins",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90U2t3a1RQc2JqcU8wN1MxUjQxUzZHeHR2TkpVQTBLY2pZWkp1Mmd1Q296N1J5Q2xzVEFkVkpnRmp4Q2VPeWswcGp3R0ZGc2xfeWRMdUk2SGxkUGlscmZiemQyU0E2VVVuY1BsNWFMelpyTUY4Q3c?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T14:53:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "81f4f27f5c79438d",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance starts recovering frozen funds from $6.34 billion hack with BitGo",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSGphSW1XWXU0V18yWjZneUlQSnY5bEhmd2RIRXlIUFZiOGdUR3Q0LXE0T3FmWkJnNDhOU0o3aHFRUnh2ZmlfME05M3JfRER5UEhpckxiMlN3dWQ0M3ZWWjR4NEJjOHJabjlYRjZBd2JSSkV0RkE4cjVsNTZDU3Y2NWE0clliZktPa2U2cVNVa2M2NUJTVUh5Qw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T14:31:38+00:00",
+   "reason": "Binance: hack",
+   "id": "5e0aec76a18c7a9c",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Sees $27.8 Million USD1 Transfer as Hack Recovery Advances",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IZ3lYMkVxU3Z2cDV6TTVYcmJ2TVRITVBHbVRTeXo4b2V0Y3pIak9scFdKdDZuZlliSmFMNWpIZFFNM2dZSDZrLW8xVktaRXR6dzU3YnFCa2h6YjA?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T14:31:36+00:00",
+   "reason": "Binance: Hack",
+   "id": "136cf1233d3a0351",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Advances $6.34B Hack Recovery With Reported $27.8M Transfer",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc2JaU3lkNHl4dDB6dlkxdjAzTVNyTndvR25DdDdxWU80WFUyUWNWbE1XZFR4MW9KamdIeVJJRlBOYTlCVS0xUzdlMzVGVGJ2eHdkN3FFcXZUTjdSTWxLcElsangwbGVWVWNhNzN1X3ZXM3YwSzhsS25uWDBaX0EzY0hIVEJSR1VicTcyb1NPdlY4QWM?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-02T14:23:32+00:00",
+   "reason": "Binance: Hack",
+   "id": "67127a35655861b8",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "WLFI Recovers $27.82M in USD1 From Binance Hacker",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wNzlDVEZwR2NVbVltcjZFRk8wZnFCZEJ2N3VPeEc3ejJtS2NsT1pQM2xHUDNBSk9CM19jS0k0dG1FYzhhVzBiQ3c1ZDlXQWNFUG8tbFhFVjNyY2V6WXQteGVLTXZYY0VIbEZn?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T14:20:11+00:00",
+   "reason": "Binance: 'Hacker' (denial/indirect)",
+   "id": "debcabef524c15ae",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Scott Melker: Binance receives funds from Bitgo as it begins recovering assets frozen in hack",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLWUxUWhLcmF3eFhSRkR4WDdxaTBqOUZrYmR4SEJQMk84ejVYa2hzcTRMY0Q1ajJfUXRzZkx5bjJaMjJjR1p0NmZmcVN0T3p2enJFbVFXT0dvMnJvY29IZ2pjd1J1TnY4ZVZPOUlYczJPMTdVQVB0cVhxSlprYXFMRGtMN19GSzhOUTVmdlRrUQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T14:10:14+00:00",
+   "reason": "Binance: hack",
+   "id": "adab535f1cfcf805",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Begins Recovering Frozen Assets Tied to Hack, Receives Funds From BitGo",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTdG40LThITVhsdWN4TzlTM1lwaVVWLXNzcGN6QzJ0ZTlXZERVdDhfcHY1SXhFX1RSWHlpMzJQUlBUTzE3Z0lkb3FoQ0k2YlN2ZFA5Ng?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T13:58:06+00:00",
+   "reason": "Binance: Hack",
+   "id": "32cdd5ec0097a18b",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
+   "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
+   "source": "CoinDesk",
+   "published": "2026-12-02T13:45:23+00:00",
+   "reason": "Binance: hacker",
+   "id": "6f4682fc82bd84be",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "CoinDesk",
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance logs BitGo transfer during hack recovery as BitGo says it was unaffected",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxbVJqdXV4bTVDenk3SzF5bWZTRFFwdl96c2VBZXVWSERmNi1acDBVU1Znenl2SFo3N1NtM0ZNR0JycWJoZ3NXWTJDVENyUUk0QUJWYWtIRURyUnhxaElyV2ZhY0M0WWhxRE0wZDcwMkJyUQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T13:42:45+00:00",
+   "reason": "Binance: 'hack' (denial/indirect)",
+   "id": "f7fa7a3593c2e05d",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Bitcoin addresses tied to Binance hack held 18,270.20 BTC at block 978,348",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWnVVRG9lZ1g3OWxlZy1QYVpobjJwaUNCQV9lck5ZMENzbmNvWEtUTTZWcUtPb3FOdi16dk9mc1NJOVk2TnE0OFdnYUpuT0pLZ01CNHpUdEhIQ3FFVlhtN09vYUhrSlpxZlF2d0NJYkJfV0J5dTVVWEI5Sjg4Mlo0b3pCR2dYb1NxQWc1X0lwTkdzajNKdmFTWXNzQ21HZw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T13:42:27+00:00",
+   "reason": "Binance: hack",
+   "id": "db2ae4da0ee24f7e",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Says We Have Received Funds From BitGo As We Begin Recovering Assets Frozen In Hack",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOUduNHJjMWlTbHlNWmQxbXhmdW12bGltZWVoVFJUYjNjZ2J3d003TXNLdXdqWFRZaGp4dWRLM1ZpQzZFQXU2NUhUQ1NGeXpzQlhZaWhXMVloekdmSzUwLTFmNWRJVGt6QVRHVl9tR01GUGFnNFhMRDlKUlpQdnAteEltWUtsbjc2ZWl5RHdKWWRpblB3MHdtQ21sTXJKczhNSlNhR3AzY1Jfdm1pNl9JQnJzN1Q0NDhDSmZTbzhHX0ZfSWItc09iTHRqb1I1eW5KNGdXMFVBenlQOTVmZkhkVEF0ejJqWmV3VFo4U3NOcFUwWnc?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T13:39:14+00:00",
+   "reason": "Binance: Hack",
+   "id": "84aedc5f29b5b146",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance’s Abu Dhabi Custodian Uses Bitcoin Blockchain to Serve Hack Freeze Orders",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1M1X3NObmhfQVNPRExQRkh4Sm1oQ0dHLThVa0REM3lTUW5VRE1vMHlsdEF0RHNyU3hJOTR2dU9JUTFtRy10aDVlWTBRbUtEQy1INWlyM25kNzZEbGhJeEIwdmhaZEhXcUJmYmN5SEJNX0YtbHk0NTJISXVVTVdNY3J1N1FDX1NfZzl2WmJyTFhtRXFFUVl5QW9EaGJNaW9PdHItYzc1TmhkcnZtRkE?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T11:30:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "505ef45b32c90fbc",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Abu Dhabi court backs six-week deadline in $6.3B Binance hack",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONFlNekMySXZIbEFnUC1kWnh3Q0o3a0FHNUdtUm9kTVR5QjM5VldrTXoxb0NoRHJhbXlRd0RaNFlGcUVDeUJvQXhLV3VaVmhPX04wdkRSOVNNV0N5ZHhySm1kU3kteHdrcWlPQ1N4WE5pZ3lrTG96aUtfUlU1V19GbHR3T2g2UnFsZ3FSWWlmSEt6blg4aHVtOGVJYXZORXpLVGVHQk1R?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T11:13:27+00:00",
+   "reason": "Binance: hack",
+   "id": "e283960593f0ed64",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Hack Update: Abu Dhabi Court Gives Holders 14 Days to Return $6.3B Stolen Crypto",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0pCb0syZW1CZC1GUFVXcFNteXBYUFNpN0pSa3JtcHRzRVhhOFZwU21DSm1xRDY4MDJULVFIS0NjZ3otOTNBSGVSVC1pQjZRMFFSM1lEaUJlV0lhVUFBNGRycVVqTk9JU1Zsbm5XVVhFbFpoZnpWWmRBQ3RldnNWQWtMNi1Ld3ZFRXkwQ0t1VUJNR3IxSmpWT0Y2bkpQeUNnVG5SM0hLQlZBbmZSMnBpN3hTWEg?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T11:08:52+00:00",
+   "reason": "Binance: Hack",
+   "id": "f7c173cb0163cba3",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "Binance Hack: Lawyers Serve $6.5B Abu Dhabi Freezing Order to 23,500 Bitcoin Addresses",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSnkxekFxdDBjNTZ3SWYxNGVJRE5lcU1ZODdXN3JJU3dHSDRtNy1uRkxxcnFLTjdzWW9qNFp2TXppYWhjc09WQkdZODVSVDZJSVA2X2tlVnVLT0FqTEliWWFZS3BfaFZmdmN4WFRtUC0tRFl4NE9zYzVRWHdrUEtPMHFvWkFlRnVqUndENnF6dV9JZGQ2WUpSRGNkMnpxNy1sS3lRei1Qck4zWUNaWVI1eHBBWmsxS2tiMDNaTDVlYw?oc=5",
    "source": "Google News: Binance risk",
@@ -54,6 +731,36 @@
    "reason": "Binance: 'Hack' (denial/indirect)",
    "id": "6d47c1f4377122ee",
    "first_seen": "2026-12-02T08:57:35.923407+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance Returns Frozen USD1 From Hack Wallet To Exchange",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbHp6M0RWeFJyVnR3b0VjWmwweWxnUmUyUDBnUmlYRVVQOGVQRE9aWWxTTF9NUTBWQ3E5cmpRa0hWZzBkMnBJVEZZNHUtaWI2MXNPTVplaGRaZU5xbWdsV1Z5aDFUZndINGN5U0dmT0FiaVBBN0gydnlCZWducUR1V29TR0ZtbVhERlVfb092RQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T06:30:12+00:00",
+   "reason": "Binance: 'Hack' (denial/indirect)",
+   "id": "a683fc957016c8c0",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance: Receives Funds From BitGo for Hack Recovery",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNEVrSS1kUjlEa0tZeWIyWjFaTXo4cjhWOUVmMDdleXZfYkk2UElxY0JJNFdEakZKbVBWUVlfRml1bWdlaVlwbF84MDFMc1k2ZThQMVYyX0d0MWxsdU5pQmdwVlhvZXdoTkxEaFlVMzNpQnZlYzlMempsd0Z2bU42d013?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-02T05:38:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "59bd9d3e87a501ab",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
    "sent": false,
    "sources": [
     "Google News: Binance risk"
@@ -116,7 +823,8 @@
    "first_seen": "2026-12-02T08:57:35.923407+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
@@ -257,6 +965,21 @@
   },
   {
    "level": "critical",
+   "title": "Binance sends onchain legal notices to more than 23,000 bitcoin addresses tied to $6.4 billion hack",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONVplaXVmLUN4Mjh6Qk93M1YxUkJCejQxdTdaYUdYU1l2amRHa1FNdWdWRlo2SkFLSjFMZmRyeExpSnE4d3d1eS1jRjE0Uy0zMXhfc3RSTFZGMGVQUFYyOTljZWxXYUNFS0xBdVQtcE1YeE5jN0tmZDB1Z0RqSlZqUFBiU0JqVVZsNGZ4VW52cE9aN3h5U2lscHQxUzN3bnZKbVdOTE04MVR4aXc?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-01T19:01:50+00:00",
+   "reason": "Binance: hack",
+   "id": "b535f7559312d38e",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "Binance pursues recovery of hacked bitcoin with court-linked notices to 23,000 wallets",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2hESWNFSDM3TmVFZnVudHFiMjJxTm5vYWFLTE5namZwaU51ZXBjdlRVNjdmd1pyQndhX1UySVJYaWU1bkY3RVJmNWJpVFA4YUU1V0JGcEFBT3FVTm5BVkw4QVdFZlNWVmtxZVh6dzBJdU5CZUJoaHNUV04wOWx4NmRORy12cVVSWnFwZGJNaW1SWWhiSlhSd053SFFDZ2RaMGZib0NUQWlicEU?oc=5",
    "source": "Google News: Binance risk",
@@ -283,6 +1006,21 @@
    "sources": [
     "Google News: Binance risk",
     "The Block"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUm9qcUhtWmxpelItNlpycTI5YS1SSXJ2Wk55a2FqQWVVNmYzbDQ5SUk1UU9naVdXLVBJZlNEZjFKczFIYk03X1JnTWV2WUVMZjhlVmtxUkR0ZWp5XzNUSjFDMnBkWVViQU1mNS1RNHRJemhGY1NLUFc2Y2F2ZWM3UmFWbTV6aXlraEtXM1JXTlBTdE9Ub1Z4Q1dFZkNPbFBKS21qaUFIWFVpSmZRQVI1Rk9MZUN2ejFFVVRiWFlhVUFEaEVnZEFJc1Y2NnkzMFE?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-01T18:50:00+00:00",
+   "reason": "Binance: hack",
+   "id": "9be538cbb6fa54f5",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
    ],
    "incident": "binance:hack"
   },
@@ -448,6 +1186,21 @@
    "sent": false,
    "sources": [
     "Cointelegraph",
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Judge backs six-week deadline to return crypto from Binance hack",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekNKZjI0c08zbnA1Z2FTVFhKM3ZLVUZ0WWVLNFlfUXUwRnNlNjdhY0Z2alpBeTNHNmxTVHZJRVZYNUY0Yl95azdHZ09TQ0taZXZXTnVmYzh2VXRPeFY3eDJGMWZ2ajlfYXhrX3o0Ym5mRlVlckZGcmpKdWQwa0ZTUGs1aXpIcWpRQlFkekJVZkluR0ZhaVVocWpKLXNDS0VmVHVyTWhCUmU3THBNTVo5bEhIa2x0ckJsTlV3cVdMc3FDLWk1Z1lR?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-01T13:05:43+00:00",
+   "reason": "Binance: hack",
+   "id": "69a54e3d18ddb123",
+   "first_seen": "2026-12-03T11:29:20.212850+00:00",
+   "sent": false,
+   "sources": [
     "Google News: Binance risk"
    ],
    "incident": "binance:hack"
