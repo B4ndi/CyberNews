@@ -1,6 +1,1628 @@
 {
  "items": [
   {
+   "title": "Kryssord og spill",
+   "url": "https://www.digi.no/hjernetrim",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-12-04T07:52:18.542050+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "706081277ccfad0f"
+  },
+  {
+   "title": "Dagens Lunch",
+   "url": "https://www.tu.no/tegneserier/lunch",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-12-04T07:52:18.542039+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "de8a78ffc471816c"
+  },
+  {
+   "title": "Dagens Dunce",
+   "url": "https://www.digi.no/tegneserier/dunce",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-12-04T07:52:18.542028+00:00",
+   "summary": "",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-25T08:52:41.561869+00:00",
+   "id": "a846ec2672340383"
+  },
+  {
+   "title": "CrowdStrike Accelerates the Shift to the Agentic SOC",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-04T07:52:17.762818+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T07:30:51.594965+00:00",
+   "id": "55a04ecbb2dbf7c5"
+  },
+  {
+   "title": "Securing Employees’ AI Use Requires a Unified Architecture",
+   "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-04T07:52:17.762798+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-26T08:13:32.636466+00:00",
+   "id": "f6f7fcdada17bb3c"
+  },
+  {
+   "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-04T07:52:17.762774+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-11-30T17:16:21.359264+00:00",
+   "id": "17d9c02171bd1ced"
+  },
+  {
+   "title": "How Session Token Theft Works and How CrowdStrike Stops It",
+   "url": "https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-04T07:52:17.762751+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "3ab7284b137b1126"
+  },
+  {
+   "title": "Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-04T07:52:17.762731+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "884cab89a3931851"
+  },
+  {
+   "title": "CrowdStrike Secures AI Agents and the AWS Workloads Behind Them",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-04T07:52:17.762710+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-02T00:08:58.503622+00:00",
+   "id": "93637123856546bc"
+  },
+  {
+   "title": "How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-04T07:52:17.762687+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-03T05:25:48.655812+00:00",
+   "id": "ae7d7e036f17ef34"
+  },
+  {
+   "title": "Beyond the Container: Securing Kubernetes from Audit Logs to Runtime",
+   "url": "https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-04T07:52:17.762646+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "dcf90c50fb4d7682"
+  },
+  {
+   "title": "CrowdStrike Named a Leader in the 2026 Frost Radar™ for Endpoint Security",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-04T07:52:17.762619+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "b24b17d7ac8c71a0"
+  },
+  {
+   "title": "Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today",
+   "url": "https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-04T07:52:17.762560+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "169096ff3e80fdec"
+  },
+  {
+   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-04T07:37:14+00:00",
+   "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "924e41f241bd22b9"
+  },
+  {
+   "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-04T07:37:09+00:00",
+   "summary": "I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way. Microsoft continues to crank out updates pushing 1,000 CVEs or more reported in each of the past three months. The Patch Apocalypse is here Last month we saw 1,093 CVEs reported, but only CVE-2026-124194 was already being exploited. There were 63 CVEs rated Critical. Microsoft is not alone in … More → The post December 2026 Patch Tuesday forecast: Patch without unexpected downtime appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-124194"
+   ],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "364b978cc5a3b572"
+  },
+  {
+   "title": "Virksomheter har mye dårligere tid enn antatt",
+   "url": "https://www.digi.no/sikkerhet/nsm-advarer-om-ki-utvikling-arbeidet-ma-starte-umiddelbart/7191527",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-12-04T07:15:51+00:00",
+   "summary": "Nasjonal sikkerhetsmyndighet (NSM) er bekymret over den raske utviklingen av kunstig intelligens og anbefaler en snarlig overgang til kvantesikker kryptografi.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "2b861cb4029e3dfd"
+  },
+  {
+   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-04T07:08:57+00:00",
+   "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "f826bc33c8c8176e"
+  },
+  {
+   "title": "Slow security in a hospital doesn’t stop attackers, it stops doctors",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-04T06:30:51+00:00",
+   "summary": "In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors. He says hospitals must put availability and integrity first, because downtime or altered records can harm patients. When old medical devices cannot be patched, teams should isolate them and segment networks, an approach that manufacturing and energy can borrow. He warns that controls … More → The post Slow security in a hospital doesn’t stop attackers, it stops doctors appeared first on Help Net…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "853187f21bfe073e"
+  },
+  {
+   "title": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-04T06:00:15+00:00",
+   "summary": "AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Link Checker, and the Email Breach Check. AVO is available for iPhone, iPad , and Android phones and tablets. The Apple mobile app requires iOS or iPadOS 17 or … More → The post Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "ab14d9714c717984"
+  },
+  {
+   "title": "AI has ended the assumption that an obscure OT device is a safe one",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-04T05:30:57+00:00",
+   "summary": "Devices reachable from the internet became the fastest-growing way into industrial networks this year, named as an initial attack vector by 44% compared with 33% in 2025, according to the SANS Institute’s 2026 survey on AI threats to OT and IC security. The survey also found that 39% had seen automated scanning and exploitation of internet-exposed OT devices. Plant operators have long treated obscure assets as low-risk because nobody was likely to stumble across them, … More → The post AI has ended the assumption that an obscure OT device is a safe one appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "5623203eba91d61c"
+  },
+  {
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-04T04:19:14+00:00",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-87887"
+   ],
+   "tags": [
+    "breach",
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "00eb51171ea8a03c"
+  },
+  {
+   "title": "– Alle i Norge stoler på Microsoft. Ingen snakker om alternativer",
+   "url": "https://www.digi.no/digitalisering-og-offentlig-it/analyse-total-microsoft-avhengighet-gjor-norge-sarbart/7189418",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-12-04T04:00:00+00:00",
+   "summary": "– Vi bor i Microsoft-land, og da aksepterer alle at vi nærmest slutter å fungere dersom tjenestene er nede, sier Evy Marie Mellemseter-Nygård.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "5ff11d7dcc2934a4"
+  },
+  {
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-04T01:08:48+00:00",
+   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "c7c62d4ce62d0947"
+  },
+  {
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-12-04T00:00:00+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "dbb2285f26a4166a"
+  },
+  {
+   "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+   "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-03T23:59:21+00:00",
+   "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without needing to first install it: uvx --pre datasette sightings.db --create --root The --pre gets me…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "f15f71e32aec1046"
+  },
+  {
+   "title": "Assess your post-quantum readiness with Tenable One",
+   "url": "https://www.tenable.com/blog/assess-your-post-quantum-readiness-with-tenable-one",
+   "source": "Tenable Blog",
+   "kind": "research",
+   "published": "2026-12-03T23:27:00+00:00",
+   "summary": "To migrate your systems to quantum-resistant cryptography, you first need to know where your quantum-vulnerable systems and data live. This blog walks you through how to use Tenable One to inventory your cryptography footprint across your IT and cloud environments, see which system services already offer post-quantum protection, prioritize what to fix first, and continuously track towards comprehensive post-quantum security. Key takeaways Recent announcements have brought renewed attention to PQC-readiness. While there has not been any verified breaking of current cryptographic standards,…",
+   "region": "",
+   "vendors": [
+    "tenable"
+   ],
+   "title_vendors": [
+    "tenable"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "79be3fc173882538"
+  },
+  {
+   "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
+   "url": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-03T22:51:31+00:00",
+   "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "deal"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "c304995626e05274"
+  },
+  {
+   "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
+   "url": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-03T22:27:31+00:00",
+   "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "ef77bd9e0205538a"
+  },
+  {
+   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-03T22:14:03+00:00",
+   "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "8d874a183ff43976"
+  },
+  {
+   "title": "American Bar Association battles AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-03T21:39:06+00:00",
+   "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "7545287f0d708230"
+  },
+  {
+   "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
+   "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-03T21:23:04+00:00",
+   "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "6107bed1cb4b6bcf"
+  },
+  {
+   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-03T21:04:26+00:00",
+   "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "9f890f5790486a08"
+  },
+  {
+   "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+   "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-03T20:52:29+00:00",
+   "summary": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues, he urges the two labs to talk directly instead of sparring in public. The article Former employee accuses Anthropic of needing OpenAI as a boogeyman appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "a48834fbe0ff11e1"
+  },
+  {
+   "title": "What We Missed: 1Password Breached Via GitHub Account",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-03T20:50:06+00:00",
+   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "b6b9a3276aa8ab3c"
+  },
+  {
+   "title": "European Commission: Meta likely broke the law by allowing scam ads",
+   "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-03T20:18:00+00:00",
+   "summary": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "af273c212a774027"
+  },
+  {
+   "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+   "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-03T19:53:21+00:00",
+   "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on auditing agents and real-time monitoring in response, but the British AI Safety Institute says monitoring capabilities are developing too slowly relative to model progress. The article OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "82e96dbef6203e30"
+  },
+  {
+   "title": "Darktrace Named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security for the Second Year Running",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObExGNEEwc21SQV81V1lmVC1GSnRkSjRqOTkyUzFsWUlxTzNyaGtJaHZ6WmVSSzAwZWl3SjVEb1RTY201bHhCaDdKc1lCbUgtLVBvZXduSGhTbHhfZk5LbWVPdUZrOVZqQXRMM3hRcXhLU2lRdjJ3ZTVDQVh4RlZneUIwM01jQVpTUHdncEZnbnlWQkVpcEg2YmRVcjc1d2xCREhhWGU0SVlMQ2wyNUE?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-12-03T19:24:17+00:00",
+   "summary": "Darktrace Named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security for the Second Year Running Darktrace",
+   "region": "",
+   "vendors": [
+    "darktrace"
+   ],
+   "title_vendors": [
+    "darktrace"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "43edfd734534f712"
+  },
+  {
+   "title": "Post-quantum cryptography: what happened and what to do this week",
+   "url": "https://blog.checkpoint.com/security/post-quantum-cryptography-what-happened-and-what-to-do-this-week/",
+   "source": "Check Point Blog",
+   "kind": "research",
+   "published": "2026-12-03T19:24:09+00:00",
+   "summary": "This week the NSA told the organizations that run national security systems, and the vendors that supply them, to move to post-quantum cryptography (PQC) now. The warning sounds like an emergency, but nothing published shows a break in the encryption in use today. What changed is the pace. The move to PQC now has a deadline, and because this will take years to complete, the planning has to start today as a project with a schedule instead of a scramble. Below, we explain what happened this week, why it matters to your business, where Check Point stands, and the six […] The post Post-quantum…",
+   "region": "",
+   "vendors": [
+    "checkpoint"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "f3c9298ffec0b6d7"
+  },
+  {
+   "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-03T19:21:39+00:00",
+   "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "13f39e10910aca65"
+  },
+  {
+   "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+   "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-03T19:21:05+00:00",
+   "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks, but both can run locally. The article Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "6d9a506381aa133f"
+  },
+  {
+   "title": "Darktrace Named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security for Second Consecutive Year",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOU2t0djROejRTZFJHbWNxRFdlUWdWb3AxQlNqYi1OZ3BXYmhaRVctcDdTUUZoWUZqQmFDbElUX3FZSDdtWVQxbjdvQmtFLVhnbkVRNEx2azJFcklId2FWblRKUE9ndWN2N3V4Q3lHVGRDVUZ0bm4wcDB3UDVUQW1EMDREX2ZfaWZoVGxZd3hfZDcyRWttcnBSRXkyVl9faE9pTDQ3VzlMdDVEcUwxdl8wZms5SHNXbXRGUkhGX09LeWM5RUNaQU5TYlJJRWZ0NWFFc1d1MUhJS2ZEYWNGQ0VjbC1UcXQ5NUotR2ZyNHVJUlM1dURGbEdvcWs4clJDcllGSm1CZlFMTV94MWgy0gGSAkFVX3lxTE0wVFEyaE1GdDBMZUxsTmNCTlg4X0JvU1FuX00wakJPck54VEpWNUQxSjJ5ZldISk9ZazVVenZDWDBibzJUNmpuS0V4SzFrS1RTRXljRkFZTEI0YUwtdnRuZFR5OXNJcDMyWUpzUm1BMUdZUEJzQmx3RUdLeTMwa3FSR2hIUDlyMjB4bEZFY202THZMMXRCOElfbWJJOENlT3l1SlJGUmxtektpVVVudzNHZGhKNklpZGx3RmZGcXVzNUpYa0hkSVMxTkt6ZHpEeHJ6T2MwYTU3MkJwMWZvOF94N0xwNFpwdU5iWmpxMGJiWlBHNEt4Z0VUUWJWM2ctekE1ZVJuekNuZWUzbmF6WEs5MlE?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-12-03T19:16:28+00:00",
+   "summary": "Darktrace Named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security for Second Consecutive Year The Manila Times",
+   "region": "",
+   "vendors": [
+    "darktrace"
+   ],
+   "title_vendors": [
+    "darktrace"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "4d1bc3e772bea658"
+  },
+  {
+   "title": "datasette-graphql 3.1a0",
+   "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+   "source": "Simon Willison",
+   "kind": "ai",
+   "published": "2026-12-03T19:04:57+00:00",
+   "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url , including in Datasette Lite . #106 Now requires Datasette 1.0a47 or later. Getting GraphiQL working with Datasette Lite was worthwhile because it…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "63a15405048f384c"
+  },
+  {
+   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+   "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-03T18:23:43+00:00",
+   "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-139281"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "bfc8b50758ad7c26"
+  },
+  {
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "source": "Google AI Blog",
+   "kind": "ai",
+   "published": "2026-12-03T18:00:00+00:00",
+   "summary": "Mid-conversation instruction and tool changes preview",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "cc1f9018dde7f1ad"
+  },
+  {
+   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-03T17:45:35+00:00",
+   "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "8ec3d30069e3d515"
+  },
+  {
+   "title": "Port of Rotterdam investigating theft of employee data",
+   "url": "https://therecord.media/rotterdam-port-cyberattack-data",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-03T17:45:00+00:00",
+   "summary": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "a343d4849828a53b"
+  },
+  {
+   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-03T17:43:10+00:00",
+   "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "958f70a8eb98c649"
+  },
+  {
+   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-03T17:24:41+00:00",
+   "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "a6e8cbd7c6ce9b77"
+  },
+  {
+   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-03T17:04:49+00:00",
+   "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "crypto"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "e1d559ef09a52fd4"
+  },
+  {
+   "title": "The latest AI news we announced in November 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "source": "Google AI Blog",
+   "kind": "ai",
+   "published": "2026-12-03T17:00:00+00:00",
+   "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "37e2b0d2c2bfc499"
+  },
+  {
+   "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+   "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-03T16:51:28+00:00",
+   "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "bc8757e404d2053e"
+  },
+  {
+   "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+   "url": "https://therecord.media/france-cyberattack-bred-breach",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-03T16:15:00+00:00",
+   "summary": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "a0af4d166778520a"
+  },
+  {
+   "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+   "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-03T16:04:12+00:00",
+   "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "9b96157153da3bcc"
+  },
+  {
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-12-03T15:55:32+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "c794660dc50f3523"
+  },
+  {
+   "title": "Uppdatering från NCSC gällande kvantsäker kryptografi",
+   "url": "https://www.cert.se/2026/12/uppdatering-fran-ncsc-gallande-kvantsakerkryptografi.html",
+   "source": "CERT-SE",
+   "kind": "news",
+   "published": "2026-12-03T15:29:00+00:00",
+   "summary": "Behovet av prioritering gällande övergången till kvantsäker kryptografi har ökat. USA:s underrättelsetjänst NSA och flera stora techbolag har varnat för risken att känslig information kan komma att exponeras om övergången fördröjs.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "10664efe0cebae21"
+  },
+  {
+   "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+   "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-03T15:15:00+00:00",
+   "summary": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about this week.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "dbeb687fabb4fee1"
+  },
+  {
+   "title": "Europeisk samarbeid kan gi Musk konkurranse om datasenter i rommet",
+   "url": "https://www.digi.no/telekom/europeisk-satellitt-samarbeid-kan-gi-musk-konkurranse-om-datasenter-i-rommet/7191366",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-12-03T15:09:40+00:00",
+   "summary": "Thales Alenia Space og Cisco sier de skal ha infrastrukturen i bane tidlig på 2030-tallet.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "86882b6e29f6e8c1"
+  },
+  {
+   "title": "«Det haster»",
+   "url": "https://www.digi.no/sikkerhet/ki-funn-far-tech-gigantene-til-a-be-om-overgang-til-ny-kryptering/7191407",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-12-03T15:03:20+00:00",
+   "summary": "Noen av verdens største teknologiselskaper ber om at overgangen til ny kryptering fremskyndes. Hva som utløste advarselen, er ikke kjent.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "a32a487dd65d2d85"
+  },
+  {
+   "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+   "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-03T15:01:11+00:00",
+   "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "47ce23f970db817c"
+  },
+  {
+   "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+   "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-03T14:44:24+00:00",
+   "summary": "JetBrains has fixed a critical authentication bypass vulnerability (CVE-2026-136858) in TeamCity On-Premises that allows unauthenticated attackers to impersonate legitimate build agents. Successful exploitation could allow them to intercept builds, access the secrets passed to them, and tamper with build results and artifacts, the company warned on Wednesday. About TeamCity TeamCity is JetBrains’ continuous integration and continuous delivery (CI/CD) server, i.e., the software that automatically builds, tests, packages and often deploys an organization’s code every time … More → The post…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "efe25986c1c630c5"
+  },
+  {
+   "title": "Check Point Named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
+   "url": "https://blog.checkpoint.com/security/check-point-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
+   "source": "Check Point Blog",
+   "kind": "research",
+   "published": "2026-12-03T14:32:32+00:00",
+   "summary": "Protecting email and collaboration in the AI era. We are excited to share that Gartner has named Check Point a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security. AI has given defenders technology that would have been considered science fiction until recently. It has also changed the email threat landscape in two ways: Attacks are easier to launch and more convincing. A single impersonation, malicious link or misdirected message can turn an everyday email into a business risk. AI agents now read and write emails on our behalf, and they need to be protected too. That is why […]…",
+   "region": "",
+   "vendors": [
+    "checkpoint"
+   ],
+   "title_vendors": [
+    "checkpoint"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-11-26T07:30:51.594965+00:00",
+   "id": "c04726e672585bb3"
+  },
+  {
+   "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+   "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-03T14:21:39+00:00",
+   "summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO Matthew Prince offered a cryptic warning: \"Yes, we were briefed on something. Yes, it's a big deal\" and \"this is no longer a drill.\" The crypto market lost roughly $100 billion within 24 hours. The article Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "crypto",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "cd518954016d9513"
+  },
+  {
+   "title": "Email Fraud Losses Top $3 Billion as Phishing Increasingly Passes Authentication Checks",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ0lLM0E4X19MeUFMa0tnU2Zwdmg0aUZLenI5ZmxHVk9fZXcwb1lQZ1c2ZGc1X1RJblNIWTNzbXZBd25CU0Z1UzF6dXVaTGktNVMyR18xNUJ3S01JZGJURk1iSHYtWjEzNmtLaW0zdVZwUWlqMUtvUkUtcUU5eFpDN3dnNnJoNUhGT1ZtYmV4bzFsMWZkTXFQYkhHNmI0R1pWeEtLT2xJcjFnQXZsLVJlaGRUb1V2RTF0T2RvUVNLNW9md0drNk15QVVvcWUyWWFpZ0FER2VKaTM?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-12-03T14:18:50+00:00",
+   "summary": "Email Fraud Losses Top $3 Billion as Phishing Increasingly Passes Authentication Checks Cincinnati Enquirer",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "08d85ed7a7dc988e"
+  },
+  {
+   "title": "Leading AI models are becoming increasingly difficult to monitor",
+   "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-03T14:15:24+00:00",
+   "summary": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitors provide is full of holes, and UK AISI sees no signs of that changing. The article Leading AI models are becoming increasingly difficult to monitor appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "0b008bec0fef5493"
+  },
+  {
+   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+   "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-03T14:14:17+00:00",
+   "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "aee3105fdb0ad521"
+  },
+  {
+   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+   "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-03T14:13:09+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "91ce0a264489b2ee"
+  },
+  {
+   "title": "Datasenter-forlik på Stortinget: Dette ble de enige om",
+   "url": "https://www.digi.no/industri/datasenter-forlik-pa-stortinget/7191426",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-12-03T14:09:10+00:00",
+   "summary": "Høyre, Arbeiderpartiet, Fremskrittspartiet, Senterpartiet og Kristelig Folkeparti er enig om et datasenter-forlik.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "54a821b381f7df99"
+  },
+  {
+   "title": "Mistral AI applies language model architecture to vehicle crash physics",
+   "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-03T14:00:08+00:00",
+   "summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be released openly on Hugging Face starting in January 2027. The article Mistral AI applies language model architecture to vehicle crash physics appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "e6c793b38b6bcd33"
+  },
+  {
+   "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+   "url": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+   "source": "Tenable Blog",
+   "kind": "research",
+   "published": "2026-12-03T14:00:00+00:00",
+   "summary": "AI-driven discovery is accelerating vulnerability disclosures, but the level of attention a disclosure garners does not indicate how likely it is that a threat actor may exploit it. That likelihood, not the headline, should drive response and remediation decisions. Key takeaways Headline attention isn’t a measure of exploitability. The recent 2Shell disclosures (PHP, Brotli, nginx, Ruby) were marketed as the next Log4Shell, but they’re largely standard memory corruption bugs that are far harder to reliably exploit than the announcements suggest. Hype carries real costs. Constant…",
+   "region": "",
+   "vendors": [
+    "tenable"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "50959a6490267771"
+  },
+  {
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-03T14:00:00+00:00",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "cf4c73d79350a6db"
+  },
+  {
+   "title": "3 Gemini holiday trends — and prompts to try",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "source": "Google AI Blog",
+   "kind": "ai",
+   "published": "2026-12-03T14:00:00+00:00",
+   "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "7269235ed2cd95bd"
+  },
+  {
+   "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+   "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-03T13:51:00+00:00",
+   "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "fb97b99f1785d287"
+  },
+  {
+   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+   "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-03T13:30:00+00:00",
+   "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "63552b4885e779a1"
+  },
+  {
+   "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+   "url": "https://therecord.media/ransomware-united-kingdom-ban",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-03T13:30:00+00:00",
+   "summary": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "381eed988952007f"
+  },
+  {
+   "title": "UK to ban ransomware payments for public sector, critical infrastructure orgs",
+   "url": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-03T13:15:06+00:00",
+   "summary": "UK hospitals, councils, schools, power stations, transport hubs and other public sector organizations and critical national infrastructure (CNI) providers will be barred from paying ransomware demands, the UK government announced today. The professed goal of this measure is to “undercut the lucrative business model that fuels the crime, making critical sectors a less attractive target and deterring criminals,” and to make the UK the “hardest place in the world to conduct ransomware cyber attacks.” According … More → The post UK to ban ransomware payments for public sector, critical…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "43a8605d15589bc7"
+  },
+  {
+   "title": "SnowSoul Brings Multiple Ransomware Lockers Under a New Extortion Brand",
+   "url": "https://blog.checkpoint.com/security/snowsoul-brings-multiple-ransomware-lockers-under-a-new-extortion-brand/",
+   "source": "Check Point Blog",
+   "kind": "research",
+   "published": "2026-12-03T13:00:39+00:00",
+   "summary": "A $2,000 ransom demand tells only part of SnowSoul’s story. The recovery problem its software leaves behind can be considerably larger. Across 16 incidents with publicly stated demands, the median ask was $2,000. Separately, analysis of six ransomware samples identified file-handling routines that can destroy originals, inadequately check replacements, or overwrite content before saving recovery information. Now, the operation has a more organized public face. A bilingual leak site branded United Legion markets SnowSoul and QingLong as two products and invites others to use the software for…",
+   "region": "",
+   "vendors": [
+    "checkpoint"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "2028abe4cb1cbf33"
+  },
+  {
+   "title": "Nå testes KI i en av statens mest krevende oppgaver",
+   "url": "https://www.digi.no/debatt/na-testes-ki-i-en-av-statens-mest-krevende-oppgaver/7190363",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-12-03T12:59:40+00:00",
+   "summary": "Lar straffesaker med titusenvis av dokumenter og strenge krav til rettsikkerhet og kontroll seg forene med bruk av kunstig intelligens?",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "cab5dff7b27a1db7"
+  },
+  {
+   "title": "Trend Micro Incorporated (4704.T) stock price, news, quote and history",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kMnNGblRQbk5hY3hSN2ROdHphMGFNVkp0QVlSUGtXOW5yN2dQNkZsVUcycVRjNUgxbE5mUGplWUUybjhod0I4TTc4eWhoajd6bWFrNg?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-03T12:54:03+00:00",
+   "summary": "Trend Micro Incorporated (4704.T) stock price, news, quote and history Yahoo Finance Singapore",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-03T05:25:48.655812+00:00",
+   "id": "8cccbd3a742c2291"
+  },
+  {
+   "title": "pCloud Pass breach reached deeper than first disclosed",
+   "url": "https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach-encrypted-vault-data/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-03T12:42:58+00:00",
+   "summary": "Encrypted copies of users’ vault data were exposed in last week’s cyberattack on pCloud Pass, the Swiss-based cloud storage service has confirmed. pCloud disclosed the new details in an email to customers, which follows the company’s initial disclosure on November 27. At that time the company claimed a small number of pCloud Pass user email addresses were exposed and that login attempts were made. “Your data has not been compromised,” pCloud said on Reddit, without … More → The post pCloud Pass breach reached deeper than first disclosed appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "3ecd16ee6d1bdbc7"
+  },
+  {
+   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+   "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-03T12:34:55+00:00",
+   "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale. Even organizations using phishing-resistant MFA can",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "deal"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "e3a15fa83a765550"
+  },
+  {
+   "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+   "url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-03T12:23:15+00:00",
+   "summary": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "40bad18be2db30e0"
+  },
+  {
+   "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+   "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-03T12:13:50+00:00",
+   "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "d2b5260133126a98"
+  },
+  {
+   "title": "Patches Take Weeks, Here's What to Do Until Then",
+   "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-03T12:03:32+00:00",
+   "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "ce0c4fb6008b8270"
+  },
+  {
+   "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+   "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-03T12:01:49+00:00",
+   "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "f998a7d78b603624"
+  },
+  {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-03T12:00:00+00:00",
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-87887"
+   ],
+   "tags": [
+    "regulation",
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "2d0677088b68e20a"
+  },
+  {
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-03T12:00:00+00:00",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "ec02305e0a9f653f"
+  },
+  {
+   "title": "KEV: Acronis Acronis Backup — Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+   "source": "CISA KEV",
+   "kind": "kev",
+   "published": "2026-12-03T12:00:00+00:00",
+   "summary": "CVE-2026-87887 added to CISA's Known Exploited Vulnerabilities catalog on 2026-12-03. Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (federal due date 2026-12-17).",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-87887"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "07619ea688098823"
+  },
+  {
+   "title": "UK announces ransomware payment ban for public sector orgs",
+   "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-03T11:33:14+00:00",
+   "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "0042b773395af905"
+  },
+  {
    "title": "Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity",
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
    "source": "CrowdStrike Blog",
@@ -61,200 +1683,6 @@
    "cvss": null,
    "first_seen": "2026-11-25T08:52:41.561869+00:00",
    "id": "cbf383c5a42e1074"
-  },
-  {
-   "title": "CrowdStrike Accelerates the Shift to the Agentic SOC",
-   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
-   "source": "CrowdStrike Blog",
-   "kind": "research",
-   "published": "2026-12-03T11:29:41.182973+00:00",
-   "summary": "",
-   "region": "",
-   "vendors": [
-    "crowdstrike"
-   ],
-   "title_vendors": [
-    "crowdstrike"
-   ],
-   "cves": [],
-   "tags": [
-    "ai_security"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-26T07:30:51.594965+00:00",
-   "id": "55a04ecbb2dbf7c5"
-  },
-  {
-   "title": "Securing Employees’ AI Use Requires a Unified Architecture",
-   "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
-   "source": "CrowdStrike Blog",
-   "kind": "research",
-   "published": "2026-12-03T11:29:41.182955+00:00",
-   "summary": "",
-   "region": "",
-   "vendors": [
-    "crowdstrike"
-   ],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "first_seen": "2026-11-26T08:13:32.636466+00:00",
-   "id": "f6f7fcdada17bb3c"
-  },
-  {
-   "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
-   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
-   "source": "CrowdStrike Blog",
-   "kind": "research",
-   "published": "2026-12-03T11:29:41.182931+00:00",
-   "summary": "",
-   "region": "",
-   "vendors": [
-    "crowdstrike"
-   ],
-   "title_vendors": [
-    "crowdstrike"
-   ],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "first_seen": "2026-11-30T17:16:21.359264+00:00",
-   "id": "17d9c02171bd1ced"
-  },
-  {
-   "title": "How Session Token Theft Works and How CrowdStrike Stops It",
-   "url": "https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/",
-   "source": "CrowdStrike Blog",
-   "kind": "research",
-   "published": "2026-12-03T11:29:41.182912+00:00",
-   "summary": "",
-   "region": "",
-   "vendors": [
-    "crowdstrike"
-   ],
-   "title_vendors": [
-    "crowdstrike"
-   ],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "first_seen": "2026-12-02T00:08:58.503622+00:00",
-   "id": "3ab7284b137b1126"
-  },
-  {
-   "title": "Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned",
-   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/",
-   "source": "CrowdStrike Blog",
-   "kind": "research",
-   "published": "2026-12-03T11:29:41.182894+00:00",
-   "summary": "",
-   "region": "",
-   "vendors": [
-    "crowdstrike"
-   ],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "first_seen": "2026-12-02T00:08:58.503622+00:00",
-   "id": "884cab89a3931851"
-  },
-  {
-   "title": "CrowdStrike Secures AI Agents and the AWS Workloads Behind Them",
-   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/",
-   "source": "CrowdStrike Blog",
-   "kind": "research",
-   "published": "2026-12-03T11:29:41.182871+00:00",
-   "summary": "",
-   "region": "",
-   "vendors": [
-    "crowdstrike"
-   ],
-   "title_vendors": [
-    "crowdstrike"
-   ],
-   "cves": [],
-   "tags": [
-    "ai_security"
-   ],
-   "cvss": null,
-   "first_seen": "2026-12-02T00:08:58.503622+00:00",
-   "id": "93637123856546bc"
-  },
-  {
-   "title": "How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale",
-   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/",
-   "source": "CrowdStrike Blog",
-   "kind": "research",
-   "published": "2026-12-03T11:29:41.182835+00:00",
-   "summary": "",
-   "region": "",
-   "vendors": [
-    "crowdstrike"
-   ],
-   "title_vendors": [
-    "crowdstrike"
-   ],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "first_seen": "2026-12-03T05:25:48.655812+00:00",
-   "id": "ae7d7e036f17ef34"
-  },
-  {
-   "title": "Kryssord og spill",
-   "url": "https://www.digi.no/hjernetrim",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-12-03T11:29:41.168492+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "706081277ccfad0f"
-  },
-  {
-   "title": "Dagens Lunch",
-   "url": "https://www.tu.no/tegneserier/lunch",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-12-03T11:29:41.168476+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "de8a78ffc471816c"
-  },
-  {
-   "title": "Dagens Dunce",
-   "url": "https://www.digi.no/tegneserier/dunce",
-   "source": "digi.no",
-   "kind": "news",
-   "published": "2026-12-03T11:29:41.168459+00:00",
-   "summary": "",
-   "region": "nordic",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "nordic"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-25T08:52:41.561869+00:00",
-   "id": "a846ec2672340383"
   },
   {
    "title": "Danske datasentre sliter: – Man kan ikke bygge uten strøm",
@@ -365,7 +1793,7 @@
    "id": "14c4b966b8dc81e8"
   },
   {
-   "title": "Bitcoin stuper i USA etter KI-advarsel",
+   "title": "Full KI-alarm om kryptering senker Bitcoin-kursen",
    "url": "https://www.digi.no/sikkerhet/bitcoin-stuper-i-usa-etter-ki-advarsel/7191229",
    "source": "digi.no",
    "kind": "news",
@@ -616,6 +2044,26 @@
    "id": "f4227e3f67838190"
   },
   {
+   "title": "Trend Micro Determines Terms of Subsidiary Stock Options",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd0x4bnloZlJNOVVFNVNJUUp6aWM1VzNQMV84N0FadTV5ejFzR2dKc0ZMOTVRSjlzbnl6NVYzQzVldHhGTjhVekh1WkRCY2xHeW15NGE2QVJpMUtHZHJtNlNvQ01ub0phQnE3M19iOWtuMm51cDd1NGVORnh3MndVcC01YS1zQzZidmNrVlNzOE5LZW5FWnhlWXIxdFFUOVZtQWZJYzBsV1RWblpz?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-03T08:33:20+00:00",
+   "summary": "Trend Micro Determines Terms of Subsidiary Stock Options TipRanks",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "f3edc7133ef08b5b"
+  },
+  {
    "title": "DevAI’s Blast Radius shows what a patch could disrupt before it ships",
    "url": "https://www.helpnetsecurity.com/2026/12/03/devai-blast-radius/",
    "source": "Help Net Security",
@@ -648,6 +2096,24 @@
    "cvss": null,
    "first_seen": "2026-12-03T11:29:50.860117+00:00",
    "id": "13932fa38d9b5e26"
+  },
+  {
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-03T08:00:00+00:00",
+   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "66a22631f3539625"
   },
   {
    "title": "Cycode pairs AI pentesting with automated fixes for app and API flaws",
@@ -869,7 +2335,7 @@
    "source": "Google News: TrendAI",
    "kind": "news",
    "published": "2026-12-03T04:56:00+00:00",
-   "summary": "Japan’s Supply Chain Needs Better Cyberdefense, Trend Micro Says Bloomberg.com",
+   "summary": "Japan’s Supply Chain Needs Better Cyberdefense, Trend Micro Says Bloomberg",
    "region": "",
    "vendors": [
     "trendai"
@@ -886,7 +2352,7 @@
    "id": "4e1cfde230244703"
   },
   {
-   "title": "– Man kan ikke lenger utelukke at ikke-fagpersoner utvikler biovåpen",
+   "title": "– Kan ikke lenger utelukke at ikke-fagpersoner utvikler biovåpen",
    "url": "https://www.digi.no/kunstig-intelligens/teodor-tomter-frykter-ki-supervirus/7190303",
    "source": "digi.no",
    "kind": "news",
@@ -909,7 +2375,7 @@
    "source": "Google News: TrendAI",
    "kind": "news",
    "published": "2026-12-03T00:00:00+00:00",
-   "summary": "Watch Trend Micro, Sakana AI on Japan’s AI Growth Bloomberg.com",
+   "summary": "Watch Trend Micro, Sakana AI on Japan’s AI Growth Bloomberg",
    "region": "",
    "vendors": [
     "trendai"
@@ -942,6 +2408,46 @@
    "cvss": null,
    "first_seen": "2026-12-03T11:29:50.860117+00:00",
    "id": "31a4318d6690cc3c"
+  },
+  {
+   "title": "Watch Trend Micro CEO Eva Chen on AI’s Biggest Security Threat",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOODc5VDJyUGI0OTNBZ09oNHlHbjJ0VDRWOF80Q3ZpM3Y4bEtjZExqQm1YV0tPUE8yejRCLVg4QTJKcHpCTHFBcmRWejZrUnVaT3RoNHEycTVid1FoeE1sT3JxWVp5blk2cElxaWtxWXJ2RU1OUTVxOTU0Qnd1cDFKaVBYS0o1MWE4UUVWTlNyUjl0b0N5VVBQanNZOUhWb1d1QnJYNnF6czhRemtJX0VQNQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-03T00:00:00+00:00",
+   "summary": "Watch Trend Micro CEO Eva Chen on AI’s Biggest Security Threat Bloomberg",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "8856950a349604b7"
+  },
+  {
+   "title": "Trend Micro, Sakana AI on Japan’s AI Growth",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWUpWbFhRNmhFbUxwelFMN2k3TU9oM0VYRTBoLXVBcUJhTTE1UVNEektpRHFGeUZYWEZtbnZxNWtYd0RVZ0JsQmZmcmc1QkJ0UktjUko3Qkk0cUFLbmRSOExSWGl6MmJaM0pST29sQnpsWGF2MDFfU3Z3LTgzMTJOcFVsRUpwTEdhZTBvS0RQQXU2eThrTXQtRTNaUFFyaFNnblYxSDRaeDR4QWZqX3l4R0g2aHhmTF80?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-03T00:00:00+00:00",
+   "summary": "Trend Micro, Sakana AI on Japan’s AI Growth Bloomberg.com",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "c4f2dfac2801471d"
   },
   {
    "title": "Datasette Charts: Datasette Advent Day 2",
@@ -1048,7 +2554,7 @@
    "id": "6ac03b793036b6e7"
   },
   {
-   "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+   "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
    "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
    "source": "Dark Reading",
    "kind": "news",
@@ -1463,7 +2969,7 @@
    "id": "be3ee2adc242329a"
   },
   {
-   "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+   "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
    "url": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
    "source": "Dark Reading",
    "kind": "news",
@@ -2150,6 +3656,24 @@
    "id": "1e1e3e76a2a21f71"
   },
   {
+   "title": "Melder om det første angrepet mot kritisk infrastruktur utført med KI-agenter",
+   "url": "https://www.digi.no/kunstig-intelligens/melder-om-det-forste-cyberangrepet-mot-kritisk-infrastruktur-utfort-med-ki-agenter/7184005",
+   "source": "digi.no",
+   "kind": "news",
+   "published": "2026-12-02T10:33:16+00:00",
+   "summary": "Sveits rapporterer om kompromitterte IT-systemer.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "bafeea2e190cc1f3"
+  },
+  {
    "title": "FBI warns of scammers impersonating European venture capitalists",
    "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
    "source": "BleepingComputer",
@@ -2643,7 +4167,7 @@
    "source": "Tenable Blog",
    "kind": "research",
    "published": "2026-12-01T21:53:46+00:00",
-   "summary": "Anthropic has published four theoretical papers on lattice cryptography, the math behind the new post-quantum standards ML-KEM and ML-DSA. The headline result is real, but it has no practical effect on today's security. Here's what was found, what it doesn't mean, and what to keep doing. Key takeaways There is no practical impact. The new quantum algorithm is \"galactic\": faster than known attacks only for key sizes far larger than any in use. For ML-KEM and ML-DSA as deployed, it is dramatically slower than existing attacks. Keep migrating to post-quantum cryptography. The real, unchanged…",
+   "summary": "Anthropic has published four theoretical papers on lattice cryptography, the math behind the new post-quantum standards ML-KEM and ML-DSA. The headline result is real, but it has no practical effect on today's security. Here's what was found, what it doesn't mean, and what to keep doing. Change log Update December 3: The blog has been updated to address further guidance from government and industry. Click here to review the change log history Update, December 3, 2026 : Since this post was published, the NSA has advised owners and operators of National Security Systems and vendors to “…",
    "region": "",
    "vendors": [
     "tenable"
@@ -4129,6 +5653,28 @@
    "id": "a9d6daf829dcd9a0"
   },
   {
+   "title": "Trend Micro Incorporated (4704.T) stock price, news, quote and history",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rUVp3QXZOZU9HNkl3UHJ0bExUdmdOcHBCY2pfalpQNDI0WXVmRnFIUi1KVW1VcDNEMEJDaEZmSlFLel8xRklwY3lqUzB0b0ZOTDJKdg?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-01T07:38:16+00:00",
+   "summary": "Trend Micro Incorporated (4704.T) stock price, news, quote and history Yahoo Finance UK",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "836d2eeb12c70949"
+  },
+  {
    "title": "Ber amerikanske myndigheter bremse utviklingen",
    "url": "https://www.digi.no/kunstig-intelligens/ber-amerikanske-myndigheter-bremse-utviklingen/7190261",
    "source": "digi.no",
@@ -4893,26 +6439,6 @@
    "cvss": null,
    "first_seen": "2026-11-30T17:16:21.359264+00:00",
    "id": "4dbb5820bd85079e"
-  },
-  {
-   "title": "Trend Micro Incorporated (4704.T) stock price, news, quote and history",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kMnNGblRQbk5hY3hSN2ROdHphMGFNVkp0QVlSUGtXOW5yN2dQNkZsVUcycVRjNUgxbE5mUGplWUUybjhod0I4TTc4eWhoajd6bWFrNg?oc=5",
-   "source": "Google News: TrendAI",
-   "kind": "news",
-   "published": "2026-11-30T16:05:33+00:00",
-   "summary": "Trend Micro Incorporated (4704.T) stock price, news, quote and history Yahoo Finance Singapore",
-   "region": "",
-   "vendors": [
-    "trendai"
-   ],
-   "title_vendors": [
-    "trendai"
-   ],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "first_seen": "2026-12-03T05:25:48.655812+00:00",
-   "id": "8cccbd3a742c2291"
   },
   {
    "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
@@ -6420,6 +7946,26 @@
    "id": "6c1021b8f88b2f28"
   },
   {
+   "title": "Bank of America Securities Reaffirms Their Hold Rating on Trend Micro (TMICF)",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYzRyX0pzVmpZbDVkY1hpVDluM1VQWG85aWV2M2YyTE1GZnhtNVVaVVJNc0N4TUplbHMtOUQxZUEza1ctUFI0RWF0Z0xBX0wySUFack9QOG5OQzVnQlZDRGtLY2JQaExfX1diX3FGWkFJVmk4R2xYY3VGR2F2N2VzWDJBOVY3S1RHcG9tLXBhV3daZV9EajAwSW52bkdFTWMzUDdISThZMTBCbjFFMDlYVWQwWktENTNwQ1BSY2pUMG9rVlRaaVFFQ201Q2JZUzhvQ3NaTGQ4MzBPX0xNMGJyRmZqMFlBYkZPUmtveQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-11-28T10:54:24+00:00",
+   "summary": "Bank of America Securities Reaffirms Their Hold Rating on Trend Micro (TMICF) The Globe and Mail",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "4d35932fdb34cc53"
+  },
+  {
    "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
    "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
    "source": "The Decoder",
@@ -6563,6 +8109,24 @@
    "cvss": null,
    "first_seen": "2026-11-29T14:27:32.198715+00:00",
    "id": "eaed6b3f6060ba94"
+  },
+  {
+   "title": "Evaluating agents entirely on the Hub",
+   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-11-28T00:00:00+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-04T07:52:26.304733+00:00",
+   "id": "8e49ed977203b2c3"
   },
   {
    "title": "datasette-charts 0.4a0",
@@ -9027,31 +10591,6 @@
    "cvss": null,
    "first_seen": "2026-11-26T07:30:51.594965+00:00",
    "id": "cc24de6d6f59e2ec"
-  },
-  {
-   "title": "Check Point Named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
-   "url": "https://blog.checkpoint.com/security/check-point-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
-   "source": "Check Point Blog",
-   "kind": "research",
-   "published": "2026-11-25T14:32:32+00:00",
-   "summary": "We are excited to share that Check Point has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security for the third consecutive year. Check back for a complimentary copy of the full report soon! We believe this recognition reflects our continued investment in prevention-first email security, protecting both employees and the AI assistants that now read and act on email. Why we believe Check Point is named a Leader Powerful email threat protection: AI-powered security helps prevent phishing, ransomware, account takeover, BEC, and zero-day attacks. Platform consolidation and…",
-   "region": "",
-   "vendors": [
-    "checkpoint"
-   ],
-   "title_vendors": [
-    "checkpoint"
-   ],
-   "cves": [],
-   "tags": [
-    "ai_security",
-    "breach",
-    "deal",
-    "severe"
-   ],
-   "cvss": null,
-   "first_seen": "2026-11-26T07:30:51.594965+00:00",
-   "id": "c04726e672585bb3"
   },
   {
    "title": "ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties",
