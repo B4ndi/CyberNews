@@ -2,6 +2,216 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "Tether Froze $3.7B in 2026, $1.7B From Binance Hack",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM2ZmaENodDNoZ2p0U0JzN0pueGdPQWhYLUtxT3phb1dPZEZNR1kzdWZUYXhmY2NkNEVnYk5RU3BZWEdhZHA0ZE05MkkwMno4TXAxVGFEc3RBTXhoSk5fcC1EQTN3YjRZZ1UyWGNZZDN6aHFPZHl4Z295b0RfbTdFcFlR?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-14T17:15:38+00:00",
+   "reason": "Binance: Hack",
+   "id": "7800d6018131629c",
+   "first_seen": "2026-12-14T22:28:50.861425+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Arkham Says API Alerts Could Have Detected $388 Million Bitget Hack Within Seconds",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjMFNJbHNQQlhBM2g5LWJlc0ZRU3FNSnRGU2VNdkx2SFlBbG8zZHVWZnd6c3dySmNRN1FKQ1NsSHBIeVY1bWw1ajdnMHltT2gwWnJYTDZ2LXlBdG1fVkVkNTBuQ0JZUUNPTi1VUEtlMFB4c0kwNnYzWTNHZw?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-14T13:49:00+00:00",
+   "reason": "other exchange: Hack",
+   "id": "33c435432cf1b4d0",
+   "first_seen": "2026-12-14T22:28:50.861425+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "bitget:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Tether Says It Froze $3.7B in Illicit USDT in 2026, Including $1.7B Linked to Binance Hack",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMExVV2xVNlRUQjF6b2dXemlDVkxvUnhGNWdIbGlpTkxCNXBubGtQcUNfX2J4QW9WTF9kMGFoN2FoclpGYkNGWThCaFJPOWJEWVdJd0ZFMlc5VENNQjdMSFFxMU01Q2Z5ckNKTTJFeGpuR3Z1V0laaTYtemtvbkdmdUpOWmJZR0Z2eFFVYzM2ZXZnRHJKSW9VMUNwZDlaMHA0Vmtlci1nR1hKRTM1cy05UGhzcTE2YUpELXZkQzYxaUFEaWJ2?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-14T13:44:07+00:00",
+   "reason": "Binance: Hack",
+   "id": "26468dc66424ae6e",
+   "first_seen": "2026-12-14T22:28:50.861425+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Tether reports freezing more than $3.7 billion in illicit assets during 2026, including USDT linked to the Binance hack.",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNU5MN1QxRWRldTJvalZSblk5ZjZMYTFETF9SSl9rZFdXVFlfTGQ3VVdwT1c3cDV1d3lpbHVsMDRZRkhCSDBZcU9OcXNGOXlFSkJRWFk0a1F6cGlITUM1SW9tSm9CRXVZVjZPajNtSGNIUU10LS1MOUxGMFV2enBvMzV3RHo1Zw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-14T13:36:11+00:00",
+   "reason": "Binance: hack",
+   "id": "aa11e44661712e77",
+   "first_seen": "2026-12-14T22:28:50.861425+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Completes Compensation for $6.3 Billion Hack Losses, Lifts Withdrawal Restrictions; Publishes Proof of Reserves for 198 Tokens",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YZktDdVpteWM1RDdtc0dyZjlxeC13VGRYSnZ5WEpRdjUydVJSWXZaUEdya0NQUDR1VURUUUFrZEJiUTR0ekN6bU50Um1QSHdEZU1VQ2ZLaDVJeVdsYllTX2FqZDFiM280dm14a0R6aks4Y2ItU3c?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-14T13:05:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "b3420362ec11e962",
+   "first_seen": "2026-12-14T22:28:50.861425+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Says It Covered More Than $6.3 Billion in Hack Losses, Fully Lifts Withdrawal Limits",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QempVS09NLVlkRUZ0SVZDd3Y2Mmx2SWtiTk5GaEZSdURhalBDdEkyc1g5ODVEZFdXUV9hQzRLOFR2Rk9paHZJT1FTU1dXWmlIVnJUUw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-14T12:28:20+00:00",
+   "reason": "Binance: Hack",
+   "id": "dc4b8fc6cf97b39d",
+   "first_seen": "2026-12-14T22:28:50.861425+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Arkham says its API alerts would have flagged the $388M Bitget hack on the first transaction",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qUTdqYW9ONm5nVDBrQk5fTVR6Y0lsSHY5OGNUc1ZMQXpmaHZLY3pETHVxSnBXZTlCdzVmZlhCM1p4SGhydkJfRW4wRUdwcXNLV0N1UFpTcndCWnp3M0xhVG9JOGdFVUFF?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-14T12:00:19+00:00",
+   "reason": "other exchange: hack",
+   "id": "bce7f9a4d88fdba9",
+   "first_seen": "2026-12-14T22:28:50.861425+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "bitget:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance’s 7,000 BTC Hack: Ex-Employee Exposes Lies and Security Failures",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcmszSldmcGthSUo1bWZIdTJXb0RfaF9sbVZoS0hyR0tlRm5QeTNVLVVtV3AyTTFTZUpJd01tSnVZR0hiMndyaXBJU3FZeW8yRE5BS3VFYzBZZExMQzk4b05pbkluRWlqOEs0UHYxeE5xSC01alZTWjhLYmkzUVR3MWZxTQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-14T11:32:16+00:00",
+   "reason": "Binance: Hack",
+   "id": "87a41059a4e73b26",
+   "first_seen": "2026-12-14T22:28:50.861425+00:00",
+   "sent": true,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance 2019 Hack: Former Employee Details Security Gaps",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWDZZSTd6ZndscjAtSDZvUlRWMkgxZktMdVpSWkJucHdrcTRvbm5STUh5RVRwM3ptc1RxcE9hSHRWQ1Uyb1kxZlh0RzNKOFhrUkV4NzV5ajhFcGhjSTFvU1pDZnUya0JxX19meUhfYzg1ZEdpeGlER3BvY1MzQVJSc2VFQURySFFf?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-14T05:30:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "c9dc30f87a854641",
+   "first_seen": "2026-12-14T22:28:50.861425+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Former Binance Security Employee Details Warnings Before 7,000 BTC Hack",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ydklpanlCWlViNnEtYjRMVnlVOWVKOWMzeGZYTUduTjhwR0dwUXBXVDFBUEJoYVVaTjR6U2tya09FcGtvcmthUlQwMlhlTnFZc3hwYTdSbHppbEU?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-14T01:29:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "fa1ffc45fa4d0809",
+   "first_seen": "2026-12-14T22:28:50.861425+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Insights into Binance’s 2019 Hack Reveal Security Oversights",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUzAxc1ItREVvdEd2cmhfbXdhNGtOcmU5RGx6d3hSRVlsRTBpOXp3WVhLZkw3VlFTR3ZUYXpOVDVVUGlGNXY1YkhTS04xazBlcU4wNGIwWVBZemxPaWxFZk9OODFveF9jUUFiRC1iOEEtamlHZExHbV9oY3kwVlBBb2ZDVUN6ajdKemE0OA?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-14T01:18:26+00:00",
+   "reason": "Binance: Hack",
+   "id": "8919e9616facacfc",
+   "first_seen": "2026-12-14T22:28:50.861425+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance 2019 BTC Hack: Security Lapses and Response",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYN1o1YmJmNXRlSVB4YUMzWlZSc2pyaHc3Q2dqdUs4NjZwZUxpV3Z0eFB0ZDBOTEpmczdta2hYNm9FWTFGNjNUallWQU9mOU9Zb2dieXNueVdEY25nWTJ1ZWI3UDBVMlY4SjBxeA?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-14T00:46:44+00:00",
+   "reason": "Binance: Hack",
+   "id": "e23bc7f82cd1a3b4",
+   "first_seen": "2026-12-14T22:28:50.861425+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Tether Freezes $1.57 Billion in USDT After Suspected Binance Breach, First Lockdown in 37 Minutes",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rNFVUYmNnYkZGeGhHSnJ4M0xqZDRVZ2YzNUdlVUhLYURPZHdaX2wzQkdJN3B6R0JQMnFRaU15aTFKSm1jZVE0LWdXUVJzSS00cURtcUdvWnZPWUREVDZZbjdoeGRrWUlaSzRvZ09HOW5ld3pHWVE?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-14T00:25:00+00:00",
+   "reason": "Binance: Breach",
+   "id": "1ae3d3a9e6b62a51",
+   "first_seen": "2026-12-14T22:28:50.861425+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Exclusive: Inside Binance's 2019 7,000 BTC Hack - How an Employee's Lie to IT Led to a Breakdown in Security Defenses",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VMldHN3ZobDQ2NjF6ekIydlBTbkFkN251VTZQRVZyUjlYYUlWQzlmemxCb0NvMUNCTllFN0dLUk5jYm9CbmdJZlE2clA4SHZsZlU0N2x0RVpfUUtQLXRBNUFBZlc0ZDlkU0VjMEViYzY3RFAx?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-13T23:56:16+00:00",
+   "reason": "Binance: Hack",
+   "id": "55821ab37e920a97",
+   "first_seen": "2026-12-14T22:28:50.861425+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "11,997 ETH linked to the 2026 Binance hack moved between associated addresses, worth about $19.23 million.",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1kxeGpRU1hLYXF2ZTZUMjd0WEtrekdjRzB5R2pzRFc3X3U5b0xMMnhodUdQT2x3TGYwUV9OUUEyODBtTlE4Qko1V2t4dXJVczJmSFBoQTRnRDA4aXREa0pJNHFidjNxR3F4ejRSd0FlRFUyMF9HcmRSc2VlT3IzOGlXZ0Q?oc=5",
    "source": "Google News: Binance risk",
