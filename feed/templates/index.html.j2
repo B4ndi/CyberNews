@@ -123,6 +123,8 @@ header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; b
 .btn { font: 500 13px/1 var(--font-body); color: var(--fg-2); background: var(--surface); border: 1px solid var(--line-strong); border-radius: 8px; padding: 7px 12px; cursor: pointer; }
 .btn:hover { color: var(--fg); border-color: var(--fg-3); }
 .btn:disabled { opacity: .75; cursor: default; }
+.ago { color: var(--fg-3); }
+.newbar { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); z-index: 50; box-shadow: 0 6px 24px rgba(0,0,0,.18); }
 .btn.primary { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--line-strong)); }
 nav.tabs { display: flex; align-items: stretch; gap: 4px; overflow-x: auto; scrollbar-width: none; margin-inline: -4px; }
 nav.tabs::-webkit-scrollbar { display: none; }
@@ -240,12 +242,13 @@ footer li { break-inside: avoid; padding: 2px 0; }
 </style>
 </head>
 <body>
+<button class="btn primary newbar" id="newbar" type="button" hidden>New stories · Show</button>
 <header class="top">
   <div class="wrap">
     <div class="bar">
       <div class="brand">
         <h1>Morning Feed</h1>
-        <span class="date">{{ generated }}</span>
+        <span class="date">{{ generated }} <span class="ago" id="ago"></span></span>
       </div>
       <div class="actions">
         <span class="newcount" id="newcount"></span>
@@ -518,6 +521,30 @@ footer li { break-inside: avoid; padding: 2px 0; }
       })
       .catch(function () { label("Refresh failed"); btn.disabled = false; });
   });
+
+  // Live: check build.json every 3 minutes and when the tab comes back into view.
+  // Reload quietly when the reader isn't mid-page; otherwise offer a "New stories" button.
+  var ago = document.getElementById("ago"), newbar = document.getElementById("newbar"), pending = false;
+  function tickAgo() {
+    var m = Math.round((Date.now() - Date.parse(built)) / 60000);
+    ago.textContent = "· updated " + (m < 1 ? "just now" : m < 60 ? m + " min ago" : Math.floor(m / 60) + " h " + (m % 60) + " min ago");
+  }
+  function idle() { return document.hidden || window.scrollY < 120; }
+  function check() {
+    if (pending) { if (idle()) location.reload(); return; }
+    fetch("build.json?t=" + Date.now(), { cache: "no-store", credentials: "same-origin" })
+      .then(function (r) { return r.json(); })
+      .then(function (b) {
+        if (!b.generated || b.generated === built) return;
+        pending = true;
+        if (idle()) location.reload(); else newbar.hidden = false;
+      })
+      .catch(function () {});
+  }
+  newbar.addEventListener("click", function () { location.reload(); });
+  tickAgo(); setInterval(tickAgo, 30000);
+  setInterval(check, 180000);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) { tickAgo(); check(); } });
 })();
 </script>
 </body>

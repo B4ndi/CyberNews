@@ -2,8 +2,8 @@ name: Build morning feed
 
 on:
   schedule:
-    # 05:25 UTC = 06:25 Oslo in winter, 07:25 in summer. GitHub may start scheduled runs late.
-    - cron: "25 5 * * *"
+    # Every hour at :25. GitHub may start scheduled runs a few minutes late.
+    - cron: "25 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
