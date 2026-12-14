@@ -41,11 +41,13 @@ class Matcher:
             # A vendor's advisories are about the vendor; its blog/research posts usually are not.
             if feed.get("kind") == "advisory":
                 title_vendors.add(feed["vendor"])
+            else:
+                item.own_vendor = feed["vendor"]
         item.vendors = sorted(vendors)
         item.title_vendors = sorted(title_vendors)
         item.cves = sorted(set(item.cves) | {c.upper() for c in CVE_RE.findall(text)})
 
-        tags = set(item.tags)
+        tags = set(item.tags) if item.kind == "kev" else set()
         if self.severity_re and self.severity_re.search(text):
             tags.add("severe")
         for name, rx in self.topic_res.items():

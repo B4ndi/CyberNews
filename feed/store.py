@@ -20,6 +20,8 @@ def merge(existing: dict[str, Item], new: list[Item], retention_days: int) -> di
     for it in new:
         old = existing.get(it.id)
         it.first_seen = old.first_seen if old and old.first_seen else now.isoformat()
+        if not it.published:  # feed gave no date: use when we first saw it, so it doesn't look new every build
+            it.published = it.first_seen
         existing[it.id] = it
     cutoff = now - timedelta(days=retention_days)
     return {k: v for k, v in existing.items() if parse_dt(v.first_seen) >= cutoff or v.published_dt >= cutoff}

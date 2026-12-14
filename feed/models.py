@@ -27,6 +27,7 @@ class Item:
     cves: list[str] = field(default_factory=list)
     tags: list[str] = field(default_factory=list)
     cvss: float | None = None
+    own_vendor: str = ""  # set when the item comes from a vendor's own blog/research feed
     first_seen: str = ""
     id: str = ""
 

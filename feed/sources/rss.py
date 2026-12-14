@@ -39,8 +39,8 @@ def parse_feed(content: bytes | str, feed: dict, max_age_days: int = 7) -> list[
         link = e.get("link", "")
         if not title or not link:
             continue
-        when = _entry_time(e) or datetime.now(timezone.utc)
-        if when < cutoff:
+        when = _entry_time(e)
+        if when and when < cutoff:
             continue
         summary = e.get("summary") or ""
         if not summary and e.get("content"):
@@ -51,7 +51,7 @@ def parse_feed(content: bytes | str, feed: dict, max_age_days: int = 7) -> list[
                 url=link,
                 source=feed["name"],
                 kind=feed.get("kind", "news"),
-                published=when.isoformat(),
+                published=when.isoformat() if when else "",  # store.merge dates undated entries
                 summary=clean(summary),
                 region=feed.get("region", ""),
             )

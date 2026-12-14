@@ -198,3 +198,25 @@ def test_all_tab_lists_every_story_newest_first(tmp_path):
     all_list = html.split('id="all-list"', 1)[1].split("<!-- VENDORS -->", 1)[0]
     dates = re.findall(r'data-published="([^"]+)"', all_list)
     assert len(dates) > 10 and dates == sorted(dates, reverse=True)
+
+
+def test_undated_entry_keeps_first_seen_time():
+    from feed import store
+    old = Item(title="Kryssord", url="https://x/k", source="S", kind="news", published="2026-11-25T08:00:00+00:00",
+               first_seen="2026-11-25T08:00:00+00:00")
+    again = Item(title="Kryssord", url="https://x/k", source="S", kind="news", published="")
+    merged = store.merge({old.id: old}, [again], 30)
+    assert merged[old.id].published == "2026-11-25T08:00:00+00:00"
+
+
+def test_vendor_blog_on_someone_elses_cve_does_not_tag_the_story(matcher):
+    now = datetime.now(timezone.utc).isoformat()
+    adv = Item(title="Critical flaw in Microsoft IIS", url="https://cisa/1", source="CISA Advisories", kind="advisory",
+               published=now, summary="CVE-2026-1111 is exploited.")
+    blog = Item(title="CrowdStrike responds to CVE-2026-1111 exploitation", url="https://cs/1", source="CrowdStrike Blog",
+                kind="research", published=now)
+    matcher.tag(adv, {"kind": "advisory"})
+    matcher.tag(blog, {"kind": "research", "vendor": "crowdstrike"})
+    (c,) = cluster_items([adv, blog], {"CISA Advisories": 1.3})
+    assert c.primary is adv
+    assert not c.vendors and not c.title_vendors

@@ -51,17 +51,26 @@ class Cluster:
     def kinds(self) -> set[str]:
         return {i.kind for i in self.items}
 
+    def _counts(self, i: Item, v: str) -> bool:
+        # A vendor's own blog post about someone else's CVE doesn't make the story about that vendor.
+        return v != i.own_vendor or i is self.primary or len(self.items) == 1
+
     @property
     def vendors(self) -> set[str]:
-        return {v for i in self.items for v in i.vendors}
+        return {v for i in self.items for v in i.vendors if self._counts(i, v)}
 
     @property
     def title_vendors(self) -> set[str]:
-        return {v for i in self.items for v in i.title_vendors}
+        return {v for i in self.items for v in i.title_vendors if self._counts(i, v)}
 
     @property
     def tags(self) -> set[str]:
-        return {t for i in self.items for t in i.tags}
+        # The main item's tags, plus any tag that at least two items agree on.
+        seen: dict[str, int] = {}
+        for i in self.items:
+            for t in set(i.tags):
+                seen[t] = seen.get(t, 0) + 1
+        return set(self.primary.tags) | {t for t, n in seen.items() if n >= 2}
 
     @property
     def cves(self) -> list[str]:
