@@ -1,6 +1,1122 @@
 {
  "items": [
   {
+   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-14T21:56:54+00:00",
+   "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "supply_chain"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "a0ba47e25fe0a8bf"
+  },
+  {
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-12-14T21:49:44+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "91f25bb73689731a"
+  },
+  {
+   "title": "Official Windows Mailbird installer compromised to push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-14T20:59:49+00:00",
+   "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "supply_chain"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "8b4c150c767e6708"
+  },
+  {
+   "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-14T20:49:59+00:00",
+   "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "f3c1d6a9e2d94859"
+  },
+  {
+   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-14T20:08:32+00:00",
+   "summary": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "b7ec5f09b0d671c2"
+  },
+  {
+   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+   "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-14T20:00:00+00:00",
+   "summary": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "ff6e448e6386d31e"
+  },
+  {
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-14T20:00:00+00:00",
+   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "596894ac2d3e333e"
+  },
+  {
+   "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+   "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-14T19:48:19+00:00",
+   "summary": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allowance. Text-only chats in \"Instant\" mode remain unlimited, but higher reasoning levels draw on the shared allowance. The article OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "ec0f21b96f97b96e"
+  },
+  {
+   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-14T19:32:22+00:00",
+   "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "0d092bdeb2f413ba"
+  },
+  {
+   "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+   "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-14T18:52:49+00:00",
+   "summary": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four countries first, while Gemini 4 Live is rolling out worldwide in more than 70 languages. The article Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "0bd469110052ec27"
+  },
+  {
+   "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+   "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-14T18:11:14+00:00",
+   "summary": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures. Users can choose from five levels of precision for tasks ranging from design sketches to 3D printing. The system also breaks complex objects into individually editable parts and produces simulation models for robot testing. The article ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "01720c07b6df7ae2"
+  },
+  {
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-14T18:00:00+00:00",
+   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "250fe17bbcbb989e"
+  },
+  {
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-14T18:00:00+00:00",
+   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "6b47347d51fbf3ad"
+  },
+  {
+   "title": "International law enforcement maneuver takes down Akira ransomware gang",
+   "url": "https://therecord.media/akira-ransomware-takedown",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-14T17:09:00+00:00",
+   "summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "6be4848a93396b83"
+  },
+  {
+   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+   "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T17:01:55+00:00",
+   "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of fully",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "9fcdb2188011bf2f"
+  },
+  {
+   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+   "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T16:52:05+00:00",
+   "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "1f785d3760824dba"
+  },
+  {
+   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-14T16:36:17+00:00",
+   "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "898ba13ce58d7a3c"
+  },
+  {
+   "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+   "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-14T16:07:19+00:00",
+   "summary": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster. Despite a big jump in benchmark scores, the model still trails the leading proprietary models by a substantial margin, and the gap may even be widening a little. But Deepseek's prices remain well below those of its Western competitors in some cases. The article DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "232b066ae0aee40a"
+  },
+  {
+   "title": "14th December– Threat Intelligence Report",
+   "url": "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/",
+   "source": "Check Point Research",
+   "kind": "research",
+   "published": "2026-12-14T15:52:09+00:00",
+   "summary": "For the latest discoveries in cyber research for the week of 14th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Attackers targeted Greek state IT infrastructure supporting online tax services and hundreds of government applications, prompting security measures across public systems. The government was forced to shut down its online services for […] The post 14th December– Threat Intelligence Report appeared first on Check Point Research .",
+   "region": "",
+   "vendors": [
+    "checkpoint"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "checkpoint",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "09d2f4c809da20c8"
+  },
+  {
+   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+   "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T15:37:39+00:00",
+   "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "crypto",
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "3992292084d6774e"
+  },
+  {
+   "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-14T15:33:19+00:00",
+   "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "supply_chain"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "dfc31c910864cb04"
+  },
+  {
+   "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
+   "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-14T15:19:57+00:00",
+   "summary": "After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic are blocking cryptography-related features in their models under pressure from the NSA. Cryptographer Paul Grubbs warns that the filters also affect legitimate research and give government agencies a dangerous knowledge advantage. For him, this marks the start of a new \"crypto war.\" The article Blocking AI from cryptography research could backfire on cybersecurity, expert argues appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security",
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "d030aeaf0f35e780"
+  },
+  {
+   "title": "Backup is now a security control: Building the 2027 MSP stack",
+   "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-14T15:01:11+00:00",
+   "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "147f053cda64f0a9"
+  },
+  {
+   "title": "Police disrupt over 300 servers and domains used by Akira ransomware",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-14T14:51:36+00:00",
+   "summary": "Akira, a ransomware group linked to thousands of attacks on businesses, schools, healthcare organizations and government bodies, has been targeted in its first broadly coordinated police action, Europol announced on Monday. Seizure notice (Source: Europol) The 9 December operation seized or disrupted over 300 servers and domains and led to the arrest in Romania of a suspect who allegedly provided bulletproof hosting to Akira and other cybercrime groups. Bulletproof hosting services keep criminal servers online … More → The post Police disrupt over 300 servers and domains used by Akira…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "fdabf48e26888255"
+  },
+  {
+   "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+   "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-14T14:45:00+00:00",
+   "summary": "The incident unfolded on Saturday evening when unidentified hackers replaced the university’s homepage with a list of demands, accusing the instructor of using his position to pursue sexual relationships with first-year female students, pressuring them to send intimate photographs and sending them explicit images of himself.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "56c1b8662fd7cc56"
+  },
+  {
+   "title": "RSA ID Plus Sovereign brings passwordless authentication to air-gapped networks",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/rsa-id-plus-sovereign/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-14T14:32:29+00:00",
+   "summary": "RSA has announced that RSA ID Plus Sovereign will be generally available in January 2027. The new deployment option will enable organizations to run the complete RSA ID Plus identity and access management platform in their own private cloud, data center or air-gapped network, operated by their people and governed by their own laws. At general availability, the solution will align with NIST’s current cryptography guidance and give organizations both crypto-agility and control over when … More → The post RSA ID Plus Sovereign brings passwordless authentication to air-gapped networks appeared…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "4594d1823f371c3d"
+  },
+  {
+   "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+   "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-14T14:31:53+00:00",
+   "summary": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The article South Korea launches free, government-backed AI service to rival ChatGPT appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "68d9593f32d9819b"
+  },
+  {
+   "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+   "url": "https://therecord.media/iran-cyberattacks-france-eu",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-14T14:30:00+00:00",
+   "summary": "The European Union sanctioned a military cyber unit of Iran’s Islamic Revolutionary Guard Corps and three of its officers over attacks that disrupted refrigeration systems at about 700 French supermarkets.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "f205f8addb90f2c6"
+  },
+  {
+   "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+   "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T14:27:10+00:00",
+   "summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "b39a79c95080f1d2"
+  },
+  {
+   "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+   "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-14T14:25:40+00:00",
+   "summary": "Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks. The article How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "d3dfdd9901d7af51"
+  },
+  {
+   "title": "Social Security Administration cuts links to state systems",
+   "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-14T14:24:00+00:00",
+   "summary": "The SSA said it was “temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination.”",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "d696ab801f36e449"
+  },
+  {
+   "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+   "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T14:20:20+00:00",
+   "summary": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "c66761e38d579d85"
+  },
+  {
+   "title": "PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-14T14:12:50+00:00",
+   "summary": "PRE Security has announced FORENSEEK, a post-breach investigation platform in which AI agents perform the investigative work. FORENSEEK writes and executes SQL queries, Python programs and statistical analyses against an organization’s security data, then checks the results. The platform helps investigators reconstruct how attackers got in, how long they stayed, which systems they reached and what they took. Detecting and containing a breach is only the beginning. Boards, customers, regulators, investors and cyber insurers need … More → The post PRE Security’s FORENSEEK uses AI agents to…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "70e0b8bf0d8b9151"
+  },
+  {
+   "title": "Deloitte breach exposes employees’ bank account numbers, compensation details",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-14T14:12:04+00:00",
+   "summary": "Deloitte has notified an undisclosed number of US personnel that attackers accessed internal payroll data that may include their Social Security and bank account numbers. What happened? In a sample data breach notification letter dated December 11 and filed with the California Attorney General’s office, the firm says an unauthorized third party got into “certain internal data relating to personnel payroll records”. “On September 21, 2026, we identified an incident occurring that day in which … More → The post Deloitte breach exposes employees’ bank account numbers, compensation details…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "f4d4e5bc59e4e4f2"
+  },
+  {
+   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-14T14:04:56+00:00",
+   "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "866887b8bf38059e"
+  },
+  {
+   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+   "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T13:30:05+00:00",
+   "summary": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-140097"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "31e7110cd77f6797"
+  },
+  {
+   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T13:16:33+00:00",
+   "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "2e4e0e7733c5d12f"
+  },
+  {
+   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T13:16:08+00:00",
+   "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "44d4ce5377d12013"
+  },
+  {
+   "title": "Check Point’s Cybersecurity Predictions 2027: Security at Machine Speed and the Ten Shifts CISOs and Boards Must Prepare For",
+   "url": "https://blog.checkpoint.com/security/check-points-cybersecurity-predictions-2027-security-at-machine-speed-and-the-ten-shifts-cisos-and-boards-must-prepare-for/",
+   "source": "Check Point Blog",
+   "kind": "research",
+   "published": "2026-12-14T13:00:06+00:00",
+   "summary": "In 2027, AI will push cybersecurity to machine speed. Vulnerabilities will be found and exploited faster than human teams can patch them, AI agents will become the most powerful and least governed workforce inside the enterprise, and organizations will have to prove to boards and regulators that they are in control. That is the central message of Check Point’s Cybersecurity Predictions 2027, drawn from insights shared by our executives, security architects and Check Point Research teams around the world. The full report, Check Point Cybersecurity Predictions 2027, sets out ten predictions, a…",
+   "region": "",
+   "vendors": [
+    "checkpoint"
+   ],
+   "title_vendors": [
+    "checkpoint"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "checkpoint",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "75e6eb7828258c99"
+  },
+  {
+   "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-14T12:53:26+00:00",
+   "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "2c60047e90684b90"
+  },
+  {
+   "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+   "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T12:53:15+00:00",
+   "summary": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "3c502d57a017c198"
+  },
+  {
+   "title": "EVE Online players warned their secret identities are no longer safe after data breach",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/eve-online-data-breach-player-identities/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-14T12:24:22+00:00",
+   "summary": "Data stolen from EVE Online’s account systems can tie players’ in-game characters to their identities, Fenris Creations has warned. Fenris Creations, formerly known as CCP Games, is the Reykjavík-based developer of EVE Online, a massively multiplayer online role-playing game (MMORPG) set in a persistent science fiction universe that all players share. “We’re sorry this happened,” the company wrote in its security update. “In EVE, who is behind a character can matter as much as the … More → The post EVE Online players warned their secret identities are no longer safe after data breach…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "50aff0f0cdf330f6"
+  },
+  {
+   "title": "MedCom Solutions Data Breach Affects 500,000 People",
+   "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T12:19:01+00:00",
+   "summary": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "1ac1c1c88ca960d7"
+  },
+  {
+   "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-14T12:18:45+00:00",
+   "summary": "Attackers exploiting NemesIIS (CVE-2026-142748) are deploying ransomware on compromised IIS servers, Sophos and Huntress have confirmed. Microsoft also says its analysts directly observed the ARTEX agentic offensive framework in many of the attacks, and researchers have found exposed attacker infrastructure pointing to compromised US government servers. From cryptominers to ransomware Acronis has counted at least eight distinct operations using the same public exploit, all apparently financially motivated or opportunistic. One deploys WinWatchdog, an EDR killer … More → The post NemesIIS…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "tags": [
+    "ai_security",
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "43033bae5a2e52e3"
+  },
+  {
+   "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+   "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T12:06:52+00:00",
+   "summary": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "6e879cc02750c3e2"
+  },
+  {
+   "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+   "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can disrupt business operations, harm economic stability, and reduce organizational resilience. SMEs face increasing cyber threats while navigating resource constraints, limited cybersecurity expertise, and digital dependencies that increase exposure and potential compromise. The…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "2695eb3bd9fb881e"
+  },
+  {
+   "title": "Microsoft says December security updates may fail on some PCs",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-14T11:46:23+00:00",
+   "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "b498d000705fa838"
+  },
+  {
+   "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+   "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T11:40:03+00:00",
+   "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "7c671f72088225d3"
+  },
+  {
+   "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
+   "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-14T11:25:38+00:00",
+   "summary": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. The article Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "1dcfe460e5d6300c"
+  },
+  {
+   "title": "SA firms warned to brace for AI-driven security, governance risks in 2027",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU00xMzNuVkh6TFpkS1BxSXRSdFpqQmxyOWJGcHZyN0JkQThCQzhKMVpzckI1dzRReTEyQUdmYUZoN1dPX3doZkp3TUZfMDRxWE1PWmxHclg5QkF5cldwOXdKaGhwajNQLTVkd05FbGY1ZWs2ak9MLVVpV0hUcW5HTXhPOExYTHJ4WUsxSUFVWk00cXhoemo0ZmQ1WnhHblNxUFhZTU9xLUpEUFRXRGZkYUEwbTV6alpkemgzeldn?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-14T11:09:00+00:00",
+   "summary": "SA firms warned to brace for AI-driven security, governance risks in 2027 ITWeb",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "3e8a078dc72ed528"
+  },
+  {
+   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+   "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T11:03:06+00:00",
+   "summary": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "5ff47bf4859482d9"
+  },
+  {
+   "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+   "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T11:00:00+00:00",
+   "summary": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "7ee9d368aae004f3"
+  },
+  {
+   "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+   "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T10:59:08+00:00",
+   "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "e79eb756a4d3f885"
+  },
+  {
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-14T10:40:07+00:00",
+   "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "35d88e5af934db76"
+  },
+  {
+   "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
+   "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-14T10:25:27+00:00",
+   "summary": "China's leaders are putting political control first, unsettling the country's AI companies by making it clear that they're not free to grow unchecked. The article What happened when Shanghai's AI industry grew too fast for the party to keep up appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "73b54bf82e4c3cbb"
+  },
+  {
+   "title": "Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-14T10:05:56+00:00",
+   "summary": "The UK’s nuclear fusion research agency has confirmed it switched off some of its Microsoft services after a cyber incident. Based at Culham in Oxfordshire, the UK Atomic Energy Authority (UKAEA) is the country’s national fusion energy research laboratory and leads the development of fusion as a sustainable energy source. “We can confirm that following a cyber security incident, we have closed some of our Microsoft services as a precautionary measure. All our operational sites … More → The post Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency appeared first…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "533e00b080679fa6"
+  },
+  {
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T10:03:00+00:00",
+   "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-142748",
+    "CVE-2026-145705"
+   ],
+   "tags": [
+    "breach",
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "e783a32bf3059e9f"
+  },
+  {
+   "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+   "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T09:28:23+00:00",
+   "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "fc1e3e0a311a4030"
+  },
+  {
+   "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+   "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T09:26:25+00:00",
+   "summary": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "f6507bc35208c30a"
+  },
+  {
    "title": "Five European Airlines Disclose Customer Data Breaches",
    "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
    "source": "SecurityWeek",
@@ -268,12 +1384,29 @@
    "id": "21f836a7449a6e9c"
   },
   {
+   "title": "Top 10 Best XDR Platforms in India (2027)",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZUVNVS2JuRDBNVlhpQVp5TXBYV0laLXFVd2FjZTNQSXVGcWRSZzF0eEtEN0hsdEhSWktVS0VsU09wZDQ0UklBMWxZa1IwM3Uzd2NaeWhmMTBLYkk30gFcQVVfeXFMTVlRU1VLYm5EME1WWGlBWnlNcFhXSVotcVV3YWNlM1BJdUZxZFJnMXR4S0Q3SGx0SFJaS1VLRWxTT3BkNDRSSUExbFlrUjAzdTN3Y1p5aGYxMEtiSTc?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-14T08:01:22+00:00",
+   "summary": "Top 10 Best XDR Platforms in India (2027) Cyber Press",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "f261d28c88849a0d"
+  },
+  {
    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-14T07:57:25+00:00",
-   "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability that",
+   "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
    "region": "",
    "vendors": [],
    "title_vendors": [],
@@ -288,6 +1421,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-14T08:49:32.002990+00:00",
    "id": "3e56e12bb5cf3228"
+  },
+  {
+   "title": "Top 10 Palo Alto Cortex XDR Alternatives (XDR Platforms) in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwS0hwaXhXRGZ4RmcyMEt3Q0JFNFJZalpHd2IwY1kzYllYOU1CZFJoOFJpdjVqS0owZ0hjck9WTUZCOFZ4enZrbWhYQllXRnVmbVhoMEY4R0VBVzV6ZHNuUGNXV3pLYWli0gFoQVVfeXFMUDBLSHBpeFdEZnhGZzIwS3dDQkU0UllqWkd3YjBjWTNiWVg5TUJkUmg4Uml2NWpLSjBnSGNyT1ZNRkI4Vnh6dmttaFhCWVdGdWZtWGgwRjhHRUFXNXpkc25QY1dXekthaWI?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-14T07:53:45+00:00",
+   "summary": "Top 10 Palo Alto Cortex XDR Alternatives (XDR Platforms) in 2027 Cyber Press",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "03b3e7bb4044b0bc"
   },
   {
    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
@@ -458,6 +1608,25 @@
    "own_vendor": "",
    "first_seen": "2026-12-14T09:27:38.574926+00:00",
    "id": "a02c7138c441d42c"
+  },
+  {
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-14T00:00:00+00:00",
+   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "9c6dcac455d4dd97"
   },
   {
    "title": "As AI accelerates, closing the vulnerability gap becomes essential",
@@ -891,6 +2060,27 @@
    "id": "d304b035c868e58d"
   },
   {
+   "title": "Bank of America Securities downgrades Trend Micro (TMICF) to a Sell",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWVlwaWhUVjJ6SFluSDV6aC1keWRzWGhXbWljeFpnWUpOZ3FiYlQ5bXV1LWdVRTZ4dGdSQ0xBOG1MUHo2Y2R4WVJ5NGZ2WTZGQmo5bXhiRS1haFl2TEtqM1BlQTJqblpNVUlheUtEb2s2V1lGWGcxV1hVN3dBQUVId1VTYWNmQS1FaFdjaDh4LUU2WlRSeFVaeEZROGp1SHN2dDMtTVZoZ29VOUNaQl9CMzM4amVZVDNGQzhnUFlLRk1aNzdWUGZCNGo0X3RRUm5KVGdqaUpTdTg4bkVMSUZoSmdrOWE0dw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-12T08:00:00+00:00",
+   "summary": "Bank of America Securities downgrades Trend Micro (TMICF) to a Sell The Globe and Mail",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "db71a73c90c052f0"
+  },
+  {
    "title": "Pressure to approve AI is outpacing security, firm warns",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdDB2WmZIT21jdzhCeHczZlVDdUxjc3dnM2pQQ0FvQlpMNVczN28zOVU1ZnlrSHUtakNuVUl5SS1qSGJ6QWlTSjlyTERTOGhvRFp6b09VQXgwclBYWTlJNXVHWHViWXo3V2E2b2x5dEEyUEF5RXV4aVB5WEpfUXd1bm5pTmVFa25QNHpqdjBfMXRPSTg5ZF84MktlM3lXbzJmSFk0MzRRZmVLaU9lX0FuM2R1MzlWRmRreDl1NXdaT05kakUxQzZn0gHHAUFVX3lxTE10MHZaZkhPbWN3OEJ4dzNmVUN1TGNzd2czalBDQW9CWkw1VzM3bzM5VTVmeWtIdS1qQ25VSXlJLWpIYnpBaVNKOXJMRFM4aG9EWnpvT1VBeDByUFhZOUk1dUdYdWJZejdXYTZvbHl0QTJQQXlFdXhpUHlYSl9Rd3VubmlOZUVrblA0emp2MF8xdE9JODlkXzgyS2UzeVdvMmZIWTQzNFFmZUtpT2VfQW4zZHUzOVZGZGt4OXU1d1pPTmRqRTFDNmc?oc=5",
    "source": "Google News: TrendAI",
@@ -947,7 +2137,7 @@
    "source": "Dark Reading",
    "kind": "news",
    "published": "2026-12-11T21:13:30+00:00",
-   "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+   "summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
    "region": "",
    "vendors": [],
    "title_vendors": [],
@@ -1092,12 +2282,12 @@
    "id": "cd1b6540d11ada62"
   },
   {
-   "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+   "title": "GitHub Tightens Security for Development Workflows, but Threats Persist",
    "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
    "source": "Dark Reading",
    "kind": "news",
    "published": "2026-12-11T18:24:17+00:00",
-   "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
+   "summary": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
    "region": "",
    "vendors": [],
    "title_vendors": [],
@@ -1672,6 +2862,27 @@
    "own_vendor": "",
    "first_seen": "2026-12-14T08:49:32.002990+00:00",
    "id": "968842a2ced480f2"
+  },
+  {
+   "title": "Trend Micro Incorporated (4704.T) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWRkFscGJqQUN4VWV6OXBLN3lYaU5vMFdWQ1BTUnFGNF8xTndMSjB5dHBOMlhUTTdaQy1VQWRuS2NnS0E1SXRlcWVqVm9BWTZmdHM3RA?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-11T09:59:21+00:00",
+   "summary": "Trend Micro Incorporated (4704.T) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "4037cf45e62deb86"
   },
   {
    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
@@ -2648,7 +3859,7 @@
    "source": "CISA Advisories",
    "kind": "advisory",
    "published": "2026-12-10T12:00:00+00:00",
-   "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications.…",
+   "summary": "Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised. Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that…",
    "region": "",
    "vendors": [],
    "title_vendors": [],
@@ -3747,6 +4958,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-14T08:49:32.002990+00:00",
    "id": "738d16ee7a8154d2"
+  },
+  {
+   "title": "Best Antivirus Software for the Healthcare Sector: Top 10 (2027)",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFNVVHdmd3NHU290clFqSzBwallpcTZ4UzZySU1Hc0xpZXlOcEg0ZWRialRYSFRXZUtpSkpsUGlVNDJiMXRnVkxUa29hNEpER29SZzNvaWx6V0Z5dTRMbV9qY2NPcjVod0ZrcUJyVzRqQ3RLa1RlV1Q1TWtSV3VsMEEyS2NFYjJCTHZtY9IBkgFBVV95cUxNTmZGbWZwcEVvUno4aTBIWmJWR3VzSHRpZFNYcV8zWmp6d0JGbklnZFNiSG5kTTVyRmQ1RWQwaGdRTXJydm05MnRrTmM4WW5FaTk4UjlxczB6c3VYNlRSNEdjUzNvY0toWWhYMGUwZWFoMDBnZE9iblhLR29FNTN6TTQ1OEhBY09fWGFFdEV0RWFNdw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-09T11:19:50+00:00",
+   "summary": "Best Antivirus Software for the Healthcare Sector: Top 10 (2027) GBHackers News",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "89d0c2b7e35d2c12"
   },
   {
    "title": "10 Leading XDR Platforms for Indian Businesses in 2027",
