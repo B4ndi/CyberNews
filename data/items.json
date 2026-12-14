@@ -5,7 +5,7 @@
    "url": "https://www.digi.no/hjernetrim",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-12-14T08:49:27.101507+00:00",
+   "published": "2026-12-14T09:12:46.902693+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -23,7 +23,7 @@
    "url": "https://www.tu.no/tegneserier/lunch",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-12-14T08:49:27.101492+00:00",
+   "published": "2026-12-14T09:12:46.902685+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -41,7 +41,7 @@
    "url": "https://www.digi.no/tegneserier/dunce",
    "source": "digi.no",
    "kind": "news",
-   "published": "2026-12-14T08:49:27.101476+00:00",
+   "published": "2026-12-14T09:12:46.902674+00:00",
    "summary": "",
    "region": "nordic",
    "vendors": [],
@@ -59,7 +59,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-14T08:49:26.573464+00:00",
+   "published": "2026-12-14T09:12:46.736684+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -79,7 +79,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-14T08:49:26.573447+00:00",
+   "published": "2026-12-14T09:12:46.736674+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -97,7 +97,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-14T08:49:26.573431+00:00",
+   "published": "2026-12-14T09:12:46.736664+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -117,7 +117,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-14T08:49:26.573414+00:00",
+   "published": "2026-12-14T09:12:46.736654+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -139,7 +139,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-14T08:49:26.573397+00:00",
+   "published": "2026-12-14T09:12:46.736644+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -159,7 +159,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-14T08:49:26.573379+00:00",
+   "published": "2026-12-14T09:12:46.736633+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -181,7 +181,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-14T08:49:26.573361+00:00",
+   "published": "2026-12-14T09:12:46.736622+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -199,7 +199,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-14T08:49:26.573341+00:00",
+   "published": "2026-12-14T09:12:46.736610+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -219,7 +219,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-14T08:49:26.573312+00:00",
+   "published": "2026-12-14T09:12:46.736591+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -237,7 +237,7 @@
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
    "source": "CrowdStrike Blog",
    "kind": "research",
-   "published": "2026-12-14T08:49:26.573270+00:00",
+   "published": "2026-12-14T09:12:46.736550+00:00",
    "summary": "",
    "region": "",
    "vendors": [
@@ -253,6 +253,25 @@
    "cvss": null,
    "first_seen": "2026-12-14T08:49:32.002990+00:00",
    "id": "896552123e668020"
+  },
+  {
+   "title": "Five European Airlines Disclose Customer Data Breaches",
+   "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-14T09:02:47+00:00",
+   "summary": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "first_seen": "2026-12-14T09:12:51.589719+00:00",
+   "id": "0d972e5b3035891f"
   },
   {
    "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
@@ -1099,7 +1118,23 @@
    "id": "057309174e921670"
   },
   {
-   "title": "Slik er det danske alternativet til Facebook bygget opp",
+   "title": "Pressure to approve AI is outpacing security, firm warns",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNanRfNEhlUzJEeEZva0lTbHdCSUZmbElCWHNmczBrR1dKVnhlZ21NcWVJYmltNlNaMWNWYTMxWDRLaEYza2dEVnZJR0xuaDZ4clJJSzRNTkZ6cGRkYk9Ld2w3d0d4WmNHOTFnM0NOd1BwQndOeDl5Rko4Q3lrT1JVSDRFLUx6UzNoWWJLTHk2TW14cTZLWGxpYlRvSmJlM1BwVFRobWI2Q1FjNnpxRFJLLVZSOFPSAccBQVVfeXFMTXQwdlpmSE9tY3c4Qnh3M2ZVQ3VMY3N3ZzNqUENBb0JaTDVXMzdvMzlVNWZ5a0h1LWpDblVJeUktakhiekFpU0o5ckxEUzhob0Raem9PVUF4MHJQWFk5STV1R1h1Yll6N1dhNm9seXRBMlBBeUV1eGlQeVhKX1F3dW5uaU5lRWtuUDR6anYwXzF0T0k4OWRfODJLZTN5V28yZkhZNDM0UWZlS2lPZV9BbjNkdTM5VkZka3g5dTV3Wk9OZGpFMUM2Zw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-12T06:15:22+00:00",
+   "summary": "Pressure to approve AI is outpacing security, firm warns Gulf News",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "first_seen": "2026-12-14T09:12:51.589719+00:00",
+   "id": "9850c8bfcd5af567"
+  },
+  {
+   "title": "Slik er det danske Facebook-alternativet bygget opp",
    "url": "https://www.digi.no/kunstig-intelligens/slik-er-det-danske-alternativet-til-facebook-bygget-opp/7192963",
    "source": "digi.no",
    "kind": "news",
