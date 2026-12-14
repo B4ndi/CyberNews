@@ -1,36 +1,41 @@
 {% set sev_label = {1: 'Act now', 2: 'Today', 3: 'Vendor', 4: ''} %}
 {% macro story(c, compact=false) %}
 <article class="card story sev{{ c.tier }}" data-seen="{{ c.first_seen }}" data-kinds="{{ c.kinds|join(' ') }}" data-published="{{ c.published }}" data-score="{{ c.score }}">
-  <div class="story-meta">
-    {% if c.tier in (1, 2) %}<span class="sev"><i aria-hidden="true"></i>{{ sev_label[c.tier] }}</span>{% endif %}
-    <span class="new-tag">New</span>
-    <time datetime="{{ c.published }}">{{ c.when }}</time>
-    <span class="src">{{ c.source }}{% if c.coverage > 1 %} <span class="cov" title="{% for a in c.also %}{{ a.source }}{% if not loop.last %}, {% endif %}{% endfor %}">+{{ c.coverage - 1 }}</span>{% endif %}</span>
+  <div class="row">
+    <span class="dot" aria-hidden="true"></span>
+    <div class="headline">
+      <a class="title" href="{{ c.url }}" target="_blank" rel="noopener">{{ c.title }}</a>
+      <span class="new-tag">New</span>
+      {% for ch in c.chips %}<span class="tag {{ ch.cls }}">{{ ch.text }}</span>{% endfor %}
+    </div>
+    <div class="story-meta">
+      <span class="src">{{ c.source }}{% if c.coverage > 1 %} <span class="cov">+{{ c.coverage - 1 }}</span>{% endif %}</span>
+      <time datetime="{{ c.published }}">{{ c.when }}</time>
+    </div>
+    {% if c.has_detail and not compact %}<button class="more" type="button" aria-expanded="false" aria-label="Show details"></button>{% endif %}
   </div>
-  <div class="story-body">
-    <a class="title" href="{{ c.url }}" target="_blank" rel="noopener">{{ c.title }}</a>
-    {% if c.summary and not compact %}<p class="summary">{{ c.summary }}</p>{% endif %}
-    {% if c.kev or c.cvss or c.vendors or c.tags or c.cves %}
+  {% if c.has_detail and not compact %}
+  <div class="detail" hidden>
+    {% if c.summary %}<p class="summary">{{ c.summary }}</p>{% endif %}
+    {% if c.tags or c.cves or c.vendors|length > 1 %}
     <div class="tags">
-      {% if c.kev %}<span class="tag crit">KEV</span>{% endif %}
-      {% if c.cvss %}<span class="tag {{ 'crit' if c.cvss >= 9 else 'warn' }}">CVSS {{ c.cvss }}</span>{% endif %}
       {% for v in c.vendors %}<span class="tag vendor">{{ v }}</span>{% endfor %}
       {% for t in c.tags %}<span class="tag">{{ t }}</span>{% endfor %}
       {% for cve in c.cves %}<span class="tag mono">{{ cve }}</span>{% endfor %}
       {% if c.more_cves %}<span class="tag mono">+{{ c.more_cves }}</span>{% endif %}
     </div>
     {% endif %}
-    {% if c.also and not compact %}
-    <p class="also">Also covered by {% for a in c.also %}<a href="{{ a.url }}" target="_blank" rel="noopener">{{ a.source }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>
-    {% endif %}
+    {% if c.also %}<p class="also">Also covered by {% for a in c.also %}<a href="{{ a.url }}" target="_blank" rel="noopener">{{ a.source }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
   </div>
+  {% endif %}
 </article>
 {% endmacro %}
 {% macro pct(v) %}{% if v is none %}<span class="muted">–</span>{% else %}<span class="{{ 'up' if v > 0 else ('down' if v < 0 else '') }}">{{ '%+.1f'|format(v) }}%</span>{% endif %}{% endmacro %}
-{% macro section(title, rows, empty, cls='') %}
+{% macro section(title, rows, empty, cls='', limit=0, compact=false) %}
 <section class="block {{ cls }}">
   <header class="block-head"><h2>{{ title }}</h2><span class="count">{{ rows|length }}</span></header>
-  {% if rows %}<div class="list">{% for c in rows %}{{ story(c) }}{% endfor %}</div>
+  {% if rows %}<div class="list{% if limit and rows|length > limit %} clipped{% endif %}">{% for c in rows %}{% if limit and loop.index > limit %}<div class="extra">{{ story(c, compact) }}</div>{% else %}{{ story(c, compact) }}{% endif %}{% endfor %}
+    {% if limit and rows|length > limit %}<button class="showmore" type="button">Show {{ rows|length - limit }} more</button>{% endif %}</div>
   {% else %}<p class="empty">{{ empty }}</p>{% endif %}
 </section>
 {% endmacro %}
@@ -133,7 +138,7 @@ nav.tabs button { flex: none; display: inline-flex; align-items: center; gap: 6p
 nav.tabs button:hover { color: var(--fg); }
 nav.tabs button[aria-selected="true"] { color: var(--fg); border-bottom-color: var(--accent); font-weight: 600; }
 nav.tabs .group-label { flex: none; align-self: center; margin: 0 4px 0 14px; padding-left: 14px; border-left: 1px solid var(--line); color: var(--fg-3); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
-.badge-count { min-width: 18px; padding: 0 5px; border-radius: 9px; background: var(--crit); color: var(--surface); font: 600 11px/18px var(--font-body); text-align: center; }
+.alert-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--crit); }
 
 /* Panels and blocks */
 main { padding-block: 28px 64px; }
@@ -148,36 +153,51 @@ main { padding-block: 28px 64px; }
 
 /* Story list */
 .list { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
-.story { display: grid; grid-template-columns: 1fr; gap: 6px; padding: 16px 18px; border-top: 1px solid var(--line); }
-.story:first-child { border-top: 0; }
-.story-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 12.5px; color: var(--fg-3); min-width: 0; }
+.story { border-top: 1px solid var(--line); }
+.story:first-child, .extra:first-of-type .story { border-top: 0; }
+.list .extra { border-top: 1px solid var(--line); }
+.list .extra .story { border-top: 0; }
+.row { display: grid; grid-template-columns: 8px minmax(0, 1fr) 28px; grid-template-areas: "dot head more" ". meta more"; gap: 4px 12px; align-items: start; padding: 12px 14px 12px 16px; }
+.dot { grid-area: dot; width: 8px; height: 8px; margin-top: 7px; border-radius: 50%; }
+.sev1 .dot { background: var(--crit); }
+.sev2 .dot { background: var(--warn); }
+.headline { grid-area: head; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; min-width: 0; }
+.title { color: var(--fg); font: 600 15px/1.4 var(--font-body); letter-spacing: -.005em; overflow-wrap: anywhere; text-wrap: pretty; margin-right: 2px; }
+.title:hover { color: var(--accent); text-decoration: none; }
+.story-meta { grid-area: meta; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font-size: 12.5px; color: var(--fg-3); min-width: 0; }
 .story-meta time { font-family: var(--font-mono); font-size: 12px; }
-.story-meta .src { color: var(--fg-2); font-weight: 500; }
-.cov { color: var(--accent); font-weight: 600; cursor: help; }
+.story-meta .src { color: var(--fg-2); }
+.cov { color: var(--accent); font-weight: 600; }
+.more { grid-area: more; align-self: center; width: 28px; height: 28px; border: 0; border-radius: 6px; background: none; color: var(--fg-3); cursor: pointer; }
+.more::before { content: ""; display: block; width: 7px; height: 7px; margin: 0 auto; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .15s; }
+.more[aria-expanded="true"]::before { transform: translateY(1px) rotate(-135deg); }
+.more:hover { background: var(--sunken); color: var(--fg); }
+.detail { display: flex; flex-direction: column; gap: 8px; padding: 0 56px 14px 36px; }
 .sev { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
 .sev i { width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
-.sev1 .sev { color: var(--crit); }
-.sev2 .sev { color: var(--warn); }
 .risk-critical .sev { color: var(--crit); }
 .risk-warning .sev { color: var(--warn); }
 .risk-info .sev { color: var(--fg-3); }
-.new-tag { display: none; font-size: 11px; font-weight: 600; color: var(--accent); background: var(--accent-soft); border-radius: 5px; padding: 1px 6px; }
+.new-tag { display: none; font-size: 11px; font-weight: 600; color: var(--accent); background: var(--accent-soft); border-radius: 5px; padding: 0 6px; line-height: 1.6; }
 .story.is-new .new-tag { display: inline-block; }
-.story-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
-.title { color: var(--fg); font: 600 16px/1.38 var(--font-body); letter-spacing: -.005em; overflow-wrap: anywhere; text-wrap: pretty; max-width: 80ch; }
-.title:hover { color: var(--accent); text-decoration: none; }
-.summary { margin: 0; color: var(--fg-2); font-size: 14.5px; max-width: 76ch;
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.tags { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 2px; }
+.summary { margin: 0; color: var(--fg-2); font-size: 14px; max-width: 76ch; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .tag { font-size: 11.5px; line-height: 1.6; padding: 0 7px; border-radius: 5px; background: var(--sunken); color: var(--fg-2); white-space: nowrap; }
 .tag.mono { font-family: var(--font-mono); font-size: 11px; }
 .tag.crit { background: var(--crit-soft); color: var(--crit); font-weight: 600; }
 .tag.warn { background: var(--warn-soft); color: var(--warn); font-weight: 600; }
 .tag.vendor { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
 .also { margin: 0; font-size: 12.5px; color: var(--fg-3); }
+.clipped .extra { display: none; }
+.clipped.open .extra { display: block; }
+.showmore { display: block; width: 100%; padding: 10px; border: 0; border-top: 1px solid var(--line); background: none; color: var(--accent); font: 500 13px/1 var(--font-body); cursor: pointer; }
+.showmore:hover { background: var(--sunken); }
+.story[class*="risk-"] { display: flex; flex-direction: column; gap: 6px; padding: 14px 18px; }
+.story[class*="risk-"] .story-meta { flex-direction: row; align-items: center; text-align: left; }
 @media (min-width: 820px) {
-  .story { grid-template-columns: var(--rail) minmax(0, 1fr); gap: 0 24px; padding: 18px 22px; }
-  .story-meta { flex-direction: column; align-items: flex-start; gap: 4px; padding-top: 2px; }
+  .row { grid-template-columns: 8px minmax(0, 1fr) 200px 28px; grid-template-areas: "dot head meta more"; gap: 0 16px; padding: 13px 14px 13px 20px; }
+  .story-meta { flex-direction: column; align-items: flex-end; gap: 2px; text-align: right; padding-top: 1px; }
+  .detail { padding: 0 260px 16px 44px; }
 }
 
 /* Market strip */
@@ -190,8 +210,9 @@ main { padding-block: 28px 64px; }
 .cols { display: grid; grid-template-columns: 1fr; gap: 32px; }
 @media (min-width: 1100px) {
   .cols { grid-template-columns: 1fr 1fr; }
-  .cols .story { grid-template-columns: 1fr; gap: 6px; }
-  .cols .story-meta { flex-direction: row; align-items: center; gap: 4px 10px; }
+  .cols .row { grid-template-columns: 8px minmax(0, 1fr) 28px; grid-template-areas: "dot head more" ". meta more"; gap: 4px 12px; }
+  .cols .story-meta { flex-direction: row; align-items: baseline; gap: 2px 10px; text-align: left; }
+  .cols .detail { padding: 0 56px 14px 36px; }
 }
 
 /* Signals */
@@ -257,13 +278,13 @@ footer li { break-inside: avoid; padding: 2px 0; }
       </div>
     </div>
     <nav class="tabs" role="tablist" aria-label="Sections">
-      <button role="tab" data-tab="today">Today{% if act_now %}<span class="badge-count">{{ act_now|length }}</span>{% endif %}</button>
+      <button role="tab" data-tab="today">Today{% if act_now %}<span class="alert-dot" title="{{ act_now|length }} to act on"></span>{% endif %}</button>
       <button role="tab" data-tab="ai">AI</button>
       <button role="tab" data-tab="signals">Signals</button>
       <button role="tab" data-tab="all">All</button>
       <span class="group-label">Vendors</span>
       {% for v in vendors %}
-      <button role="tab" data-tab="v-{{ v.slug }}">{{ v.name }}{% if v.alerts %}<span class="badge-count">{{ v.alerts }}</span>{% endif %}</button>
+      <button role="tab" data-tab="v-{{ v.slug }}">{{ v.name }}{% if v.alerts %}<span class="alert-dot" title="Act now"></span>{% endif %}</button>
       {% endfor %}
     </nav>
   </div>
@@ -286,14 +307,9 @@ footer li { break-inside: avoid; padding: 2px 0; }
     </section>
     {% endif %}
     {{ section('Act now', act_now, 'Nothing urgent for your vendors in the last 72 hours.', 'act') }}
-    {{ section('Your vendors', your_vendors, 'No new vendor advisories or news today.') }}
-    {{ section('Industry', industry, 'No major industry stories today.') }}
-    {% if kev %}
-    <section class="block">
-      <header class="block-head"><h2>New in CISA KEV</h2><span class="count">{{ kev|length }}</span></header>
-      <div class="list">{% for c in kev %}{{ story(c, compact=true) }}{% endfor %}</div>
-    </section>
-    {% endif %}
+    {{ section('Your vendors', your_vendors, 'No new vendor advisories or news today.', limit=4) }}
+    {{ section('Industry', industry, 'No major industry stories today.', limit=4) }}
+    {% if kev %}{{ section('New in CISA KEV', kev, '', limit=2, compact=true) }}{% endif %}
   </div>
 
   <!-- AI -->
@@ -497,6 +513,16 @@ footer li { break-inside: avoid; padding: 2px 0; }
     if (n) document.getElementById("newcount").textContent = n + " new since last visit";
   }
   setTimeout(function () { store.set("lastVisit", "{{ generated_iso }}"); }, 4000);
+
+  document.addEventListener("click", function (e) {
+    var m = e.target.closest(".more");
+    if (m) {
+      var d = m.closest(".story").querySelector(".detail"), open = m.getAttribute("aria-expanded") !== "true";
+      m.setAttribute("aria-expanded", open ? "true" : "false"); d.hidden = !open; return;
+    }
+    var sm = e.target.closest(".showmore");
+    if (sm) { sm.parentNode.classList.add("open"); sm.remove(); }
+  });
 
   // Refresh: ask the server to start a build, then reload when build.json changes.
   var btn = document.getElementById("refreshbtn"), built = "{{ generated_iso }}";

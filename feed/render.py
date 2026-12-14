@@ -30,6 +30,20 @@ def when(dt: datetime, now: datetime) -> str:
     return f"{local:%a %d %b}"
 
 
+def chips(c: Cluster, vendor_names: list[str]) -> list[dict]:
+    """At most two labels on the collapsed row: how serious, and whose product."""
+    out = []
+    if "kev" in c.kinds:
+        out.append({"text": "Exploited", "cls": "crit"})
+    elif (c.cvss or 0) >= 9:
+        out.append({"text": f"CVSS {c.cvss}", "cls": "crit"})
+    elif "severe" in c.tags:
+        out.append({"text": "Critical", "cls": "warn"})
+    if vendor_names:
+        out.append({"text": vendor_names[0], "cls": "vendor"})
+    return out
+
+
 def card(c: Cluster, cfg: Config, now: datetime) -> dict:
     p = c.primary
     names = {v["slug"]: v["name"] for v in cfg.vendors}
@@ -58,6 +72,8 @@ def card(c: Cluster, cfg: Config, now: datetime) -> dict:
         "when": when(c.latest, now),
         "published": c.latest.isoformat(),
         "first_seen": c.first_seen,
+        "chips": chips(c, [names[v] for v in sorted(c.title_vendors or c.vendors) if v in names]),
+        "has_detail": bool(p.summary or others or c.tags or c.cves),
     }
 
 
@@ -119,13 +135,17 @@ def build_context(clusters: list[Cluster], quotes, status, cfg: Config, now: dat
         groups.setdefault(q.group, []).append(q)
 
     act_now = pick("act_now", 72)
+    your_vendors = pick("your_vendors", today_h, s.get("max_tier2", 10))
+    industry = pick("industry", today_h, s.get("max_industry", 5))
+    shown = {r["id"] for r in act_now + your_vendors + industry}
     return {
         "generated": now.astimezone(TZ).strftime("%A %d %B %Y, %H:%M"),
         "generated_iso": now.isoformat(),
         "act_now": act_now,
-        "your_vendors": pick("your_vendors", today_h, s.get("max_tier2", 10)),
-        "industry": pick("industry", today_h, s.get("max_industry", 5)),
-        "kev": pick("kev", 72, 8),
+        "your_vendors": your_vendors,
+        "industry": industry,
+        # KEV entries not already shown higher up on Today
+        "kev": [r for r in pick("kev", 72) if r["id"] not in shown][:8],
         "ai_security": pick("ai_security", 24 * 7, 25),
         "ai_industry": pick("ai_industry", 24 * 7, 25),
         "crypto": pick("crypto", 24 * 3, 6),

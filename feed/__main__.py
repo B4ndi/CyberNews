@@ -78,7 +78,11 @@ def main(argv: list[str] | None = None) -> int:
     else:
         new, status, quotes = fetch_all(cfg, matcher)
 
-    all_items = store.merge(store.load(args.data), new, cfg.settings.get("retention_days", 30))
+    stored = store.load(args.data)
+    if not args.offline:  # forget items from sources that were removed from config
+        known = {f["name"] for f in cfg.sources} | {"CISA KEV", "NVD"}
+        stored = {k: v for k, v in stored.items() if v.source in known}
+    all_items = store.merge(stored, new, cfg.settings.get("retention_days", 30))
     # Re-tag stored items so config changes apply to history too
     feeds = {f["name"]: f for f in cfg.sources}
     items = [matcher.tag(i, feeds.get(i.source)) for i in all_items.values()]

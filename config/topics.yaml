@@ -28,10 +28,10 @@ severity:
   - KEV
 
 topics:
-  breach: [ransomware, extortion, data breach, breach, data leak, stolen data, hacked, cyberattack, cyber attack, hackers]
+  breach: [ransomware, extortion, data breach, breach, data leak, stolen data, hacked, cyberattack, cyber attack, hack, heist, stole, stolen funds]
   supply_chain: [supply chain, supply-chain, malicious package, malicious packages, backdoored, compromised update]
   outage: [outage, faulty update, global outage, service disruption, BSOD, blue screen]
-  regulation: [NIS2, AI Act, DORA, Cyber Resilience Act, SEC, GDPR, regulator, regulation, legislation, executive order, fined, binding operational directive]
+  regulation: [NIS2, AI Act, DORA, Cyber Resilience Act, SEC, GDPR, regulator, regulation, legislation, executive order, fined]
   deal: [acquire, acquires, acquired, acquisition, merger, funding, funding round, Series A, Series B, Series C, Series D, IPO, to buy, takeover, valuation]
   nordic: [Norway, Norwegian, Sweden, Swedish, Denmark, Danish, Finland, Finnish, Iceland, Icelandic, Nordic, Scandinavia, Scandinavian, Oslo, Stockholm, Copenhagen, Helsinki, NSM]
   eu: [EU, European Union, Europe, European, ENISA, Germany, German, Netherlands, Dutch, France, French, Poland, Polish, Baltic, UK]

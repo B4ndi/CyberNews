@@ -18,7 +18,6 @@ feeds:
   # --- Nordic / EU ---
   - {name: NCSC-FI, url: "https://www.kyberturvallisuuskeskus.fi/feed/rss/en", kind: news, region: nordic, weight: 1.2}
   - {name: CERT-SE, url: "https://www.cert.se/feed.rss", kind: news, region: nordic, weight: 1.2}
-  - {name: digi.no, url: "https://www.digi.no/rss", kind: news, region: nordic, weight: 1.0}
 
   # --- Vendor advisories and research ---
   - {name: Splunk Advisories, url: "https://advisory.splunk.com/feed.xml", kind: advisory, vendor: splunk, weight: 1.5}
@@ -36,7 +35,6 @@ feeds:
   - {name: F5 Labs, url: "https://www.f5.com/labs/rss-feeds/all.xml", kind: research, vendor: f5}
 
   # --- AI ---
-  - {name: Simon Willison, url: "https://simonwillison.net/atom/everything/", kind: ai, topic: ai_industry, weight: 1.1}
   - {name: The Decoder, url: "https://the-decoder.com/feed/", kind: ai, topic: ai_industry}
   - {name: Hugging Face Blog, url: "https://huggingface.co/blog/feed.xml", kind: ai, topic: ai_industry}
   - {name: OpenAI News, url: "https://openai.com/news/rss.xml", kind: ai, topic: ai_industry}
