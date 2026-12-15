@@ -1,6 +1,1297 @@
 {
  "items": [
   {
+   "title": "Aurascape Raises $55 Million in Series B Funding",
+   "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-15T16:32:56+00:00",
+   "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "deal"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "5e88928fac8897fd"
+  },
+  {
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-15T16:18:25+00:00",
+   "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "5ba57fb4012e04d1"
+  },
+  {
+   "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+   "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-15T16:11:00+00:00",
+   "summary": "A report to the SEC by RadNet lists three incidents in October, November and December — each of which likely exposed patient data.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "regulation"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "16dcfae38f7ede32"
+  },
+  {
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-15T16:00:30+00:00",
+   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "af19ba0e8c96608c"
+  },
+  {
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXp5ZmpkeFVNaXNuZUo4NDVvbDh2M3FzR2NCOVVJcFUyZDJfaG5PWmtoNUR3czlMT3ZJUE5pY2d1Nlg2d3JaUGRJWjRlTEhZdWxDQVNpc1RfQURsYmtmRnpOVnJuMjc5NzRzQVBrc2puVVA0LWF0ZnhleW1BanBkOUFLM0xxejgzcG0tYU81NFBqRHd4YjJXM1loRUNiSWdRU0RpdE5ORQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-15T16:00:30+00:00",
+   "summary": "Trend Micro discloses data breach after NemesIIS attacks BleepingComputer",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "0ace9b093109cc0b"
+  },
+  {
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-12-15T15:47:52+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "ba2aeecae33d96a7"
+  },
+  {
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-12-15T15:13:08+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "7b1a45eb0a6a905c"
+  },
+  {
+   "title": "Cloud security: Credentials can be rotated, but trust can't",
+   "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-15T15:01:11+00:00",
+   "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "b5ee0d0d921da30f"
+  },
+  {
+   "title": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "source": "Google AI Blog",
+   "kind": "ai",
+   "published": "2026-12-15T15:00:00+00:00",
+   "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "a4534d543522bc17"
+  },
+  {
+   "title": "Trend Micro Partner Portal Breached via IIS Vulnerability; One Server Affected",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rb3BCdVAzb3Biem1NNDBMYXdRczVQbUVRbVRqbWhxSnoxVkxNZWthWGV6S2hIRzdQY2YtbGRSYldNQWZCbGR1cFVjRHlQYlJRdjdHeHFBOEMyU2dTNHI0VURPTlV0ckZUdExoWFdadW80YkptZ2c?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-15T14:35:00+00:00",
+   "summary": "Trend Micro Partner Portal Breached via IIS Vulnerability; One Server Affected BigGo Finance",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "0e842a1d090823f0"
+  },
+  {
+   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-15T14:27:17+00:00",
+   "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "16cdedc1bf5df620"
+  },
+  {
+   "title": "RADCOM Neura automates network troubleshooting with packet-level analysis",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-15T14:24:40+00:00",
+   "summary": "RADCOM hasn announced that RADCOM Neura, its agentic AI suite for telecom operators, is introducing Automated End-to-End Root Cause Analysis (RCA), helping operators cut investigation time, turn a flood of alarms into one investigation per real issue, and give every engineer packet-level expertise once limited to a few specialists. Neura’s AI agents investigate network issues in progressive layers, from key performance indicators (KPIs) and network elements, to subscriber events and call detail records (CDRs), and … More → The post RADCOM Neura automates network troubleshooting with…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "2fe24b4cf8563273"
+  },
+  {
+   "title": "PKWARE offers free data exposure map to guide post-quantum migration",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/pkware-data-exposure-map/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-15T14:10:50+00:00",
+   "summary": "PKWARE has announced a clear path to quantum-safe encryption for any organization. PKWARE finds the sensitive data that matters most, then its crypto agility architecture protects it with post-quantum algorithms through automated policy across endpoints, file servers, SharePoint and the mainframe. Most quantum-readiness tools stop at an inventory of certificates and keys and leave the rest to the customer. PKWARE protects the file itself, wherever it travels, and moves the keys that lock it to … More → The post PKWARE offers free data exposure map to guide post-quantum migration appeared…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "abd402c57e2f7596"
+  },
+  {
+   "title": "NemesIIS Windows Server Flaw Used to Breach Antivirus Provider Trend Micro",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSFNzTVpFZHRUdGpxZjItWjJlTTZkRDlEU1Q0SVdhTGYxM05IRWduZzU5MmpZc2FfUnFla21JNXdaYVJMWlktZUNqUndKMTJDQzV0Znl1QTEyQU9QUTV1Z1JnaG1reGlWMVdQekNxSkQyQ3d4VGFHVmRKc1pNZWlaWTRuSEFabmpYSW9qcGMwRTNlemR5ZkFHd2tGaEJNcG9EZVJhcFNJWDNPNGtPUFA4Sg?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-15T14:06:34+00:00",
+   "summary": "NemesIIS Windows Server Flaw Used to Breach Antivirus Provider Trend Micro PCMag Australia",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "f6580154fb893c78"
+  },
+  {
+   "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
+   "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-15T14:05:00+00:00",
+   "summary": "Dozens of people were detained in Ukraine in an operation against two networks of fraudulent scam centers, as part of a wider effort that also includes accusations of corruption against public officials.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "170308b97a45ad56"
+  },
+  {
+   "title": "Aviatrix makes post-quantum encryption the default for cloud connections",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/viatrix-cloud-native-security-fabric-10-2/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-15T14:03:46+00:00",
+   "summary": "Aviatrix has announced Aviatrix Cloud Native Security Fabric 10.2, which protects connections inside a cloud, between clouds, and out to the edge with hybrid post-quantum key exchange, on by default. The Cloud Native Security Fabric controls what leaves a workload, controls what a workload can reach, encrypts every connection, and gives customers crypto agility, which is the ability to change that encryption from one place. With 10.2, the encryption is post-quantum. Because workloads have no … More → The post Aviatrix makes post-quantum encryption the default for cloud connections appeared…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "f1e99543f8529ba0"
+  },
+  {
+   "title": "Act Security uncovers PickBucket flaw in 30+ S3-compatible storage products",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/act-security-pickbucket-flaw/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-15T14:00:18+00:00",
+   "summary": "Think of an upload link as a drop slot: a customer can slide a single document into a company’s storage, but should never be able to reach in and pull anything out. Cybersecurity company Act Security, which maps what is actually reachable inside an organization’s cloud and helps remove access that goes too far, has shown that on many storage systems, that slot worked in both directions. The company’s researchers named the problem PickBucket and … More → The post Act Security uncovers PickBucket flaw in 30+ S3-compatible storage products appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "baa1478338c4534b"
+  },
+  {
+   "title": "3 things we learned from 60 million AI interactions",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "source": "Google AI Blog",
+   "kind": "ai",
+   "published": "2026-12-15T14:00:00+00:00",
+   "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "77ed80f7ef22c572"
+  },
+  {
+   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+   "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-15T13:24:51+00:00",
+   "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "7b41a388b8598894"
+  },
+  {
+   "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+   "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-15T13:19:29+00:00",
+   "summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "5ace6f632b7e7e18"
+  },
+  {
+   "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-15T13:14:58+00:00",
+   "summary": "Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s warning CVE-2026-140097, an Improper Encoding or Escaping of Output vulnerability that allows unauthenticated attackers to achieve code execution by sending a specially crafted HTTP request to vulnerable internet-facing Vite development servers (for JavaScript projects), was disclosed on GitHub on November 10, 2026. CISA added … More →…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-140097"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "b697dcf65ea1b054"
+  },
+  {
+   "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+   "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-15T13:13:57+00:00",
+   "summary": "Claude Enterprise customers can now let an automatic router choose which model handles each chat. The article Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "3da4117954bd8620"
+  },
+  {
+   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+   "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-15T12:54:33+00:00",
+   "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "breach",
+    "supply_chain"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "3b9e5235c2570c45"
+  },
+  {
+   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+   "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-15T12:40:00+00:00",
+   "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN’s 2026 Threat",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "d1fe99877d8e0d23"
+  },
+  {
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-15T12:35:00+00:00",
+   "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-141110"
+   ],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "62d3a9ee5217b02e"
+  },
+  {
+   "title": "Cloudflare lands $8.6+ billion deal as AI agents drive up CPU demand",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-15T12:33:13+00:00",
+   "summary": "Cloudflare has announced it is entering a seven-year agreement for more than $8.6 billion with a leading U.S.-based AI company. The deal consists of a $7.9 billion contract for CPU compute infrastructure and an expansion of the customer’s commitment with a pool-of-funds agreement for more than $750 million in cloud services. CPUs are the general-purpose processors found in most servers, and they handle the constant, high-volume work of executing AI-powered workflows at scale. Cloudflare estimates … More → The post Cloudflare lands $8.6+ billion deal as AI agents drive up CPU demand appeared…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "8df801997f25e6b8"
+  },
+  {
+   "title": "Attackers got Microsoft’s own servers to vouch for phishing emails spoofing over 100 brands",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-15T12:31:29+00:00",
+   "summary": "For about two months, attackers abused standard Microsoft 365 features to send phishing emails that impersonated over 100 top-tier brands and passed the email authentication checks meant to catch them, Guardio Labs found. SoftSeal attack chain ( Source: Guardio) Guardio, which has named the technique SoftSeal, notes that every one of those brands had properly configured its email authentication. “The attacker’s setup includes a free Microsoft 365 account, maliciously configured, and a batch of disposable … More → The post Attackers got Microsoft’s own servers to vouch for phishing emails…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "20442ee053bf4c44"
+  },
+  {
+   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+   "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-15T12:28:46+00:00",
+   "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "fa5dc94dd95bfe65"
+  },
+  {
+   "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+   "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-15T12:11:59+00:00",
+   "summary": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android. The article Claude's new widgets hint at a future where you prompt your own phone OS appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "597567394ac35a84"
+  },
+  {
+   "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+   "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-15T12:10:55+00:00",
+   "summary": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules. The article Nvidia halts shipments of four US-compliant AI chips to China appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "965138727813791f"
+  },
+  {
+   "title": "Webinar Today: Testing and Verifying AI Agents",
+   "url": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "0775052771dda42b"
+  },
+  {
+   "title": "Siemens Polarion",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot/<2506.2610, vers:intdot/<2506.2512 (CVE-2026-33860, CVE-2026-103861, CVE-2026-103862, CVE-2026-33859, CVE-2026-33861) CVSS Vendor Equipment v3 8.8 Siemens Polarion V2506 4 Vulnerabilities Allocation of Resources Without Limits or…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-103861",
+    "CVE-2026-103862",
+    "CVE-2026-33859",
+    "CVE-2026-33860",
+    "CVE-2026-33861"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "993bf72a48714466"
+  },
+  {
+   "title": "Siemens COMOS",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and recommends to update to the latest version. The following versions of Siemens COMOS are affected: COMOS vers:intdot/<10.6.2 (CVE-2026-2648, CVE-2026-4455, CVE-2026-6305, CVE-2026-6306, CVE-2026-6361) CVSS Vendor Equipment v3 8.8 Siemens COMOS 1 Vulnerability Heap-based Buffer Overflow…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-2648",
+    "CVE-2026-4455",
+    "CVE-2026-6305",
+    "CVE-2026-6306",
+    "CVE-2026-6361"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "9dae1759e84f6d45"
+  },
+  {
+   "title": "Siemens WIBU CodeMeter Runtime",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V6.0 vers:all/* (CVE-2026-81572, CVE-2026-81573,…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-81572",
+    "CVE-2026-81573",
+    "CVE-2026-81574",
+    "CVE-2026-81575",
+    "CVE-2026-81576"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "66f9073e55af8d21"
+  },
+  {
+   "title": "Schneider Electric PowerLogic Engineering Suite",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data, which could result in unauthorized access to or modification of application data. The following versions of Schneider Electric PowerLogic Engineering Suite are affected:…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "6889123e11b67c72"
+  },
+  {
+   "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SENTRON 7KT PAC1261 Data Manager are affected: SENTRON 7KT PAC1261 Data Manager vers:all/* (CVE-2026-98432) CVSS Vendor Equipment v3 9.8 Siemens…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-98432"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "193061f2018e2962"
+  },
+  {
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "04a7cf3ac94ce53e"
+  },
+  {
+   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system operations and compromise of the affected systems. Schneider Electric has identified potentially affected products and is providing remediation and mitigation guidance to help customers reduce their exposure. The following versions of…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-127148"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "baa8b775c7662d6d"
+  },
+  {
+   "title": "Schneider Electric Google Brotli Decoder",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability could allow an unauthenticated attacker to cause a denial of service, disclose sensitive information, or potentially execute arbitrary code. This could result in disruption of normal system operations,…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "7c0546592b7ab868"
+  },
+  {
+   "title": "Siemens SCALANCE LPE9403 and LPE9423",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SCALANCE LPE9403 and LPE9423 are affected: SCALANCE LPE9403 (6GK5998-3GS00-2AC2) vers:all/* (CVE-2026-101197, CVE-2026-101198) SCALANCE LPE9423 (6GK5998-3GS10-2AC2) vers:all/* (CVE-2026-101197, CVE-2026-101198) CVSS Vendor Equipment v3 7.1 Siemens…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-101197",
+    "CVE-2026-101198"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "fcfc1b4ea8da8411"
+  },
+  {
+   "title": "Siemens debsbom",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versions of Siemens debsbom are affected: debsbom vers:intdot/<0.11.0 (CVE-2026-137897) CVSS Vendor Equipment v3 3.1 Siemens debsbom 1 Vulnerability Improper Validation of Integrity Check Value Background…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-137897"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "9805d51c4e0e1bd1"
+  },
+  {
+   "title": "Siemens Tecnomatix Plant Simulation",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Tecnomatix Plant Simulation are affected: Tecnomatix Plant Simulation V2504 vers:intdot/<2504.0021 (CVE-2026-121004, CVE-2026-121005) Tecnomatix Plant…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-121004",
+    "CVE-2026-121005"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "c36d7b0e99efeb5c"
+  },
+  {
+   "title": "Siemens Building X Access for Android/iOS",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Building X Access for Android/iOS are affected: Building X Access for Android vers:intdot/<2.3.2 (CVE-2026-101194, CVE-2026-101199) Building X Access for iOS vers:intdot/<2.3.2…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-101194",
+    "CVE-2026-101199"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "9e9c476c9df1d083"
+  },
+  {
+   "title": "Advance Care IP Nurse Call System",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3 5.3 Advance Care IP Nurse Call System (web management interface) 1 Vulnerability Missing Authorization Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Australia, New Zealand, Singapore, and Canada Company Headquarters Location:…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-146700"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "15555283e1b44143"
+  },
+  {
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is accessed directly without an intermediate HTTP proxy are not affected. Siemens has released new versions for several affected products and recommends to update to the latest versions.…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "8dcf993564585f6b"
+  },
+  {
+   "title": "Siemens Private Mendix Platform",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. The following versions of Siemens Private Mendix Platform are affected: Private Mendix Platform V1.24 vers:intdot/<2.8.2 (CVE-2026-114938) Private Mendix Platform…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "6094a408a0c15d60"
+  },
+  {
+   "title": "Siemens SIMATIC S7-1500",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7-1500…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "409c5507b52377e2"
+  },
+  {
+   "title": "Siemens SICAM FCM Configurator",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/* (CVE-2026-121879) CVSS Vendor Equipment v3 9.8 Siemens SICAM FCM Configurator 1 Vulnerability Relative Path Traversal Background Critical Infrastructure Sectors: Critical Manufacturing, Energy…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-121879"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "ef54b160f7331089"
+  },
+  {
+   "title": "CISA Malcolm",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm <=26.09.0 (CVE-2026-140285, CVE-2026-140286, CVE-2026-140287, CVE-2026-140288, CVE-2026-140296, CVE-2026-140305, CVE-2026-140308, CVE-2026-140309, CVE-2026-140310, CVE-2026-140311) CVSS Vendor Equipment v3 8.7 CISA Malcolm 9 Vulnerabilities Use of Hard-coded Credentials, Missing Authentication for Critical Function, Improper Link Resolution Before…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-140285",
+    "CVE-2026-140286",
+    "CVE-2026-140287",
+    "CVE-2026-140288",
+    "CVE-2026-140296",
+    "CVE-2026-140305",
+    "CVE-2026-140308",
+    "CVE-2026-140309",
+    "CVE-2026-140310",
+    "CVE-2026-140311"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "ef181c3e039465a6"
+  },
+  {
+   "title": "Mitsubishi Electric GX Works3",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete protected the protected control programs information. The following versions of Mitsubishi Electric GX Works3 are affected: Mitsubishi Electric GX Works3 vers:all/* (CVE-2026-128787) CVSS Vendor Equipment v3 8.8 Mitsubishi Electric Mitsubishi…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-128787"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "964f2f499f7ec701"
+  },
+  {
+   "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+   "url": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-15T11:55:06+00:00",
+   "summary": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raised daily output from 35 to 60 units. Meanwhile, Tesla and Figure are already collecting this kind of data specifically to train humanoid robots. The article Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "c4d4f807ae61e3da"
+  },
+  {
+   "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+   "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-15T11:45:18+00:00",
+   "summary": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "d22f478bf94eab84"
+  },
+  {
+   "title": "OpenAI’s Skydive brings voice-driven computer control to ChatGPT",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-15T11:41:15+00:00",
+   "summary": "OpenAI Skydive is a new computer interface that turns spoken or typed instructions into actions, allowing users to control their computers in real time. How Skydive works First-time users can activate Skydive by clicking its icon in the bottom-left corner of the ChatGPT desktop app. Subsequent sessions can be started by clicking the Skydive icon in ChatGPT or the Dock, or by using a keyboard shortcut. Source: OpenAI Users can type or speak their requests … More → The post OpenAI’s Skydive brings voice-driven computer control to ChatGPT appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "eb07ae9b6c104593"
+  },
+  {
+   "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+   "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-15T11:37:57+00:00",
+   "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "22aca5320f7ead6a"
+  },
+  {
+   "title": "This developer got a real college diploma while an AI agent handled his coursework and exams",
+   "url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-15T11:37:14+00:00",
+   "summary": "Riley Walz enrolled an AI agent at Newlane University, an accredited school, and got a diploma after 22 courses and video exams without doing any studying himself. The agent turned in deliberately mediocre writing and fed him answers in real time during oral exams. Off-the-shelf cheating tools and agents like Muse now make it far easier for others to do the same. The article This developer got a real college diploma while an AI agent handled his coursework and exams appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "84a262f90c686a2a"
+  },
+  {
+   "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+   "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-15T11:29:22+00:00",
+   "summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "986159cb20746ad4"
+  },
+  {
+   "title": "Woolworths reports $180 million sales loss after cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-15T11:14:19+00:00",
+   "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "c6540ec126c03928"
+  },
+  {
+   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+   "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-15T11:00:00+00:00",
+   "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "62a49de440a9f865"
+  },
+  {
+   "title": "Malware slipped into official Mailbird installers and updates for Windows",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/mailbird-next-windows-4-38-2-malware/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-15T10:38:47+00:00",
+   "summary": "Some copies of the Windows installer and in-app update for Mailbird Next version 4.38.2 carried malware that could give an attacker access to infected computers. Mailbird is a desktop email client that lets people read and send email from several accounts in one inbox, similar to Mozilla Thunderbird and Microsoft Outlook. “Windows x64 installation and update packages distributed as version 4.38.2 were modified to include malware. Original and modified packages shared the same version number, … More → The post Malware slipped into official Mailbird installers and updates for Windows appeared…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "e47a0e92f572beb0"
+  },
+  {
+   "title": "Apple 27.3 updates expand Siri AI’s reach into personal data",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-15T10:06:47+00:00",
+   "summary": "Apple has released its 27.3 software updates, expanding Siri AI’s ability to work with personal information across apps and introducing new device security options. The updates also fix vulnerabilities that could allow malicious apps to bypass privacy restrictions and access sensitive data. Siri AI can now perform more complex tasks across Apple apps, including Calendar, Messages, Mail, Safari, Photos, Notes, Maps, Weather and Health. How Apple handles sensitive AI requests Users can now ask Siri … More → The post Apple 27.3 updates expand Siri AI’s reach into personal data appeared first on…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "c1120a7f45d8e5a2"
+  },
+  {
+   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-15T09:54:27+00:00",
+   "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "8a136bc71d88d984"
+  },
+  {
+   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-15T09:27:30+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "tags": [
+    "breach",
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "97523fa24044ab8c"
+  },
+  {
+   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-15T08:55:30+00:00",
+   "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "25c4a64832dec183"
+  },
+  {
+   "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-15T08:47:51+00:00",
+   "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "b45df9eb988083a7"
+  },
+  {
+   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+   "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-15T08:46:42+00:00",
+   "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "c3ab90fb3a92f57c"
+  },
+  {
+   "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+   "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-15T07:56:38+00:00",
+   "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "c5bd04e3d0a0d901"
+  },
+  {
+   "title": "Barnes & Noble discloses data breach exposing customer info",
+   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-15T07:29:12+00:00",
+   "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "4941ee6ec4763a8e"
+  },
+  {
    "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
    "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
    "source": "CrowdStrike Blog",
@@ -60,6 +1351,26 @@
    "id": "de9c361c5f1422b0"
   },
   {
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-15T06:00:00+00:00",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "6276ecf02783ca15"
+  },
+  {
    "title": "Half of GitHub’s popular new hacking tools are built to use or break AI",
    "url": "https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/",
    "source": "Help Net Security",
@@ -97,6 +1408,25 @@
    "own_vendor": "",
    "first_seen": "2026-12-15T06:52:14.311680+00:00",
    "id": "ec3cc4083cdb57dd"
+  },
+  {
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-12-15T00:00:00+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "a914997cff1f97cb"
   },
   {
    "title": "White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help",
@@ -2750,6 +4080,29 @@
    "id": "6751ced816978c61"
   },
   {
+   "title": "Trend Micro Inc (TMI.SG) stock price, news, quote and history",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LV01wZXJMbE9oTGprUWVENlFLa3RqMGJTY3d6S3Z3Mk1paFhURlpZRXNVR2xCUjdxSlRTQ3FOdW9LNTB5elNpS0cxei1LRXBBQ2ktaXVnSXotaWpkUkwwUW5mbDU?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-11T13:32:16+00:00",
+   "summary": "Trend Micro Inc (TMI.SG) stock price, news, quote and history Yahoo Finance UK",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "83588f56c6240810"
+  },
+  {
    "title": "NCSC – CERT-SE veckobrev v.50",
    "url": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v50.html",
    "source": "CERT-SE",
@@ -2998,6 +4351,27 @@
    "own_vendor": "",
    "first_seen": "2026-12-14T08:49:32.002990+00:00",
    "id": "4939b7216228d009"
+  },
+  {
+   "title": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iTUVTTnVPcXg1QTY1ZDEzZWtTalVZallOLThKZGJZT3ozOTRHNF9zZFIwcGt3eEtJZV93LW1kZ1N1dkpVV05GOXdKVkY4T2xicHNN?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-11T11:44:24+00:00",
+   "summary": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-03T05:25:48.655812+00:00",
+   "id": "0ef635c39cc04f6a"
   },
   {
    "title": "TrendAI’s Bharat Mistry: What Japan’s Cyberattacks Teach Us",
@@ -4402,6 +5776,25 @@
    "own_vendor": "",
    "first_seen": "2026-12-14T08:49:32.002990+00:00",
    "id": "226662514f447c08"
+  },
+  {
+   "title": "Ex-GCHQ cyber chief: Three tech risks IT leaders need to prepare for now",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYTdxRVBBRDJrczNNU3RDRFhSem11UHhnQk9YZVdYZFRzTG1ja2NCMUdhbFlEaENjYjNWNlpybjF0Mmo1MVdYNnhvNVNZMEJvOHE4bWszRktqQUFmNTVwbUJwdXRpM2pKOTdPeXp2V05TeDJZcEV4d0xyWVRtRnVtQ2pNNmlZWjhHYWFJX1VR?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-12-10T05:39:33+00:00",
+   "summary": "Ex-GCHQ cyber chief: Three tech risks IT leaders need to prepare for now Computing UK",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T16:45:50.961780+00:00",
+   "id": "ad25b500514b7584"
   },
   {
    "title": "Half of Aussie retailers let AI agents act alone as governance lags",
@@ -12252,27 +13645,6 @@
    "own_vendor": "",
    "first_seen": "2026-12-01T07:23:24.518801+00:00",
    "id": "20a4663b755eb863"
-  },
-  {
-   "title": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iTUVTTnVPcXg1QTY1ZDEzZWtTalVZallOLThKZGJZT3ozOTRHNF9zZFIwcGt3eEtJZV93LW1kZ1N1dkpVV05GOXdKVkY4T2xicHNN?oc=5",
-   "source": "Google News: TrendAI",
-   "kind": "news",
-   "published": "2026-11-30T22:02:52+00:00",
-   "summary": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "region": "",
-   "vendors": [
-    "trendai"
-   ],
-   "title_vendors": [
-    "trendai"
-   ],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "own_vendor": "",
-   "first_seen": "2026-12-03T05:25:48.655812+00:00",
-   "id": "0ef635c39cc04f6a"
   },
   {
    "title": "Google to stop blocking search history for users who opt not to share it for AI training",
