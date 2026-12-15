@@ -1,6 +1,142 @@
 {
  "items": [
   {
+   "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-15T06:52:14.311680+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "crowdstrike",
+   "first_seen": "2026-12-15T06:52:14.311680+00:00",
+   "id": "57a353dc444aa1ff"
+  },
+  {
+   "title": "Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-15T06:30:23+00:00",
+   "summary": "Vigilo is CERT-EU’s free open-source tool for testing your apps. You point a team of AI agents at an application you run, they try to break into it, and you get back a report on every problem they managed to prove. Vigilo works in two modes. In white-box mode you hand over the source code. A team of agents reads it, confirms each bug against a running copy of the application, and writes a fix, … More → The post Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T06:52:14.311680+00:00",
+   "id": "a786860cf2c7adf3"
+  },
+  {
+   "title": "AI’s benefits in cybersecurity depend on your rank",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-15T06:00:29+00:00",
+   "summary": "Nearly a third of cybersecurity professionals expect budget cuts and restrictions on hiring, promotions and pay raises over the next 12 months, according to ISC2’s 2026 Cybersecurity Workforce Study. The study surveyed 17,332 cybersecurity professionals and decision-makers worldwide. Staffing cuts raise concerns about breach risk 71% of respondents believe that cutting cybersecurity staff significantly increases the likelihood of a breach, and 75% think organizations should be held accountable if they suffer a breach after reducing … More → The post AI’s benefits in cybersecurity depend on…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T06:52:14.311680+00:00",
+   "id": "de9c361c5f1422b0"
+  },
+  {
+   "title": "Half of GitHub’s popular new hacking tools are built to use or break AI",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-15T05:30:40+00:00",
+   "summary": "Hack The Box researchers analyzed 6,055 cybersecurity research publications from 646 sources and found that supply chain compromise was the most studied attack technique in the first 10 months of 2026, followed by phishing. Exploitation of public-facing applications was the fastest-growing research topic, accounting for 22.8% of offensive security research in October, up from 8.8% in the first half of the year, according to the company’s ThreatReady Insights Report. The growing interest in exploiting internet-facing … More → The post Half of GitHub’s popular new hacking tools are built to…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "supply_chain"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T06:52:14.311680+00:00",
+   "id": "1303f39aa223f876"
+  },
+  {
+   "title": "Cybersecurity jobs available right now: December 15, 2026",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/cybersecurity-jobs-available-right-now-december-15-2026/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-15T05:00:54+00:00",
+   "summary": "Cloud Security Engineer Quantum Systems | Germany | On-site – View job details As a Cloud Security Engineer, you will assess cloud architectures, review infrastructure changes and validate security before deployment. You will conduct red and purple team exercises, maintain security monitoring and improve threat detection. You will lead incident response, investigations and forensic analysis, while maintaining response plans and runbooks. Cybersecurity Analyst – Privileged Access Management Roche | India | On-site – View job … More → The post Cybersecurity jobs available right now: December…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T06:52:14.311680+00:00",
+   "id": "ec3cc4083cdb57dd"
+  },
+  {
+   "title": "White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help",
+   "url": "https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management",
+   "source": "Tenable Blog",
+   "kind": "research",
+   "published": "2026-12-14T23:40:00+00:00",
+   "summary": "The White House has given federal civilian agencies until Jan. 10 to inventory internet-facing IT and OT systems. Find out how Tenable One can help federal civilian agencies comply with NSPM-19’s deadlines. Key takeaways NSPM-19 directs federal civilian agencies to use super intelligence (SI), the federal government’s term for AI, to inventory, assess, and reduce exposure across internet-facing IT and operational technology (OT) systems. Agencies must name an Action Officer by Dec. 26 and build a dynamically maintained inventory of internet-facing systems by Jan. 10. The inventory drives all…",
+   "region": "",
+   "vendors": [
+    "tenable"
+   ],
+   "title_vendors": [
+    "tenable"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "tenable",
+   "first_seen": "2026-12-15T06:52:14.311680+00:00",
+   "id": "2447f67c761839fd"
+  },
+  {
+   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-14T22:32:08+00:00",
+   "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T06:52:14.311680+00:00",
+   "id": "01529c92313317c7"
+  },
+  {
    "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
    "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
    "source": "BleepingComputer",
@@ -275,7 +411,7 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-14T17:01:55+00:00",
-   "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of fully",
+   "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of",
    "region": "",
    "vendors": [],
    "title_vendors": [],
@@ -875,6 +1011,25 @@
    "own_vendor": "",
    "first_seen": "2026-12-14T22:29:09.533736+00:00",
    "id": "2695eb3bd9fb881e"
+  },
+  {
+   "title": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T06:52:14.311680+00:00",
+   "id": "763f7b94f11864e5"
   },
   {
    "title": "Microsoft says December security updates may fail on some PCs",
@@ -1627,6 +1782,44 @@
    "own_vendor": "",
    "first_seen": "2026-12-14T22:29:09.533736+00:00",
    "id": "9c6dcac455d4dd97"
+  },
+  {
+   "title": "How teams across MIXI build software with Codex",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-14T00:00:00+00:00",
+   "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T06:52:14.311680+00:00",
+   "id": "b14c2b6f4293d599"
+  },
+  {
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-14T00:00:00+00:00",
+   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T06:52:14.311680+00:00",
+   "id": "e7d1442e165695bf"
   },
   {
    "title": "As AI accelerates, closing the vulnerability gap becomes essential",
@@ -4131,6 +4324,23 @@
    "id": "921bc8301b099a2b"
   },
   {
+   "title": "Best Antivirus Software in India: Top 10 Ranked (2027)",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZUnBJR0ROeWl3LVVQMmtkU2U5NXFtUVo2YVA2TDhlZ1FKaDlxMkRJUEpmdGNsLVVucXhXUkNPZDB5VnVfZGVsYkFRa1JOQ3RlMHFFVVhrX1h2TDU0cTVlR0FzNUc0T2x10gFuQVVfeXFMT19qTVAwWXdNdDhYTGg4NHF2X0JNNFIxYlpkQnQ0U1lFWXc3dEh2dW91TlI1MV8zR25nSFJlSG9jdy1RdFd1WG5QQzM2bEIxTE43Qk1KYXVUTlhaUjNCNV9ybDJqNVBCTGxmY1Z0QWc?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-10T06:54:40+00:00",
+   "summary": "Best Antivirus Software in India: Top 10 Ranked (2027) GBHackers News",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T06:52:14.311680+00:00",
+   "id": "23f19756b17bfe88"
+  },
+  {
    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
    "source": "The Hacker News",
@@ -5122,6 +5332,25 @@
    "own_vendor": "",
    "first_seen": "2026-12-14T08:49:32.002990+00:00",
    "id": "9bed31cec8948f0f"
+  },
+  {
+   "title": "What Is Supply Chain Attack?",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZTE5MC1sbkVfMVlfcEtieHRONm5YSnZzLUVvU3M2dUMwdFFyYXp5Q1pxZkRWRjlWc1RGdzZqOEtWc09XWmhsRDRyWHRzNzVWWHRSeW5ncGY0cTl0aWhCelItazJLdTkzNXVKU3dQUmFJRE1jX3hEMEQ5eWhXS1FGZA?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-09T08:00:00+00:00",
+   "summary": "What Is Supply Chain Attack? www.trendmicro.com",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "supply_chain"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-15T06:52:14.311680+00:00",
+   "id": "b460d86414c5ca8e"
   },
   {
    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
