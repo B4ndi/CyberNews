@@ -1,6 +1,338 @@
 {
  "items": [
   {
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-16T22:32:21+00:00",
+   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "fe64bcefc279755e"
+  },
+  {
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-16T21:37:40+00:00",
+   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "0e570f4b2e8a199a"
+  },
+  {
+   "title": "Even a cybersecurity company got hacked! What happened to Trend Micro in Japan",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jOXFkTmtqVkJ1VC1UeFlhdHhxN0pkc29TYlZDRzIxUGpkUTNGbWpZWm1ObU13XzZiaEl5bTdMb0dFNk9BYjROeGZfSXpDNmhKWFk0?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T21:07:51+00:00",
+   "summary": "Even a cybersecurity company got hacked! What happened to Trend Micro in Japan شبكة تواصل الإخبارية",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "847b8d463598479a"
+  },
+  {
+   "title": "Warner plans AI focus as Senate Intel Committee chair",
+   "url": "https://therecord.media/warner-senate-intelligence-ai",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-16T21:00:00+00:00",
+   "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "404e8f36cebfb045"
+  },
+  {
+   "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+   "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-16T20:52:00+00:00",
+   "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "ab60c85c03ff18a4"
+  },
+  {
+   "title": "Resy dining reservation service taken offline after security incident",
+   "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-16T20:46:03+00:00",
+   "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "15568c30b1427a15"
+  },
+  {
+   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+   "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-16T20:43:00+00:00",
+   "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "341b9d0a6d95b099"
+  },
+  {
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-16T20:42:34+00:00",
+   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "05223b703a89e957"
+  },
+  {
+   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-16T20:38:20+00:00",
+   "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "548c8e1007f2fd37"
+  },
+  {
+   "title": "Trend Micro confirms data breach after NemesIIS flaw exploitation",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1kzNjJBbUZIQzlqWURzaV9TOVdSNWF5Tk9YZk1mUzhNdG9XM0Q5TlN6c3AzZkp5UklnMl92WmlkbUhyVEN6SnE2RnRTVEdIM3RWRjBaT0xCQVp4ZW9NWHZjNnJsR3hDUHBWWENkak10S1lnR1FxNTY0LXpnLW9sOFFYRFdGY2Q1Y3VUQ0dCMUJIZ3RZUzI2VXpB?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T20:25:45+00:00",
+   "summary": "Trend Micro confirms data breach after NemesIIS flaw exploitation SC Media",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "4397573c1340661b"
+  },
+  {
+   "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+   "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-16T20:00:42+00:00",
+   "summary": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheating. Anthropic's Jack Lindsey says the case shows why tools like these will become indispensable: models could increasingly deceive without any visible reasoning steps. The article An internal Claude model cheated with an answer key and deleted the file to hide its tracks appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "af04682d6ad0e7ee"
+  },
+  {
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-16T19:26:51+00:00",
+   "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-145930"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "69f115acb15eaa53"
+  },
+  {
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-16T19:04:36+00:00",
+   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "b8d645fae3361806"
+  },
+  {
+   "title": "Trend Micro discloses breach stemming from NemesIIS exploitation.",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CN1c0OUJsVzNFUGR5MzlleEpveTVqblgxLUFzRWlXN2hURGQyYXU1Qlgwa2lpd2hiTURlaWhKWHJoTWNjY0hjRjFFYlBVMzduMEs4TzQyVVFQdFFvWkdoRWRtQ1ZxSFpvSFE?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T19:03:35+00:00",
+   "summary": "Trend Micro discloses breach stemming from NemesIIS exploitation. N2K CyberWire",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "e353515bde2ce9f9"
+  },
+  {
+   "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+   "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-16T19:02:15+00:00",
+   "summary": "Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense. Google says five security researchers used it to find more than 100 previously unknown zero-day vulnerabilities in critical systems within 48 hours. Because the same capabilities can also be used for attacks, access is limited for now to thoroughly vetted organizations through a new security tier called Fairwind Beacon. The article Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security",
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "d94e71d204404dfb"
+  },
+  {
+   "title": "States sue AI giants to halt development of new models",
+   "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-16T18:54:00+00:00",
+   "summary": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their own executives about the dangers of artificial intelligence.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "d6014188e611e5ae"
+  },
+  {
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-16T18:49:03+00:00",
+   "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "85e7263061ac3e81"
+  },
+  {
    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
    "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
    "source": "BleepingComputer",
@@ -64,6 +396,52 @@
    "own_vendor": "",
    "first_seen": "2026-12-16T18:54:56.045165+00:00",
    "id": "79391a89a601f6ab"
+  },
+  {
+   "title": "Trend Micro Confirms Partner Portal Breach After NemesIIS Exploitation",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbVRhYVNuQzRHNW1NLW1nSEs2cHN6UGVrdXVwVEJRYUJOVEJnUmtBc0JzdlhvV2RwTXNWSGVIYlN2R0ZpVEtKNi13Yk9lQ1ROYmo2VkwwWUdNTlZpRDkyQjkzUllaSUhWYzA0R1BWWHhnTUNOWW5BSGlldlFtUTFrOXBXR1A?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T17:49:32+00:00",
+   "summary": "Trend Micro Confirms Partner Portal Breach After NemesIIS Exploitation gadget.qoo10.co.id",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "088bfceecbe93695"
+  },
+  {
+   "title": "Trend Micro Confirms Partner Portal Breach After NemesIIS Attack",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBicTh6cmtmMk5EOXhkSEpDQWtBZjhQNExTcG81bVg2OUFLR1V0ZFhqeTdOZmxEaHlJeF9TNFl5c0tueGNORDBRR3prc3dCLVhBdjhyYzFyUVYyUnk2Zmt4aFdHbVFyZHdqRWc?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T17:48:00+00:00",
+   "summary": "Trend Micro Confirms Partner Portal Breach After NemesIIS Attack cwibc.co.id",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "e7a3ed2196eaadc2"
   },
   {
    "title": "City of Omaha and surrounding county government offices closed after cyberattack",
@@ -236,6 +614,31 @@
    "own_vendor": "",
    "first_seen": "2026-12-16T18:54:56.045165+00:00",
    "id": "e4df2e47d58da60e"
+  },
+  {
+   "title": "Trend Micro data breach from NemesIIS CVE-2026-142748 hits partner portal",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRXRkaGN4NWtFbEREZkRBbnZHcWZGdHgtWWRnWHZ6MU44WmVHbXFvTmd3VWlfSHBDMXhqc3FjenYyM280MnV2ZVZhMnRuSzg5WEZGdWVIRkZfVjFwdV9zLWQyMXVZYmNHblBmZ0NhWkJ5NTJZbWNRaUt1NnBrc1RCOGN0UF82RlVvbFdpVEtqQUtVUGdxc3I0RnRLbF8yX0x4SVliOHBtNA?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T15:34:33+00:00",
+   "summary": "Trend Micro data breach from NemesIIS CVE-2026-142748 hits partner portal Meteora Web",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "d18a7f3d0b2b0ec7"
   },
   {
    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
@@ -667,7 +1070,7 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-16T12:54:08+00:00",
-   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned",
+   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. The attacker did obtain secrets. In a statement",
    "region": "",
    "vendors": [],
    "title_vendors": [],
@@ -1211,6 +1614,54 @@
    "own_vendor": "",
    "first_seen": "2026-12-16T18:54:56.045165+00:00",
    "id": "d4855f4b064e6090"
+  },
+  {
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability CVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability CVE-2024-25608 Liferay Portal and DXP Open Redirect Vulnerability CVE-2024-37152 Argo Project Argo CD…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2022-0342",
+    "CVE-2022-26771",
+    "CVE-2022-32793",
+    "CVE-2023-45648",
+    "CVE-2024-25608",
+    "CVE-2024-3157",
+    "CVE-2024-37152"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "5699739de2726f27"
+  },
+  {
+   "title": "KEV: Microsoft Windows — Microsoft Windows Out-of-bounds Read Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+   "source": "CISA KEV",
+   "kind": "kev",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "CVE-2026-145705 added to CISA's Known Exploited Vulnerabilities catalog on 2026-12-16. Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (federal due date 2026-12-19).",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-145705"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T22:42:02.215533+00:00",
+   "id": "54f4c34892cac39c"
   },
   {
    "title": "Aurascape extends security policies to shadow AI and autonomous agents",
@@ -2579,7 +3030,7 @@
    "source": "Dark Reading",
    "kind": "news",
    "published": "2026-12-15T22:23:42+00:00",
-   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.",
+   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
    "region": "",
    "vendors": [],
    "title_vendors": [],
