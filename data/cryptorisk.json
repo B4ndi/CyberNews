@@ -1,6 +1,66 @@
 {
  "alerts": [
   {
+   "level": "critical",
+   "title": "North Korean Hackers Steal Record $7.4 Billion Worth of Crypto in 2026, 86% From Binance",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSnE4Y3F2WVlqYXhlemtuMXUtWllBNmNad0V2SlJsWFFMV1pEZ2VuaUo2eGdnTmJ5TU9UZl82VUE5OWMyT2VnaGxqeGFKSHp6MFNwSEg4U0paTk81UUJRMUl4VUdwUlZrT1NjTkZRX0ZKaWRBTWNURXRTTWZWN004cE9IczFhUVNxQ2IwSl9iSExIVjdjYlE2TTlfSkJIM1RIU3N5N1pLNlBGSUJ5Zk8xcmFGZWpHc2VvNDhidDdNX3ZLTkZ6YmJYdkNtYjVMVXIwbjlFVW80cnM2YVk?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-16T16:32:33+00:00",
+   "reason": "Binance: Hackers",
+   "id": "691a0b92d916cd9b",
+   "first_seen": "2026-12-16T18:54:34.544437+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "The Binance Hack Tests U.S.-South Korea Crypto Coordination",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV0VwMXhWTWJ3TlFDLTYzZXFKUmVtbG9JRnpmQm95V3RNbm1KSXVDYk11ZW10Y1o0OXIzUXBUVTEtbkRkbWQ3anNoRnFDUEtOR29hYkJrWnVMWGhsVi0xUi1EbFhXbmdjZkFMMjVGcXRGLVVMMS04T2NyU0xjcVR0LUg4bnM5U3FHSEhzMGJn?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-16T15:40:54+00:00",
+   "reason": "Binance: Hack",
+   "id": "f28f58b48803dd80",
+   "first_seen": "2026-12-16T18:54:34.544437+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Crypto Hack Losses Reach $9.6 Billion as Binance Hacker Sells Another $38 Million in ETH",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQS050VzBiZ0xnc3R4NjUxUS1rU0wtQXkwOHgzNzlVN0R5LXdPT0g5VkNwTmNha2FZTlNjWTh1WXpWNzVzU0FJTUxzTFlTaHlDSmZYZmdrNzRMbHE3U3A0aEtxaVMyaXo0VUtXbFdIWjhNcFhiSzExb2o5a1Q3RFFIOEthTlRiS1lhRTlMUVNSVHhRc3gwYl95RHhQRVVHbGVGTnpwbzBpS2lkeTBHdi1yXzdnbmtUN2VBOWxNT2twVmlCNmZyTHdZYnNFMWpHUXRCVllYUkhoVHVrUW9SM0tJWGltcmNSdFJsdjY4YnhfUDB3YkJkQTFPc3hrcHBMcU5ncldURGhTUdIBjAJBVV95cUxOMml6Z0tzY1U2aE5DZGYyd0YydmhnSG1CM2sydkktdDR1b01SaUc0ZS1pN0lpOG5PUzhkNXcwd2d0X1hvSG8tNXYwOTBpVVBPNmp0OFd3NlJyUDV6UUl1YTA1MEgtZUowaFVBNVcxX0dhc19ZeUxEZzZEWGc3akg1eld5MzBacmNGWDhGZlRBNGJJZ2NGc2RzbUxKR1YzUjRDdUFLVnpzRkZfX2hScm12Z0lPX1NOYWdKNGhGV3doX3BRZnN2bjlmdDlGN25XMzNtbjAwUVVWV01IRi0yYlZNQllPdVE5UE53cWJVbDBUd1d4VDdYNVV4Q2I4WmhPMlRLakFDeTJHQW5TazFY?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-16T14:50:07+00:00",
+   "reason": "Binance: Hack",
+   "id": "32d53c9a68705df0",
+   "first_seen": "2026-12-16T18:54:34.544437+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "North Korea Suspected As Binance Hack Becomes Largest Crypto Theft Ever Recorded",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTzNvM1dxMC1abGxOWTV0aC0zODNSYlY4azFsM3NyOEw5b3ZnT3RRZjkwVTJ0YWZDYnl1Z0U4ekliNUIzQ1MyWFN4dkVhNW9QOEJ5NHhteWYtR05lS3hTYkxUbXl3RWo2a01SckoyNlQwamswc3h1bVlDVlNoSExvWDZ1UTB6OUtLZHQ3TnNxTzlnUkkxNWNIZDU4bWludzh0X0c3T2ZHNmtnZ1VWeVZpWkR1V3p5a3c?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-16T14:07:18+00:00",
+   "reason": "Binance: Hack",
+   "id": "c517b554f9b5d9c7",
+   "first_seen": "2026-12-16T18:54:34.544437+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "warning",
    "title": "How $1.5 billion in stolen crypto from Binance hack was laundered across 16 chains, Henri Arslanian asks",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMTg2VUNGRlZ0WWNNR3NIWHotUjBXaVZoc1Z2d0JhT0ppX1FiOTVPcHdzcW12M1E1VnpZN25nUmhuRi1PUjNBc05UUkVqNFpybU1WMFM5Rlc0dGs4TkN6SU02UTd4OUxwQ2ZMRnZBTW5Rc3lCbXIxUWVmaFhIS0llQmZjNGlPd0N0V2tiX3dib2RhUQ?oc=5",
@@ -220,6 +280,21 @@
    "reason": "Binance: Hack",
    "id": "319ca4d87dd2f706",
    "first_seen": "2026-12-15T16:45:22.567806+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "11,898 ETH Transferred from Binance Hack, Reveals Whale Alert",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVDI2LWVMZWJHWU51RkIxTU1sSGV1UXZadl93YzRTZFFOWEo5TDFfdVFjRlFvcU9Xa3V0WXFQU2p2STV2Y3ZWUjlEdEdyRmp3NzFiSGVpdTVqNWF2TjJZSVRZLTI3YVRGTEQwb0NGaUZ5QmFJYVY2M0tjdHJUTTBKLVh3eFpERlJ5RGZOaA?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-15T12:08:31+00:00",
+   "reason": "Binance: Hack",
+   "id": "dcee8bb498a51c00",
+   "first_seen": "2026-12-16T18:54:34.544437+00:00",
    "sent": false,
    "sources": [
     "Google News: Binance risk"
