@@ -1,6 +1,126 @@
 {
  "alerts": [
   {
+   "level": "warning",
+   "title": "How $1.5 billion in stolen crypto from Binance hack was laundered across 16 chains, Henri Arslanian asks",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMTg2VUNGRlZ0WWNNR3NIWHotUjBXaVZoc1Z2d0JhT0ppX1FiOTVPcHdzcW12M1E1VnpZN25nUmhuRi1PUjNBc05UUkVqNFpybU1WMFM5Rlc0dGs4TkN6SU02UTd4OUxwQ2ZMRnZBTW5Rc3lCbXIxUWVmaFhIS0llQmZjNGlPd0N0V2tiX3dib2RhUQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-16T06:26:32+00:00",
+   "reason": "Binance: 'hack' (denial/indirect)",
+   "id": "3fede7a7b17b7e80",
+   "first_seen": "2026-12-16T08:01:41.503289+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Crypto Hack Losses Hit Record $9.6 Billion in 2026, Led by Binance Heist: Certik",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOUdrV3BORlhVR1h0UHlURlI1dUw3MnJ0dGx6b3FiMGw1aDNhbVR4SmlJV2hFT2d5dTVuLTY2dkw4NDV5bVdaZlp4Vl9qakRSWnk0ZDJjbmJSXy00S09OcEc4SWRvc0xibS11SjdXbDVSaURoVFJZcmk5b1dsQnJDbmRIZkIydTAyWXpOSkd2dEg0U3RaMVVvR2FaWmVjbUFlcWljYmx3Sl9ZUQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-16T02:15:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "6e30a4ec31befb3d",
+   "first_seen": "2026-12-16T08:01:41.503289+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "CertiK Counts Record $9.6B in 2026 Crypto Hack Losses, Two-Thirds From Binance Theft",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzVFc3c1UnAxSEp3S1RYV0JFM3M2TzFNMUplOUVqQ2hxLUc2TFEyVDd6dndMQlNyaVRkeU9NZGNWbmZxZkRYMUp1TlZOa3laS0xsM3p5Zy1ZVGNFbzcxdmU3MWRRWGlfdGJ2bzRLN1BFMXI1Y29OOVEzeVJKY1RhRng4bU1fSC1uQ1NXVXI5ZTRGOVlMcHJIRkl3THY5TFhPYjdKV2hRckowWVdB?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-15T19:50:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "e486bd6e94a648a9",
+   "first_seen": "2026-12-16T08:01:41.503289+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Was MEXC Hacked? What Do the Allegations Say About Account Information?",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HcFg1V2tIZmJCRGJuVlBBTWJUdHIxTHVsTWN0anAyQmd6dTY0MDVpekZCaktSUHlSS1pFdG9ob3JtUmd6NVAwY18yZENKMkh2RFlsNUh5aFFBUQ?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-15T18:48:59+00:00",
+   "reason": "other exchange: Hacked",
+   "id": "33670de9fc4ea2ce",
+   "first_seen": "2026-12-16T08:01:41.503289+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "mexc:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance Hack Wallet Sells $38 Million in Ether in One Day as Laundering Accelerates",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWXNJWmhXdzRIY29yR21SQm1sWE1sbzBXbzJzYTU2a0xXem5ZWXhraXpFQmN0cnp5NW5wRjZZTkpaUlZGbTZHRHBvSGtMSTNTd25fRUFZMzJVaDVHZTVHOXdGZUFVY1h2aDNiWUtNTjRpb1JWWUE?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-15T18:15:00+00:00",
+   "reason": "Binance: 'Hack' (denial/indirect)",
+   "id": "d931d71f10aa8bdf",
+   "first_seen": "2026-12-16T08:01:41.503289+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Hacker Moves $19.1 Million in Ethereum as Stolen Assets Are Converted Into Bitcoin",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQck5OSUZpRVVzOXRlSzhIWXhpRXJsRHBucExOcThrSmJYOU9LYmh6LTU4c1lSU21qLWhZTW9sbmZxeFo4Rl90OWdzT0labGRqNDRZb2g5clZUMUJpU0NGOUN2aDRFN0VUTk9Pdy16NFpuZUhUSENicmhhcDdZWFhBSlNQa1piTGVHd3c?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-15T17:40:00+00:00",
+   "reason": "Binance: Hacker",
+   "id": "986e56860f361846",
+   "first_seen": "2026-12-16T08:01:41.503289+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "CertiK Puts 2026 Crypto Hack Losses at $9.62 Billion, Two-Thirds From the Binance Hack",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc1QwQ1hBS0pMMlBGT2N3S1Nnd2k5dFZGdi1TTWgyaFlwd3VfVVlrblFMdmQ2d3pDeGxwMF9sZWdzT1hHZ0wwclgzXzRRaWhsa3Z5blFPa0ZHeWY0bmxmT0RhcndaZDBEbE1tWHNRUmpxaW0yZll0Y2wtTFQxYU5ndldkcU9sTzVxZFBjV3h4eXhFNWFjdmwwazFOQTZ0dUlkdzR0WjlZSjF5NWo2OU05MjVuTQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-15T17:00:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "3972c0f726fb45b7",
+   "first_seen": "2026-12-16T08:01:41.503289+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Crypto theft losses hit a record $9.62 billion in 2026, with the Binance hack accounting for about two-thirds.",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONVZ5TnQ2cFhiM0Fxd0FBcERWbWhQRjVJWDFYZDB2eHM1UmZnWExzbmhNTlg5OVlkSkp0ZzNEeEJUQVBtc3VFVGxvd3NveFFfSWhwbHowWlJNWjBqVlJxQ19ldWU0X003RkxzTnJ2ZEs2eFpwVC1nMHk4clUxUWowcUxOaFlULVd2Nmp0SGd0THZkY2c3N1Rj?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-15T16:46:38+00:00",
+   "reason": "Binance: hack",
+   "id": "6e2c59fbd32c7d21",
+   "first_seen": "2026-12-16T08:01:41.503289+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "critical",
    "title": "Crypto hack losses hit $9.6B as Binance hacker dumps another $38M in ETH",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85TlZ6ZHBlclBFS3dkU1VzTW54cDJRMkxIYlZCVElpTEgycmN0WEVDaGtxRi1RbG1pM2otYjBwNWlDRTFvaXJzMlZpbE1WQmRIZXRLVHlNTXdQbURObDFSMlNCWkgyRWU3N1o1bGVRRjk5SlRtZV9vTGtfSQ?oc=5",
@@ -138,6 +258,21 @@
   },
   {
    "level": "critical",
+   "title": "Binance Hacker Dumps $38M in ETH as Price Falls Below $1,400",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOEw0LWpqUXQxbnVaamhrYi1DNU5SNVlhT1VCaUF1OWJUT29CVzN5WmJBTTVIMHcxS19ZMHVoVndORjVybUI1U2V5eTdSYURGbTZGc0lVc1dwQVVhY0hKU1JsOTJ4OXlDejBvdjYxSG1NbHJFS3RIQmxrblZuLWl1RllOcnVXZDJZclNVa05Dd1NWUTRqbVFnRktjaTZtN3oyczJr0gGoAUFVX3lxTE1kTGdZX08yUUJUaWdqTzFUeGxsR0tnTGZMLVpwakNkN29xb1d2UEZ6SmdsTVFLVnkwdTZjOXF6R3FRR2RBVEwtdXdybG5ZeUo3dG5lSDBzM3oyZlJuaHhnSDZacjVndWx6U0M5SXMwSWNyS3N0eEtOR2Q2bHJjNkpKTzhIRlhBY3p0OXFabGUzTUhKak9ENzlrakUzdjhOLXVSNlJyVF9LNg?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-15T10:49:14+00:00",
+   "reason": "Binance: Hacker",
+   "id": "bb9650b2168f1c66",
+   "first_seen": "2026-12-16T08:01:41.503289+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "Binance News Today: Hacker Sells $38M ETH as $219M Stays in Wallets",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOEZwanIzdlYyc1Y5Uk11NzctR3djNDJBT0V1RGxrZlY3S2xHN0ZvOTNXeUh6MEJHSFBvVWtLdFFmVy12UV9oTFVBSkU5WGhGRHMtdXV6U0NZdWFBWk5ZNzlhcUhWWndMdk92ZUdQY0xldG5ocHR5RnhRZ0paR2gzMElWcm1pOHh0elE?oc=5",
    "source": "Google News: Binance risk",
@@ -242,6 +377,21 @@
    "incident": "binance:hack"
   },
   {
+   "level": "critical",
+   "title": "Investor Gerber doubts Binance $6.3B hack as FBI blames North Korea",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUkxCNTIxWkZuNmQwb01aTGFmT1gzTi1LYUNlNmc1MGpWOTJ3VTRXYjllLUxnYTFLdGlTRWdoWThId2xudGJycnRLT3BaamxGUXNMaEZjZTBGWU41cnZhNGJxVnhYcDBxV0FGbGQ3aWktWEg5Q1NlU3M2aE9URzg3cnZxc3ZvZjFaOGtMZkYxMUZzeG1CM0plOGZ0X2UxWUh0SmlCdmlaVFJrWmxHcm9mWnBxS3hDVWFnLWc?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-15T00:14:44+00:00",
+   "reason": "Binance: hack",
+   "id": "02af680eb54dd4b2",
+   "first_seen": "2026-12-16T08:01:41.503289+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "warning",
    "title": "Senate probe targets Binance, Tether, Trump crypto firms by Jan 2027",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTZvdkh5Wmp0enV3UjNoOGdFUjEyQTZidEtLS1VWQWZBSWVfcHZGblNEbkdzZ1FhS0pzU0hVSjhEbTdZa042LUJSTG1FWXFqTnMtOS1BS1BCUTB2UWlwVEpoUnpZSDJkWmxtM1REVjdLLW9jamxVUWpmWlAtdmtqRUp4cEZkdW5NdWI0TEFrRDlTMTM5czZpSklzYmx3U21vU1pjUHF6WDhuVTVYMkJYbnV5VUVONUlOMzNxSUI1RHJFRkRfMHc?oc=5",
@@ -252,7 +402,8 @@
    "first_seen": "2026-12-15T16:45:22.567806+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "binance:legal"
   },
