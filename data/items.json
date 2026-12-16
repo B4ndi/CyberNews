@@ -1,6 +1,462 @@
 {
  "items": [
   {
+   "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-16T08:02:08.719153+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "crowdstrike",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "0bbe5a7f6c920055"
+  },
+  {
+   "title": "Three things a CISO should do when an AI agent goes live in 30 days",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/greg-frank-mace-ai-agent-audit-logs/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-16T07:30:24+00:00",
+   "summary": "Greg Frank, Chief Scientist of Mace AI, explains what security leaders should do before an AI agent goes live. He starts with three steps: list everything the agent can reach, put limits outside the system prompt, and log every tool call where the agent can’t touch it. Frank describes a test where an agent refused a request in its reply but had already run the command. He also covers how blocks should respond to agents, … More → The post Three things a CISO should do when an AI agent goes live in 30 days appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "b07ea17cd90cfff6"
+  },
+  {
+   "title": "Cybersecurity firm Trend Micro confirms data breach after hackers exploit critical Microsoft flaw, check details",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaGhaNVJnUWtQYlB0NE5RZ0pTTTk0VV9lMVdxaTYza0lSRXl6QU9IcXFaWEZHLVBkd0V5NnduOHcyMHpfTkpxb1JzQlUtS0ktakg2ckh5aW9uQkx3cEtCU1NibWE1d1NxWExlYTNKamZwb0Z5aDFmbHZiS2dMWGVoaG5NclNBOTZBX2pSencyaVoyWjVWM2tzcUU2WUpsbFlRa0lfRWNtN3o5dHUzZlFWYW1zei0tTDEtbnR3M1ljUVNudnVhMWlCemw0WWtZeDdOTG1yaU9QUTNrMWlXcEpFTGNIWGfSAesBQVVfeXFMT19XVkJ4VTE0akVzOWtyT2wyOWZIcTdSZ0hGZEl6R0lwTWtLbktBRU04NzIwa2JfMEZUNVRBRTEzRlY2d2VKcXdUQkVsYUE0aFBfX1VROW9QWk81STQtMHB4d2NxOHoxYlV2ckVJb1hiOXNJekJNcHNfR3Z6ZzBPT3dPTXZOY1VHdUkxd2lYajRwTEdCaThVV2R5cDA5UjdWNlRyNlZLQ0hkcnoxZTlFR0JGaFRzUkIxaUZIUmo5dlVUU2ZLc01xSmVKcll1ZEVIX1lfMVVzNkpweG96V3V2R0R1Mkw2MTJVLXpFbw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T07:25:00+00:00",
+   "summary": "Cybersecurity firm Trend Micro confirms data breach after hackers exploit critical Microsoft flaw, check details Digit",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "933436696c12ccf2"
+  },
+  {
+   "title": "Trend Micro data breach: Microsoft IIS NemesIIS flaw",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMVBkQkd6R1BPX1RLTjc1bFlFbks0LWlwWThSZlNOSDBRRXVvQ3dGLXo4SkJJZHN2NzFVZUFYWTh5WHNSdmxCVXpQMk9vX1NhaXI3TzlYbERjQlNIYkV5OWJHbzdYQTExVjNWejdYc0ZXOU1WdERwQkN6MFRuaVJDU3JQWHlGMXpEcGNIWlhlZFpQcWxlOEtnQUZRZThzclhkODhzdXBvVURRLUMwV2pBYTI1cnVJbERueDhaN2JB?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T07:23:04+00:00",
+   "summary": "Trend Micro data breach: Microsoft IIS NemesIIS flaw KarloBag.eu",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "747c63869f3e678d"
+  },
+  {
+   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-16T07:19:18+00:00",
+   "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "1a7483ef2441f018"
+  },
+  {
+   "title": "0security: Open-source AI security agents",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-16T07:00:57+00:00",
+   "summary": "0security is open-source software that runs AI agents against your code, dependencies and AI applications to find security flaws, then opens pull requests to fix them. Before you read a scan report, learn two of its labels. “Confirmed” sounds final, but it only means the agent, which is a large language model, looked at the bug and decided it was real. “Verified” means 0security tested it. The tool ran a check, in a container cut … More → The post 0security: Open-source AI security agents appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "f44ed28820d90351"
+  },
+  {
+   "title": "Trend Micro says NemesIIS breach exposed partner portal passwords",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9wMzM1ajJiRTFlTGVhblJxcFdQVlVyUlBMYnZaaXhsMlhfcUt2WGhOX1YyNFZ5SHp2SDlnTVExWmtPYlE2?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T06:31:09+00:00",
+   "summary": "Trend Micro says NemesIIS breach exposed partner portal passwords Digg",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "357dabb003f58445"
+  },
+  {
+   "title": "One in ten chats with Google’s AI is about work, and your security team may not know",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/google-ai-use-at-work/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-16T06:30:10+00:00",
+   "summary": "Google sorted 60 million interactions with its AI tools by the kind of task people brought to them, and some of those tasks came straight from the office. People worked on contract paperwork, financial data and software, using products that sit outside Google’s enterprise accounts. Companies that approved one AI tool and assume their staff stick to it are the ones exposed. When an employee pastes a contract into a personal account, the security team … More → The post One in ten chats with Google’s AI is about work, and your security team may not know appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "0409798d08b4943f"
+  },
+  {
+   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+   "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-16T06:26:32+00:00",
+   "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It lives in XML DB, a built-in part of the database that handles web requests and",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "14465fb702c69ef8"
+  },
+  {
+   "title": "How to secure employee-built AI apps without banning them",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-16T06:00:47+00:00",
+   "summary": "In this Help Net Security video, Joshua Crumbaugh, CEO of PhishFirewall, discusses how to secure employee-built AI apps. He starts with an app made by a vice president who was not a software developer. People across the company used it, and it connected to almost every company data source. It had no threat model, security assessment, or penetration test. Crumbaugh says banning employee-built apps is the wrong lesson. Crumbaugh worries less about the code than … More → The post How to secure employee-built AI apps without banning them appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "08ce49323d12dd7b"
+  },
+  {
+   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-16T05:46:48+00:00",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-123903"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "7241a00f6fb491b0"
+  },
+  {
+   "title": "Cyberattack attribution has a consistency problem",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/cyber-threat-alliance-report-cyber-threat-attribution/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-16T05:30:47+00:00",
+   "summary": "Companies that investigate who is behind cyberattacks have settled on similar rules for weighing evidence, while their labels, scoring methods and frameworks still differ enough to make one vendor’s attribution hard to line up with another’s, according to a joint report by the Cyber Threat Alliance (CTA) and the Stimson Center. The CTA is a group of cybersecurity companies that share threat information with each other. Four of its members (Palo Alto Networks Unit 42, … More → The post Cyberattack attribution has a consistency problem appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "33bb5d46865e2bd0"
+  },
+  {
+   "title": "Trend Micro Data Breach Exposes Customer Credentials in Ongoing NemesIIS Attacks",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01NllZTE1yX3RnZW90LUNRRTZGVFN4MXFaUUVrdVBkNzNDMEFVNm1VSHc3MHpwdUVCZjFOQjJleXp6NGxOa2tROUR6S3NibVY0R29NMHdDODVoZ9IBX0FVX3lxTFAxd1lZN0VScXZPNlZ5STl6ZzRMWWNhSXVqT1JISko4OHBLcFZpRnRzckJwSnI2Qk54RDJFekEzWFNCU2ZkOTEyamdib2RUWlp5NlJJczZJSU45NWVSTlQw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T05:23:21+00:00",
+   "summary": "Trend Micro Data Breach Exposes Customer Credentials in Ongoing NemesIIS Attacks GBHackers News",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "3c6946e917bf1c6c"
+  },
+  {
+   "title": "NemesIIS attack hits Trend Micro Japan and exposes partner credentials",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHl1NXlCUXJGWDg1NDB6eWxsbEhjSExkOXVhSDJJa3RQRWMyaW0yeV9GSW5hUFg1Y2c4X2kyVTFBbjhDMVQwc1FGX05IRFh2ZnIzM1d5SmE3d0tOME1iX1hvV3dzZkJ4ek03UDBkaUhOMjZYWXpRZUtPc0EzTjJvZFk5aWpoRF9mb01tRExUajFzNHZDdjNJeHlkQzZHUDVT?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T05:01:47+00:00",
+   "summary": "NemesIIS attack hits Trend Micro Japan and exposes partner credentials news.lavx.hu",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "fb17311c4fe6e465"
+  },
+  {
+   "title": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-16T05:00:17+00:00",
+   "summary": "AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to the Uncharted Workspace. The software also issued more than half of all shell commands across the monitored enterprise endpoints, performing tasks ranging from software installation and file management to cloud administration. The company analyzed anonymized data collected throughout 2026 from more than 10,000 enterprise endpoints … More → The post Unapproved AI commands wipe directories, drop…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "9bbc09d9c0176dbf"
+  },
+  {
+   "title": "Trend Micro Says NemesIIS Attack Exposed Partner Data in Japan",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyOEJrellQRlFaMFVGMGZoM21iQ2RBWUlGOUN6d0YybURZT1NZMDYyWkxpYnR5d3VpRzdPNDVRZHZMeWlhX0FtWEh1Q2dpQWFQaVBYaW1KX1JmRjA?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T04:31:00+00:00",
+   "summary": "Trend Micro Says NemesIIS Attack Exposed Partner Data in Japan www.tokenpost.com",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "ff450886f3fd7488"
+  },
+  {
+   "title": "Trend Micro says NemesIIS attack exposed partner data on a Japanese server",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uaEFsNUdiNi1IZHZDLVJaREhIdU1MenFZQmhJWjVsWkFKQ01NMlJUc0pQQmJFSmszampWLUExaExyYWlqTnhlV1l6MGpLdk5YemNoTU9lemxINnM2ZUFtRTFHbldBbzJ3UkpHd1Blb0M5cWRYMVRJ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T04:26:09+00:00",
+   "summary": "Trend Micro says NemesIIS attack exposed partner data on a Japanese server Crypto Briefing",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "f9c0c66d582794ae"
+  },
+  {
+   "title": "Trend Micro NemesIIS breach: exposed data explained",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNDVSNHpzRUxJd2Q1VE5JZ2QzNHdNblRDOGpJMEdjZGx4dEJnNGNQcDJiZ3UzQW9hQ3RCY2NEZVVNcUdVRjVzSkpQa2E5azFHTGMzeU9GZEhBb0taVEdwYl9vMWtGb29UcGZfWjAtUFBkczlHakc2eWhSbWVkaGtreUFtRUZ6UFRkNGVPWEg2NGVWUjVH?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T04:17:36+00:00",
+   "summary": "Trend Micro NemesIIS breach: exposed data explained NeoTeo",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "493aae5fc5645a48"
+  },
+  {
+   "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOGZFaHJ0SFVpN2xFZDVCdDd0TGJHeWpnQ1hmcnBqOGxpeDd6bEpUbU5ORVZXcnpVNDBTaE4weWNvaG1IYjZ2ZjNudFREd0dBRjRucjQ2S21zRU9kZE5GeEc1ZXBFX05sblFnSkpEc3VaYnJuSlBpN25sdDFLV2gyZTZqSFlfU1Y0VTRla3REYlNzWm9qYTI0aG1ZRlNXVzNsaTBOaURsYWFkNGNGa2xJUHJ2empvLWlDVnhjNnA4MVZyZW9rOXNqejAxaw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T03:50:45+00:00",
+   "summary": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack The Register",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "c3fdb1cb8b9e3a9f"
+  },
+  {
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "source": "Krebs on Security",
+   "kind": "news",
+   "published": "2026-12-16T03:00:29+00:00",
+   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "8d286c5d2a39445b"
+  },
+  {
+   "title": "Trend Micro Suffers Customer Data Breach, Including Login Passwords",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HREU1RWV3WG1nVXJ0NDNYdTdqRVRQQUdHVUlHTlRtQVgtSVBqZnBJSW42ZkswZmJhNEU1b3EzbnY3Nm9PU1lLY0tGRlFudExSWEhwU252Ylo?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T01:20:00+00:00",
+   "summary": "Trend Micro Suffers Customer Data Breach, Including Login Passwords ASCII.jp",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "0c04ad0277a6aeed"
+  },
+  {
+   "title": "Trend Micro discloses data breach following widespread Microsoft IIS NemesIIS attacks",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTGQ1YUNyREh4SllyWERVSzFvRjFVR2FpSkxSM2xiNmIxZmxwclFmX1J1ZjhyWExFZEo2S1JlVzI0WXM1SFIxdUZFbnN5VzRYMVVhSDNyUTRnUFNnal96S1BfTkZMTG5vSVJVTklmNFkycnNpc1pQYTNsZHlYTTBxM0NiSi1GbW56Zl9UZFAydXVXYU8yWVg4SVVsVlBIVUVnSXYwcTlNMjFMWkNXRURyRFRxSWppT0ZBR3c3ZGM1WXBNZzZkYWI3UVJCMnFjSDhxQm1OU01yeG3SAdQBQVVfeXFMTXMzcUQzZ0gwNEdkT0NoTm52N3RiSHJiTl9PQU1mQjVOSDVhVE9sNFBDYWIyRG1jYzZLN1ZBc1A5eVVLeUhRcWFhQV9abmRSSjBSMkRoV2xKZVZUSTZBVDAtN3FPVmx1cXZDQXl4VDhPUEZrSno0M09XLVIxdzhsZzB1OVFDbzNTZXd2MExwWEJzWVlfMjhoeEZrMGJwQlNUbkZmZUxwbWFDZ25oMkV1VFNoeXhlZjFVMlM1czBPcG9ORFg0alRSNm9nWUszNFFHYXYzV2g?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T00:46:40+00:00",
+   "summary": "Trend Micro discloses data breach following widespread Microsoft IIS NemesIIS attacks TechGig",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "140d77cf5265078f"
+  },
+  {
    "title": "Trend Micro discloses data breach following widespread Microsoft IIS NemesIIS attacks",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONldhVVEycFVNS0pzN285OFprM2JpYUkxbXBBNVRia19rUUdORVNHV0R0Z1VwOHVYdDFVeldPWlBXbG1JTnc1c3g2VHFLT1RpZWlGMm1LZkVNWE02X1d0YnBzRkR4dkFRZDFsVi1xcmZCY2phWmFDanZoeUdZbjlRUGJfMm50YVdVLVFrVG5wbTNrSndBejRqa195R3BRdTJXSDMxekNHVzhlMmVDR2w4RlpDWUtaVkN2dVI5LXBBdFZ4bTYyX194SDhRRzZ2amxhUEZWd1BsakZqMHdOMzBDS09OVWpxbXZFWHZOemwzdVZiN2YtVG9oay1BbVdNbndYdTNCRNIB1AFBVV95cUxNczNxRDNnSDA0R2RPQ2hObnY3dGJIcmJOX09BTWZCNU5INWFUT2w0UENhYjJEbWNjNks3VkFzUDl5VUt5SFFxYWFBX1puZFJKMFIyRGhXbEplVlRJNkFUMC03cU9WbHVxdkNBeXhUOE9QRmtKejQzT1ctUjF3OGxnMHU5UUNvM1Nld3YwTHBYQnNZWV8yOGh4RmswYnBCU1RuRmZlTHBtYUNnbmgyRXVUU2h5eGVmMVUyUzVzME9wb05EWDRqVFI2b2dZSzM0UUdhdjNXaA?oc=5",
    "source": "Google News: TrendAI",
@@ -87,12 +543,12 @@
    "id": "4ec81b33cb1a9fdb"
   },
   {
-   "title": "Trend Micro discloses partner portal data breach following NemesIIS attacks",
+   "title": "Trend Micro discloses a partner portal breach after NemesIIS attacks",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVTlFSXA0clVWN1BBY2tVSEEyYTdKNFh5R182RGtCdWg5NkFNM2MzM18taGJZcWlUSFVXWXFxYVJLbUFsUTd2Rlg3UzhrLTVmYnhYYnNiYWtTVk56RDRqcTV1Ym1URm1WWDUzUi13dUYya2F4WEttWWp5ZW1Ld0xLWTVMNEt5SkFPZ0d5cVhSandmb1M1U0FyX2lxN3Y?oc=5",
    "source": "Google News: TrendAI",
    "kind": "news",
    "published": "2026-12-15T23:19:05+00:00",
-   "summary": "Trend Micro discloses partner portal data breach following NemesIIS attacks MLQ.ai",
+   "summary": "Trend Micro discloses a partner portal breach after NemesIIS attacks MLQ.ai",
    "region": "",
    "vendors": [
     "trendai"
@@ -262,6 +718,27 @@
    "own_vendor": "",
    "first_seen": "2026-12-16T03:01:06.010341+00:00",
    "id": "6ffc6b38cf172c4b"
+  },
+  {
+   "title": "Trend Micro Incorporated (TMICF) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Xb015SWRaY0EtRE9ERmExQS1zdE9mMXYyUWg3VHM4dl9SdlctNHZhV0otZWU3TmhDcnRCQVFJM2pxbmRIV3U0V2FMNzBSMmMtYldOTlRMU3RRS3JGTTQ0c196MzRMUQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-15T20:46:31+00:00",
+   "summary": "Trend Micro Incorporated (TMICF) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "bda05120915fbcc6"
   },
   {
    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
@@ -719,6 +1196,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-15T16:45:50.961780+00:00",
    "id": "5ba57fb4012e04d1"
+  },
+  {
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-15T16:18:25+00:00",
+   "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T08:02:08.719153+00:00",
+   "id": "1e485053084d8748"
   },
   {
    "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
@@ -3039,7 +3533,7 @@
    "id": "2e4e0e7733c5d12f"
   },
   {
-   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
    "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
    "source": "The Hacker News",
    "kind": "news",
@@ -5550,7 +6044,7 @@
    "source": "Tenable Blog",
    "kind": "research",
    "published": "2026-12-11T00:00:31+00:00",
-   "summary": "CVE-2026-105519 is a zero-day vulnerability in Microsoft Internet Information Services (IIS) that Microsoft says could let an unauthenticated attacker get around certain application access restrictions and, in the worst case, run code remotely. Key Takeaways CVE-2026-105519 is a Critical-rated remote code execution vulnerability in IIS with a CVSSv3 score of 8.1. As of December 10, 2026, Microsoft lists CVE-2026-105519 as exploited, and CISA has added it to its Known Exploited Vulnerabilities (KEV) catalog. Microsoft fixed CVE-2026-105519 in out-of-band Windows updates released December 10.…",
+   "summary": "CVE-2026-105519 is a zero-day vulnerability in Microsoft Internet Information Services (IIS) that Microsoft says could let an unauthenticated attacker get around certain application access restrictions and, in the worst case, run code remotely. Change log Update December 15: The blog has been updated to include a statement on whether Tenable products are affected by CVE-2026-105519. It also updates the Current status table to show that Tenable has released plugins for this vulnerability. Click here to review the change log history Update December 15: The blog has been updated to include a…",
    "region": "",
    "vendors": [
     "tenable"
@@ -7278,7 +7772,7 @@
    "source": "Tenable Blog",
    "kind": "research",
    "published": "2026-12-09T12:04:16+00:00",
-   "summary": "NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and security vendors report exploitation in the wild. Change log Update December 11: The blog has been updated to include Microsoft's December 11 report on NemesIIS exploitation, which says many of the attacks it observed used an agentic offensive framework called ARTEX. It also includes Microsoft's new patching and mitigation guidance. Click here to review the…",
+   "summary": "NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and security vendors report exploitation in the wild. Change log Update December 15: The blog has been updated to include reports of ransomware deployed through NemesIIS exploitation and of NemesIIS attacks on U.S. government servers. It also updates the Huntress exploitation counts and includes Unit 42's finding that a server that no longer responds to NemesIIS…",
    "region": "",
    "vendors": [
     "tenable"
@@ -7288,7 +7782,7 @@
     "CVE-2026-142748"
    ],
    "tags": [
-    "ai_security",
+    "breach",
     "severe"
    ],
    "cvss": null,
