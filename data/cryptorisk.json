@@ -1,6 +1,36 @@
 {
  "alerts": [
   {
+   "level": "warning",
+   "title": "Binance Moves to Establish Local Exchange in Ukraine, Plans License Application Next July",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83WWVHTFBLa3B3S01yYjVhVFZkOE1BdkluazR4c2ZaQ1VScERZSW9SeThKREUxaHdoOS16cjNRN3VEMF9fZnI2cnVlVHF3RkFHX3FVVlVab1ZYSFpoQ3NDLURQQl81bElTeUotWHkxNld0SDBTa1E?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-17T06:35:00+00:00",
+   "reason": "Binance: License",
+   "id": "d9afdfb020353557",
+   "first_seen": "2026-12-17T07:13:55.208776+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:legal"
+  },
+  {
+   "level": "critical",
+   "title": "Former Binance Security Member Shares Details on 2019 Hack",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUm9fT2dXR3lYSW05U0dyMkNiWWNDZ3BPYmh0YWVwYjlFQXNuOGJZWm5rbnFTODFjTVp4N1VSLVZrYnNadlNkdlNIWXFXWkx3RjhrTHJRejRGNm13aTY2ZkVuZUpTZ0JmR2d5OFFwN1VsX0RjaHNOeWJMSlJHa3pOUlhQbDhmLVpGbTZB?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-17T01:18:23+00:00",
+   "reason": "Binance: Hack",
+   "id": "929b7f616f99e886",
+   "first_seen": "2026-12-17T07:13:55.208776+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "critical",
    "title": "Why Binance Hackers Couldn’t Steal Cardano’s ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTFNrbWtJVzNRblFSOV92dWdnWWE3TDdZekRENUV5cUVyWThEQ09zd1VqTVJlekVLbEZXdFo3LTZzVG0zdjI4MExMbzdGcF8wX0xnYjFwSnFqbmhxbmpybndneXg3ZVFUMUhZRnZqdFVQZ0VHWTcwa0ZSd01VNmtoUXBnSVZiYWpwR2lsX2VNOG9SSVF6RFhJ?oc=5",
