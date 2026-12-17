@@ -1,6 +1,437 @@
 {
  "items": [
   {
+   "title": "Hostile Harbor: The Phishing Kit That Takes Over Microsoft 365 Accounts in 18 Seconds",
+   "url": "https://blog.checkpoint.com/email-security/hostile-harbor-the-phishing-kit-that-takes-over-microsoft-365-accounts-in-18-seconds/",
+   "source": "Check Point Blog",
+   "kind": "research",
+   "published": "2026-12-17T21:16:33+00:00",
+   "summary": "A familiar email, a link that starts on a trusted domain, and an automated account takeover that survives a password reset. Phishing emails are getting harder to spot because the links in them increasingly look, and start out, legitimate. Hostile Harbor, a phishing kit documented in mid-December and covered by outlets including Cyber Security News and BleepingComputer, is a clear example. It is an adversary-in-the-middle (AitM) kit that relays real Microsoft 365 sign-ins, captures the session, and then scripts the takeover. In as little as 18 seconds after its first sign-in, it registers an…",
+   "region": "",
+   "vendors": [
+    "checkpoint"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "deal"
+   ],
+   "cvss": null,
+   "own_vendor": "checkpoint",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "797f3aefbafc6c3b"
+  },
+  {
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-17T20:19:23+00:00",
+   "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "03ae1b5cd9473d93"
+  },
+  {
+   "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+   "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-17T20:02:05+00:00",
+   "summary": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say. The update also adds support for dictation in 60 languages, live translation on smartphones, and a voice mode that creates presentations or documents while you keep talking. The article Claude's new Quick Write feature lets you dictate into almost any desktop app appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "f6b630bb46eb110e"
+  },
+  {
+   "title": "CVE-2026-131524: Frequently asked questions about the Cisco Secure Firewall ASA and FTD VPN web server RCE vulnerability",
+   "url": "https://www.tenable.com/blog/cve-2026-131524-frequently-asked-questions-about-the-cisco-secure-firewall-asa-and-ftd-vpn-web",
+   "source": "Tenable Blog",
+   "kind": "research",
+   "published": "2026-12-17T19:59:23+00:00",
+   "summary": "CVE-2026-131524, a maximum severity heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD Software, could allow an unauthenticated attacker to execute code as root, and Cisco says it has been exploited in the wild. Key takeaways CVE-2026-131524 is a CVSS 10.0 heap-based buffer overflow in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software that an unauthenticated, remote attacker could use to execute arbitrary code as root. Cisco says it learned of attacks exploiting the…",
+   "region": "",
+   "vendors": [
+    "tenable"
+   ],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "tenable",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "2af7db19a0876c7c"
+  },
+  {
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T19:48:21+00:00",
+   "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "abc6c2fe5d52cfc4"
+  },
+  {
+   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+   "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-17T19:33:00+00:00",
+   "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "06bbc34dee48f38c"
+  },
+  {
+   "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+   "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-17T19:25:53+00:00",
+   "summary": "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business. Meanwhile, a wave of intrusions exploiting a Microsoft IIS vulnerability has affected around 80 US agencies, including NASA and the Justice Department. Forensic findings on who was behind the attacks and whether they accessed any data are still pending. The article Suspected AI-powered cyberattacks continue to hit the private sector and US government appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "eb2ab897672328d3"
+  },
+  {
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-12-17T19:24:18+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "826ff95d406e8277"
+  },
+  {
+   "title": "Redis suffers security breach exposing customer database backups",
+   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-17T19:24:00+00:00",
+   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "2dd4c3192c332eab"
+  },
+  {
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T18:55:47+00:00",
+   "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "dc804eb1f524e344"
+  },
+  {
+   "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+   "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-17T18:39:41+00:00",
+   "summary": "Anthropic has published hundreds of hypotheses in biology generated by AI agents as part of its \"Claude Conjectures\" program and is offering researchers $120,000 to test them. To come up with the ideas, the agents comb through scientific papers and raw data while analyzing DNA segments up to 64,000 letters long. Anthropic is challenging AI critics on a key question here: Can LLMs initiate, guide, and possibly even carry out large parts of meaningful research? The article Anthropic publishes hundreds of AI-generated biology hypotheses appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "177994699de4b1b4"
+  },
+  {
+   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+   "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-17T18:35:51+00:00",
+   "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "1f016bd4d8b27df1"
+  },
+  {
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-12-17T17:52:43+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "f4110be563fa6a85"
+  },
+  {
+   "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+   "url": "https://therecord.media/canada-alberta-cyberattack-data",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-17T17:45:00+00:00",
+   "summary": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "1fb003b9e78fd3a0"
+  },
+  {
+   "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+   "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-17T17:41:20+00:00",
+   "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network. AWS, Infineon, and Universal Robots are already testing MHS, with an open-source release planned for the first half of 2027. The article Arm and Anthropic want one standard for AI agents in robotics and industry appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "758ae1dccfc5f5eb"
+  },
+  {
+   "title": "Germany sends Android device alerts to Keenadu malware victims",
+   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-17T17:32:37+00:00",
+   "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "099115c88672f3f0"
+  },
+  {
+   "title": "Supercharge your security program with open-source agentic AI: Meet the winners of the 2026 Agentic Cyber Awards",
+   "url": "https://www.tenable.com/blog/meet-the-2026-agentic-cyber-award-winners",
+   "source": "Tenable Blog",
+   "kind": "research",
+   "published": "2026-12-17T17:30:00+00:00",
+   "summary": "Discover how the winning open-source AI agents, skills, and MCP servers of the inaugural Agentic Cyber Awards can help your team codify security expertise, empower AI to reason across your security data, and orchestrate multi-step agentic workflows end-to-end. Key takeaways The Agentic Cyber Awards celebrate the security pros building open-source AI tools. The inaugural awards recognize four open-source AI builds, one community champion and one industry partner advancing collective cyber defense. Match the winning AI agents, skills, and MCP servers to your security workflows today. Use…",
+   "region": "",
+   "vendors": [
+    "tenable"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "tenable",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "3e1a64a341169742"
+  },
+  {
+   "title": "Google Finance lands on iPhone with AI answers about your portfolio",
+   "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-17T17:00:48+00:00",
+   "summary": "iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app. The article Google Finance lands on iPhone with AI answers about your portfolio appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "f3dbced320f5f4f1"
+  },
+  {
+   "title": "Global post-election report",
+   "url": "https://openai.com/index/global-post-election-report",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-17T17:00:00+00:00",
+   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "7379159793efdd5e"
+  },
+  {
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "source": "Google AI Blog",
+   "kind": "ai",
+   "published": "2026-12-17T17:00:00+00:00",
+   "summary": "EmbeddingGemma for Biomedicine",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "68b223ca4c39b4c8"
+  },
+  {
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "source": "Google AI Blog",
+   "kind": "ai",
+   "published": "2026-12-17T17:00:00+00:00",
+   "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "839530fbda4853bd"
+  },
+  {
+   "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+   "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-17T16:53:32+00:00",
+   "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. The device, expected to cost more than $300, is also being repositioned for business customers. OpenAI's dream of a mass-market smartphone successor is giving way to the less glamorous realities of enterprise sales. The article OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "supply_chain"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "f8177dcc2278e6aa"
+  },
+  {
    "title": "PHP fixes two critical RCE flaws in Apache mod_php",
    "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
    "source": "BleepingComputer",
@@ -440,6 +871,27 @@
    "id": "2e03aaba0f348147"
   },
   {
+   "title": "[R1] Stand-alone Security Patch Available for Tenable Security Center Versions 6.8.0, 6.9.1, 6.10.0: SC-202612.1",
+   "url": "https://www.tenable.com/security/tns-2026-44",
+   "source": "Tenable Advisories",
+   "kind": "advisory",
+   "published": "2026-12-17T13:00:37+00:00",
+   "summary": "[R1] Stand-alone Security Patch Available for Tenable Security Center Versions 6.8.0, 6.9.1, 6.10.0: SC-202612.1 Arnie Cabral Thu, 12/17/2026 - 08:00 Tenable Security Center leverages third-party software to help provide underlying functionality. Several of the third-party components ( PHP and the Go toolchain) were found to contain vulnerabilities, and updated versions have been made available by the providers. Out of caution and in line with best practice, Tenable has opted to upgrade these components to address the potential impact of the issues. Tenable Security Center Patch SC-202612.1…",
+   "region": "",
+   "vendors": [
+    "tenable"
+   ],
+   "title_vendors": [
+    "tenable"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "1cfacb5124dc93e1"
+  },
+  {
    "title": "Germany commandeers Android malware to alert victims to device infections",
    "url": "https://therecord.media/germany-android-malware-infection",
    "source": "The Record",
@@ -637,19 +1089,271 @@
    "source": "CISA Advisories",
    "kind": "advisory",
    "published": "2026-12-17T12:00:00+00:00",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All +…",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All +…",
    "region": "",
    "vendors": [],
    "title_vendors": [],
    "cves": [
-    "CVE-2026-1234",
-    "CVE-2026-12345"
+    "CVE-2026-155310",
+    "CVE-2026-155311"
    ],
    "tags": [],
    "cvss": null,
    "own_vendor": "",
    "first_seen": "2026-12-17T16:45:00.931699+00:00",
    "id": "cbc26c00e41a1c54"
+  },
+  {
+   "title": "Inductive Automation Ignition",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-146833…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-146833"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "5947cea23992d20f"
+  },
+  {
+   "title": "Lantronix Inc. EDS5000",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware <2.3.0.1R1 (CVE-2026-147700) CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server Firmware 1 Vulnerability Improper Link Resolution Before File Access ('Link Following') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing, Information Technology…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-147700"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "f55ad5cd998fa802"
+  },
+  {
+   "title": "DPS Telecom NetGuardian832-G5",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469, CVE-2026-149190) CVSS Vendor Equipment v3 9.8 DPS Telecom NetGuardian832-G5 12 Vulnerabilities Stack-based…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-134590",
+    "CVE-2026-134906",
+    "CVE-2026-134911",
+    "CVE-2026-140328",
+    "CVE-2026-140438",
+    "CVE-2026-140439",
+    "CVE-2026-141678",
+    "CVE-2026-144494",
+    "CVE-2026-144495",
+    "CVE-2026-146742",
+    "CVE-2026-146745",
+    "CVE-2026-146852",
+    "CVE-2026-147462",
+    "CVE-2026-147468",
+    "CVE-2026-147469",
+    "CVE-2026-149190"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "ea5b4978a794cbec"
+  },
+  {
+   "title": "Tenda Technology Co. HG15",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT <=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410) CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT 2 Vulnerabilities Use of Hard-coded Credentials, Hidden Functionality Background Critical Infrastructure Sectors: Communications, Information Technology…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-134905",
+    "CVE-2026-146410"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "1dee270ca712a07d"
+  },
+  {
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-133146",
+    "CVE-2026-151754",
+    "CVE-2026-154269"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "608a7b5f5d6998f3"
+  },
+  {
+   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing Countries/Areas Deployed: Worldwide…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-147761"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "bb877131d17d087f"
+  },
+  {
+   "title": "Tycon Systems TPDIN-SC48-20",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 () CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication for Critical Function, Improper Verification of Cryptographic Signature, Use of Hard-coded…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "2953cf3dbc3396bf"
+  },
+  {
+   "title": "Netis Systems MW5360",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE-2026-144285) CVSS Vendor Equipment v3 10 Netis Systems MW5360 Router 1 Vulnerability Hidden Functionality Background Critical Infrastructure Sectors: Commercial Facilities, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-144285"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "0f2ed5b9666dd614"
+  },
+  {
+   "title": "LPD-MAX LPD-503",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function Background Critical Infrastructure Sectors: Critical Manufacturing, Chemical Countries/Areas Deployed: Worldwide Company Headquarters Location: Australia Vulnerabilities CVE-2026-123793 An unauthenticated attacker can fully view and…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-123793"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "0b45e1f95ce7d1d2"
+  },
+  {
+   "title": "KEV: Barracuda Networks Email Security Gateway (ESG) — Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+   "source": "CISA KEV",
+   "kind": "kev",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "CVE-2026-151754 added to CISA's Known Exploited Vulnerabilities catalog on 2026-12-17. Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (federal due date 2026-12-20).",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-151754"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "5f9eac6d621aeefb"
+  },
+  {
+   "title": "KEV: Drupal Core — Drupal Core Missing Authorization Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+   "source": "CISA KEV",
+   "kind": "kev",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "CVE-2026-154269 added to CISA's Known Exploited Vulnerabilities catalog on 2026-12-17. Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (federal due date 2026-12-20).",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-154269"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "b31336a0b80f216b"
+  },
+  {
+   "title": "KEV: Ping Identity PingAM — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+   "source": "CISA KEV",
+   "kind": "kev",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "CVE-2026-133146 added to CISA's Known Exploited Vulnerabilities catalog on 2026-12-17. Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (federal due date 2026-12-20).",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-133146"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "549ea2e5d4c9fd71"
   },
   {
    "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
@@ -5415,6 +6119,29 @@
    "own_vendor": "",
    "first_seen": "2026-12-15T16:45:50.961780+00:00",
    "id": "ba2aeecae33d96a7"
+  },
+  {
+   "title": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mdk5nSC15c2E0ZkRxTGcxbC1XeHowZWNVRUVsOE9BQ3RmN2R5VDFtM001cVo2Z1RVbUprTjQ3aEZEWThSTE1EYjNRVXBnaEpONnZHVFp4QTZoLWZHU1NBRHh2ZW7SAYgBQVVfeXFMTjB5WTItZnVuQjFWR1NSdE5pamVvZDl6dE1YdkFtMzdMZ2x2UF9lcl9SZm5VRzZTcEtEUWdZNmJFZk1BaU9COVZXUm1tUlZ4cTBQVUJPSnlHYjUyd2QyZ0J1N2JuZzNXbzA3VkIwSV9MekhSNUtVYjhLekt1TnRpYlJva05kVGhxeg?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-15T15:38:40+00:00",
+   "summary": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack CyberSecurityNews",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T21:23:52.690658+00:00",
+   "id": "d31fd6d4700ebad5"
   },
   {
    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
