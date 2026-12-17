@@ -2,6 +2,36 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "Crypto Theft Reaches Record $10 Billion in 2026, Led by Binance Hack",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RazBUVTl2Z3A3elVQRG04b09KM25LLVdaQ3pmZXNKWWsxb0xOMUFLcXZIYlVnNHJ5akxLdjNMTGZ2V3BQcnVUd2VDZ0ZfdGFQMW9iQ1hQdWlRYWJKN0hDck40cV9WMFowMTQzTlFOZ3NnQQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-17T20:49:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "69e5a6d290c1b23f",
+   "first_seen": "2026-12-17T23:36:11.998174+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Hack Fuels Record US$10 Billion Cryptocurrency Theft in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR2gtNW1WcVJyRHd3RnFKaGdEZFZZbkx2TXJoSTdNbU9ZR2xudlpnX0M2VHJYUGdvMjVTaGhueEdXWmVoWkxxQVgxcU5YVW9KTFFmNkZub1lUZFpxWDhHOWt5MlctbjF5UFRHb3dzTjh4MGVUeUlfREJUYVUwaFhhZG1yTmtTNVVMV2VXU3p1S1ZrajF3RVpvcDJmallXdmt4LTNJWmpxVlrSAbYBQVVfeXFMT1QwQmtWVXEyelFPV0FEZThOQjJXdHd1NnBYVENuSG5KaF92bFU1ZHNoWWFBYVNyRldpRmhZSHlWZ2tnZW9MZUpnQlQzNm1kaDFXTWhEdTYzbnNhVWJKLVA1S2Z1WTBjUFIzYnhhdWdOSkJLWjRCX3FtTFh4NUY2VklkSi1OTksxRjE5cWMwYW96TTZUZnJObEdlVGFlY0s1LXZ4UF93YjdNakpBdldPYnZiZXFEdHc?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-17T19:45:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "e4bf4448b4df44da",
+   "first_seen": "2026-12-17T23:36:11.998174+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQenpuWXExX2RVeWNHaXpPSmtHc0ZSZ01VX0VrZmdiajZFVUFHVnhOV3hTRkNuT1IxOS1yUzdhWHJOSTVBSWNKRmZLWmZMQzZYLXpPY0JpRnNwbWtYOW5qZl9aSmFWY2JwZ21Kb1h3VXQxVkM0eWpjWktkMVJKcUV4Y1lnWXJ6d19hWU9hX1VIajgtZmgyRWtaQWNUQWVBSGI2TFR3OUtuTDVDRU1vVHVTTjMxNkZ6SEV1WnRiVWlVMXlIWUl3ZWpFSTRJTVI?oc=5",
    "source": "Google News: Binance risk",
