@@ -1,6 +1,49 @@
 {
  "items": [
   {
+   "title": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mdk5nSC15c2E0ZkRxTGcxbC1XeHowZWNVRUVsOE9BQ3RmN2R5VDFtM001cVo2Z1RVbUprTjQ3aEZEWThSTE1EYjNRVXBnaEpONnZHVFp4QTZoLWZHU1NBRHh2ZW7SAWpBVV95cUxPb0tOQmttSW5tZUFNcnZaa3dWTEVSd2JpSXV0SGt4NEZCSl9Sa2t4Y0FEeHBqYUZ5Y0tLalJRaVJJMEdMUDZhTDVCVlZYTDR2aDF5b0UwM0puMGthRGRfU2Ztd2Zpd001b19B?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-17T02:10:55+00:00",
+   "summary": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack CyberSecurityNews",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T03:01:06.010341+00:00",
+   "id": "cdbf93fd96c5912a"
+  },
+  {
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-17T01:34:34+00:00",
+   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T03:22:10.870274+00:00",
+   "id": "25817a02b56c0938"
+  },
+  {
    "title": "TrendAI: Economics of cyber attacks shifted by AI - with more to come in 2027",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONFpnV0tORHFYWUxsZ1lIVnNlRGkxemI3LWtMN1dXQURZTzhLV0M5eW1hcEpGYlV1Z3lQNmE4ejdITFRXRUdYY3lGc21QSWdoT1FCNDBPRDJ5b3ZvSkExZ1JYV1U2dHB2b1QtZ3BKX2tCZ0ZOWUhaZDNVSWRST3FLMnQtdlF1ejl5X1RaUEJvTUpOaXg1OC1BdXpwenNBUGF6cTlNSFVSeUNfbk5SQnc?oc=5",
    "source": "Google News: TrendAI",
@@ -2075,6 +2118,29 @@
    "id": "25a08f49ba7909a6"
   },
   {
+   "title": "Trend Micro Inc (TMI.SG) stock price, news, quote and history",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pTV9FZTJOck5YM2lHYWdYeGN2bFNHdkI2Qmp5OG1YQ29lc2xUNC1SeTNNZmpJUERLdE5NdEJqVU9MSmhYdGVKU3dBUElPUG1oeERtbldqN04xV3RFUExhbWJyWQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T10:33:57+00:00",
+   "summary": "Trend Micro Inc (TMI.SG) stock price, news, quote and history Yahoo Finance UK",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T03:22:10.870274+00:00",
+   "id": "231c872228a1b6d6"
+  },
+  {
    "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
    "url": "https://therecord.media/trend-micro-nemesiis-breach",
    "source": "The Record",
@@ -3111,6 +3177,29 @@
    "id": "9e34673561be5565"
   },
   {
+   "title": "Trend Micro Confirms Data Breach After Attack on Vulnerable IIS Server",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWG9adUk5TUhXX0tjUWYyYTZoZkthaUE1SlZ6eVNuNmRSdnd3eUR2UlJzanl3VjAwN2pLckFaUDZ5OVp2YTJEU1NXaGJsNWV5aTdlTmpKajRRNy14aXBoblNJUk9ZQnlyY1dlYzZBWFBCTDZLQjhHRkYzeGhINERFYTJjUlhSUGRsejhURlZkM3c0UUUxTGs1T2xIS1ZfNVZGZU9odnNldGNybWhDLUHSAbMBQVVfeXFMTWE5c2lhd2RXQXZEQWduLW5Bd0xTbzMwX1Jhdl9FYlJqSmJXc2JkOHFiYzRtQzI3U2dPMGFjLVhBR2tMY2dVSmRpRXVQN01ISFdVWFFRc0lEMVd4OUNKNTlDcWVXSHdWNDREQVoyX1FGOUY0RFdEcWJyaE9wUlF4MDA3OHkyeGNJU19ZUGUtazZhTWd3d2dNbm5KUFFyckY1WWZyT0dBa1RvSnM0MFJXbXlIalU?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-15T23:10:56+00:00",
+   "summary": "Trend Micro Confirms Data Breach After Attack on Vulnerable IIS Server TechloMedia",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T03:01:06.010341+00:00",
+   "id": "b052e29ee34bdfac"
+  },
+  {
    "title": "Trend Micro Confirms Partner Portal Leak After NemesIIS Attack",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmFHYVMydEpCVzZuOE1CZU81NjN5R1h1Y2xzX1VsUWhnLWNNcDJPSTBCVl9IS0tNb1lhOHg4ekdtbS05Xy0tTEJhQVhqeWFrYUt3MHVpeVhDdXRiZXI3OVJGSmxPX1BTbDBDVmxMNVVycUtHV2E2aVJNajZNZ2lkbjdDckZGR1IzdGlnOWNxVjd2aFBZR0x4V0h1aWg0dkltTC1CUmwtX013VmFvcFpxNmdYR07SAboBQVVfeXFMTkMteFZZb2hvdUdFYXFQQkpLV1dZeS1iWmhHeXdJd2tTQ05MMGhWZzhSVnV3Q2FJVmIyYk0zTGJGdjB4WXlZVU9nQzhtOWhMcHdLbm03enctR1VZanl6UFRxOS03STZzdDJnWkx2YVZabWczWkFjMlRMTmVxWjlmZnhNeVpreHM4c2cxbWRrNHlONmF3MGFOVWdfQ1o0dGRPQm1lTXlwV2V5bUY5dzhpTktmQzNJMW1xSGJn?oc=5",
    "source": "Google News: TrendAI",
@@ -3324,29 +3413,6 @@
    "own_vendor": "",
    "first_seen": "2026-12-16T03:01:06.010341+00:00",
    "id": "e1941859964e0ead"
-  },
-  {
-   "title": "Trend Micro Confirms Data Breach After Attack on Vulnerable IIS Server",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWG9adUk5TUhXX0tjUWYyYTZoZkthaUE1SlZ6eVNuNmRSdnd3eUR2UlJzanl3VjAwN2pLckFaUDZ5OVp2YTJEU1NXaGJsNWV5aTdlTmpKajRRNy14aXBoblNJUk9ZQnlyY1dlYzZBWFBCTDZLQjhHRkYzeGhINERFYTJjUlhSUGRsejhURlZkM3c0UUUxTGs1T2xIS1ZfNVZGZU9odnNldGNybWhDLUHSAbMBQVVfeXFMTWE5c2lhd2RXQXZEQWduLW5Bd0xTbzMwX1Jhdl9FYlJqSmJXc2JkOHFiYzRtQzI3U2dPMGFjLVhBR2tMY2dVSmRpRXVQN01ISFdVWFFRc0lEMVd4OUNKNTlDcWVXSHdWNDREQVoyX1FGOUY0RFdEcWJyaE9wUlF4MDA3OHkyeGNJU19ZUGUtazZhTWd3d2dNbm5KUFFyckY1WWZyT0dBa1RvSnM0MFJXbXlIalU?oc=5",
-   "source": "Google News: TrendAI",
-   "kind": "news",
-   "published": "2026-12-15T19:48:32+00:00",
-   "summary": "Trend Micro Confirms Data Breach After Attack on Vulnerable IIS Server TechloMedia",
-   "region": "",
-   "vendors": [
-    "trendai"
-   ],
-   "title_vendors": [
-    "trendai"
-   ],
-   "cves": [],
-   "tags": [
-    "breach"
-   ],
-   "cvss": null,
-   "own_vendor": "",
-   "first_seen": "2026-12-16T03:01:06.010341+00:00",
-   "id": "b052e29ee34bdfac"
   },
   {
    "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
@@ -3666,12 +3732,12 @@
    "id": "7a0e6cce6bf176a6"
   },
   {
-   "title": "Trend Micro: Leak via NemesIIS (CVSS 9.8) – What to change",
+   "title": "Trend Micro: Partner portal passwords leaked via NemesIIS – What to do",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mc1gyNFJBUzA0a3I3eDJfS0Jjd2twQ3hubUVHem9KU3M3X0V2R2xEemUxX1p4djNfaVA3NHhncHJaSHdFTnVnOF9oV2hkXzVFdGlSV3dhZEZta0dWTlVEaUFPb3E2Sk1lS0tybmVmUlRoLWl4M0lQNjJR?oc=5",
    "source": "Google News: TrendAI",
    "kind": "news",
    "published": "2026-12-15T16:53:32+00:00",
-   "summary": "Trend Micro: Leak via NemesIIS (CVSS 9.8) – What to change SecNews.gr",
+   "summary": "Trend Micro: Partner portal passwords leaked via NemesIIS – What to do SecNews.gr",
    "region": "",
    "vendors": [
     "trendai"
@@ -3796,29 +3862,6 @@
    "own_vendor": "",
    "first_seen": "2026-12-16T03:01:06.010341+00:00",
    "id": "5276f906dc4f2ced"
-  },
-  {
-   "title": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mdk5nSC15c2E0ZkRxTGcxbC1XeHowZWNVRUVsOE9BQ3RmN2R5VDFtM001cVo2Z1RVbUprTjQ3aEZEWThSTE1EYjNRVXBnaEpONnZHVFp4QTZoLWZHU1NBRHh2ZW7SAWpBVV95cUxPb0tOQmttSW5tZUFNcnZaa3dWTEVSd2JpSXV0SGt4NEZCSl9Sa2t4Y0FEeHBqYUZ5Y0tLalJRaVJJMEdMUDZhTDVCVlZYTDR2aDF5b0UwM0puMGthRGRfU2Ztd2Zpd001b19B?oc=5",
-   "source": "Google News: TrendAI",
-   "kind": "news",
-   "published": "2026-12-15T16:04:02+00:00",
-   "summary": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack CyberSecurityNews",
-   "region": "",
-   "vendors": [
-    "trendai"
-   ],
-   "title_vendors": [
-    "trendai"
-   ],
-   "cves": [],
-   "tags": [
-    "breach"
-   ],
-   "cvss": null,
-   "own_vendor": "",
-   "first_seen": "2026-12-16T03:01:06.010341+00:00",
-   "id": "cdbf93fd96c5912a"
   },
   {
    "title": "Trend Micro discloses data breach after NemesIIS attacks",
@@ -8667,6 +8710,25 @@
    "own_vendor": "",
    "first_seen": "2026-12-14T08:49:32.002990+00:00",
    "id": "e9e709dd7903baff"
+  },
+  {
+   "title": "Aussie retailers let AI agents off the leash as controls lag",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ2pKcTFoSGtBVnpnWm01R3FjcTVNUGZwNV92VTBjR0NWdU40RnQzU1VrQ2lTQnlVWnJpb25kWGdUWnV0aktWZ241TFJSYzEtYnpIM3pOYjJJZFUtLTBLUzZ2UmRRRl9fNmdLM3FfZ2xQNExwQUxrSkMtdmwycFl1c0REOXhoTUUyUG9XNA?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-12-10T22:46:17+00:00",
+   "summary": "Aussie retailers let AI agents off the leash as controls lag Pet Industry News",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T03:22:10.870274+00:00",
+   "id": "7620229da5052e3f"
   },
   {
    "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
