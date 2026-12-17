@@ -1,12 +1,69 @@
 {
  "items": [
   {
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-12-17T22:51:03+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T23:36:31.850110+00:00",
+   "id": "59f1bf3e6f68d026"
+  },
+  {
+   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-17T22:35:32+00:00",
+   "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T23:36:31.850110+00:00",
+   "id": "45b9ec9960f02c63"
+  },
+  {
+   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-17T21:30:07+00:00",
+   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T23:36:31.850110+00:00",
+   "id": "166f2de1005adfa4"
+  },
+  {
    "title": "Hostile Harbor: The Phishing Kit That Takes Over Microsoft 365 Accounts in 18 Seconds",
    "url": "https://blog.checkpoint.com/email-security/hostile-harbor-the-phishing-kit-that-takes-over-microsoft-365-accounts-in-18-seconds/",
    "source": "Check Point Blog",
    "kind": "research",
    "published": "2026-12-17T21:16:33+00:00",
-   "summary": "A familiar email, a link that starts on a trusted domain, and an automated account takeover that survives a password reset. Phishing emails are getting harder to spot because the links in them increasingly look, and start out, legitimate. Hostile Harbor, a phishing kit documented in mid-December and covered by outlets including Cyber Security News and BleepingComputer, is a clear example. It is an adversary-in-the-middle (AitM) kit that relays real Microsoft 365 sign-ins, captures the session, and then scripts the takeover. In as little as 18 seconds after its first sign-in, it registers an…",
+   "summary": "A familiar email, a link that starts on a trusted domain, and an automated account takeover that survives a password reset. Phishing emails are getting harder to spot because the links in them increasingly look, and start out, legitimate. Hostile Harbor, a phishing kit documented in mid-December, is a clear example. It is an adversary-in-the-middle (AitM) kit that relays real Microsoft 365 sign-ins, captures the session, and then scripts the takeover. In as little as 18 seconds after its first sign-in, it registers an authenticator the attacker controls. Published reports tie the kit to more…",
    "region": "",
    "vendors": [
     "checkpoint"
@@ -2396,6 +2453,27 @@
    "own_vendor": "",
    "first_seen": "2026-12-17T00:55:10.824996+00:00",
    "id": "dbb8b077e2f63c73"
+  },
+  {
+   "title": "Trend Micro struggles to cash in on blitz of Japan cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWJXSkRTYnZrQmRtNWVfMGFPTHVxWkJwdUNiS2JJc2ZuandVdTB1Vl9HNnhkV1VvWkplZ190RXRCMkJDWUJCWGZza19hRjVOeXV1cDVuTXdFQTZ4UG41OUZ4cTBrdU82TnhZMGhndG5kTVAzYlFyVlBWNHBjNnZNdlUtQmozNXMyZDJpcWM2RmFsSklhLWFIX0hWUFJYM3VGc0N6VWZrRzBsbzhEX1NxVA?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T21:05:00+00:00",
+   "summary": "Trend Micro struggles to cash in on blitz of Japan cyberattacks Nikkei Asia",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T23:36:31.850110+00:00",
+   "id": "adf69449781de3bd"
   },
   {
    "title": "Warner plans AI focus as Senate Intel Committee chair",
@@ -7651,6 +7729,29 @@
    "own_vendor": "",
    "first_seen": "2026-12-14T22:29:09.533736+00:00",
    "id": "91f25bb73689731a"
+  },
+  {
+   "title": "Orchestrated Mass Exploitation of NemesIIS (CVE-2026-142748)",
+   "url": "https://www.f5.com/labs/articles/orchestrated-mass-exploitation-of-nemesiis-cve-2026-142748",
+   "source": "F5 Labs",
+   "kind": "research",
+   "published": "2026-12-14T21:14:00+00:00",
+   "summary": "Learn why mass exploitation never materialized for php2shell and its ilk after the emergence of critical vulnerabilities in Web stack software during the fourth quarter of 2026.",
+   "region": "",
+   "vendors": [
+    "f5"
+   ],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "f5",
+   "first_seen": "2026-12-17T23:36:31.850110+00:00",
+   "id": "feb9edfedcbf59fb"
   },
   {
    "title": "Official Windows Mailbird installer compromised to push malware",
