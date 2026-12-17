@@ -1,6 +1,67 @@
 {
  "items": [
   {
+   "title": "TrendAI: Economics of cyber attacks shifted by AI - with more to come in 2027",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONFpnV0tORHFYWUxsZ1lIVnNlRGkxemI3LWtMN1dXQURZTzhLV0M5eW1hcEpGYlV1Z3lQNmE4ejdITFRXRUdYY3lGc21QSWdoT1FCNDBPRDJ5b3ZvSkExZ1JYV1U2dHB2b1QtZ3BKX2tCZ0ZOWUhaZDNVSWRST3FLMnQtdlF1ejl5X1RaUEJvTUpOaXg1OC1BdXpwenNBUGF6cTlNSFVSeUNfbk5SQnc?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-17T00:14:00+00:00",
+   "summary": "TrendAI: Economics of cyber attacks shifted by AI - with more to come in 2027 SecurityBrief Australia",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T00:55:10.824996+00:00",
+   "id": "17fd60b7394b3195"
+  },
+  {
+   "title": "Trend Micro hit by NemesIIS attacks affecting Japanese resource server",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaEV6S3hFRGdueU1aLWhXTGNSWXNrWXVRQWVHQkkwbXhTMldHUHN1dGtzNUJtZ1FpZVROTWptQ1o4NVdrb3pOMDdQN2llUmpQc2oxT3ItZEM5bGFCMk5MQ0FDVHRrMEFNUTZrU1NTUTBJZnBnZFdINlhFV2drSlNlMy00UHhDTFFOVU5PUFBUWmVsRnRrREVjMVhGcTJrYWtLTFJfX29pQ19vTElYMllpSnplQUpKTWpyai1qOGF6QVpKNk52SFl0NmJqN0YwTlNKQkNUbFhBSGV2VmcxcEF1WHlYZWtNSUxZOFRUa25Zc3NqLTBPR3Vz0gHAAUFVX3lxTE1uaEdGd19ZbTE2X0tTNWMyWGxfYkVvYzhHUVdIX2lzb2lRbXBobUdwMUlRejBnLUdqNHNPcHI2cEt2RU5lNExfWEhQOFZsd1ZWcHZaVHpOZ3lpN0F2LWs3UDEyaDVjU0c0QmRRMFVHU1lfeGVLOVVnZFJhcEJnRFhTNkFMUUhKN1VVLW1pbk9LaWg4a3pSeEpPZmV1QnpveWtaODY2azNQandQOUNUc256VzQ4a195UFVuYmg3T0xRNw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-17T00:11:24+00:00",
+   "summary": "Trend Micro hit by NemesIIS attacks affecting Japanese resource server TechGig",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T00:55:10.824996+00:00",
+   "id": "ffb85e8a5d89e399"
+  },
+  {
+   "title": "The Phish That Passed Every Check: What SoftSeal Means For Your Security Strategy",
+   "url": "https://blog.checkpoint.com/email-security/the-phish-that-passed-every-check-what-softseal-means-for-your-security-strategy/",
+   "source": "Check Point Blog",
+   "kind": "research",
+   "published": "2026-12-16T23:31:30+00:00",
+   "summary": "Authenticated phishing that passed SPF, DMARC and ARC shows why a passing check is not proof of trust. For years, security teams have taught users and systems to trust email that passes authentication. In December 2026, Guardio disclosed SoftSeal, a campaign that turned that assumption upside down. Starting in October 2026, attackers used a malicious Microsoft 365 tenant to send an estimated tens of millions of forged emails that impersonated more than 100 brands, including GitHub, Cisco, Accenture, Hilton, American Airlines and UBS, and passed SPF, DMARC and ARC checks. What happened…",
+   "region": "",
+   "vendors": [
+    "checkpoint"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "checkpoint",
+   "first_seen": "2026-12-17T00:55:10.824996+00:00",
+   "id": "9e406f8af9df8015"
+  },
+  {
    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
    "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
    "source": "BleepingComputer",
@@ -18,6 +79,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-16T22:42:02.215533+00:00",
    "id": "fe64bcefc279755e"
+  },
+  {
+   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-16T22:23:17+00:00",
+   "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T00:55:10.824996+00:00",
+   "id": "0254b078945f9157"
   },
   {
    "title": "Hostelworld data breach exposes guest bookings, contact details",
@@ -60,6 +138,29 @@
    "own_vendor": "",
    "first_seen": "2026-12-16T22:42:02.215533+00:00",
    "id": "847b8d463598479a"
+  },
+  {
+   "title": "Even a cybersecurity company got hacked! What happened to Trend Micro in Japan",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQUppY1d3XzF3YVozQ3UzNzJIa2VMcmhYc2pxdExYS1djMXVyY0JZLWVHRUNILWJnUzhQX1U4b3I4RUVZTkhUbTU2TzNsT2NTVGdoZU9XNi1adm5IaWZEM04wRG94SzRzZndMOW5IVkNjaGZqM3FsTjFVb29FQU5mUWgwNUhQS3doazBJV0ZCR2Y3cWJQWTFzYXk0SFJJOENEd2NtRkVxSV9WbGpPeHdWNE4yUDFINEUwNWpGT1FB0gHDAUFVX3lxTE5kZmtoeXlsSVd0U3ZYQURyY1V0T2d2SEFCLUZlMVJpUjlRZUFfenBDRVIwRlFiNExzaDZTdHZjb2VrcTVwNWl3WV82SmIzS0hHU3RoRDB0OHRtblBJVTNWRW0yZWdEOHpFOVpITHlYOU9IMHMzYzIwYTNKOFhSeWtzcVpUZElacmtTb3RUUGxhSDc5NzVBOTAwZkZKcks5QmxlenNla2VCbkxrSmlqa2xreTRXNm1WZVpBd1J3dVF6LWpDNA?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T21:05:00+00:00",
+   "summary": "Even a cybersecurity company got hacked! What happened to Trend Micro in Japan WION",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T00:55:10.824996+00:00",
+   "id": "dbb8b077e2f63c73"
   },
   {
    "title": "Warner plans AI focus as Senate Intel Committee chair",
@@ -639,6 +740,31 @@
    "own_vendor": "",
    "first_seen": "2026-12-16T22:42:02.215533+00:00",
    "id": "d18a7f3d0b2b0ec7"
+  },
+  {
+   "title": "Trend Micro data breach via NemesIIS CVE-2026-142748 on partner portal",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNEpxT19Qc2JSdzBuZkpqd2hRS0g2eGZPOV9rdXpoeEhJeW52ekViUmtvUXkxenhPZWhqN1BkSG1FZkRyaVZIdk10YmdkRUNXZ1pkOGxOYWY1N1NWamRyNWZxVlVEREI5MDk0NEY5emVSem9adEI4TWotcHMtQ2pwdUJxQmdEamFidjFDT0JIdzkwRkR5cUwxWDZB?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T15:34:33+00:00",
+   "summary": "Trend Micro data breach via NemesIIS CVE-2026-142748 on partner portal Meteora Web",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T00:55:10.824996+00:00",
+   "id": "6d779cca521ce23a"
   },
   {
    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
