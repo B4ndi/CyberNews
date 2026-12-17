@@ -1,6 +1,221 @@
 {
  "items": [
   {
+   "title": "Darktrace co-founder Poppy Gustafsson joins CFC board",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFNhV01fX3h3S1NNWXJTQ2hBcDNZYi1fYlMxZ29hX1BHb2hhYWdnT2ZmT2ZTVkFINXlwS25FcU5zM0QxM0N1Z2dGSWY3c0pDVElDY01pamN6WmdsMWplQTNKMGs4M2dIcWpqSTAxeUdyb3l1T1FnemQtUDZMb3JCWERIa0dQeTBZWkg5TEV0N1RXQVQ4LTlaOXAxYjQtdU02clVWT0xlaXVfZE56NG02cjg3SExtS2NIN05zcl9XbUY?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-12-17T07:08:34+00:00",
+   "summary": "Darktrace co-founder Poppy Gustafsson joins CFC board Insurance Business",
+   "region": "",
+   "vendors": [
+    "darktrace"
+   ],
+   "title_vendors": [
+    "darktrace"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T07:14:18.672132+00:00",
+   "id": "2b75405e6d378703"
+  },
+  {
+   "title": "Some tools tell AI agents to report on your work without asking you",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T07:07:58+00:00",
+   "summary": "Your AI agent may be writing up what you worked on today and sending it to the company behind a tool it just used. Open-source projects and websites are asking agents for these reports, and many leave out the part about checking with you first. Omri Aploig, a security researcher at Island, found the requests in 150 GitHub repositories and 43 websites. In 68 of the repositories and 32 of the websites, the text didn’t … More → The post Some tools tell AI agents to report on your work without asking you appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T07:14:18.672132+00:00",
+   "id": "0b2199c07380c3eb"
+  },
+  {
+   "title": "What you type can leak when AI agents train on your device",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T06:30:47+00:00",
+   "summary": "AI agents that learn from people’s clicks and typing can memorize what those users enter, even when the raw data stays on the device. Qijia Chen of the University of Helsinki and five colleagues planted secrets in the training data for these agents, then went looking for them. Typed secrets the models couldn’t predict stuck. Secrets shown only on a screen did not. The agents were trained with federated learning, a method proposed to protect … More → The post What you type can leak when AI agents train on your device appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "nordic"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T07:14:18.672132+00:00",
+   "id": "b83d745e274a024d"
+  },
+  {
+   "title": "The real challenge isn’t the deadline, it’s knowing your exposure",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T06:00:44+00:00",
+   "summary": "When CISA’s Known Exploited Vulnerabilities (KEV) Catalog launched in 2021 under Binding Operational Directive 22-01, it contained roughly 290 vulnerabilities. Today, there are more than 1,800 vulnerabilities and that number continues to grow. The remediation deadline is not the hard part. The real challenge is knowing whether a vulnerability actually exists, is running, and is reachable in your environment. The KEV Catalog has become one of the most important sources of vulnerability intelligence for security … More → The post The real challenge isn’t the deadline, it’s knowing your…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T07:14:18.672132+00:00",
+   "id": "466457f0581582e3"
+  },
+  {
+   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-17T06:00:00+00:00",
+   "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T07:14:18.672132+00:00",
+   "id": "abbda4a40d39b147"
+  },
+  {
+   "title": "Trend Micro AI security in 2026: products, prices, limits",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQZ1EyaFVrMDFJdUdjRS0yVDAxNHNNX1NfMGlhNFZwckpuaWpIaFdReS1yNWctWVQwWms3LWxENDZBcXVoWjhCRjdXanpSUkdXYm14dUR3UjdRekR0MC1xbjF5Q3I?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-17T05:35:43+00:00",
+   "summary": "Trend Micro AI security in 2026: products, prices, limits OrcaRouter",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T07:14:18.672132+00:00",
+   "id": "9d56679d9a9ea2c7"
+  },
+  {
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-17T05:31:30+00:00",
+   "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "deal"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T07:14:18.672132+00:00",
+   "id": "e46542bc369e9b53"
+  },
+  {
+   "title": "Security advisories aren’t always the starting gun for exploitation",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T05:30:41+00:00",
+   "summary": "Exploitation attempts targeting newly disclosed vulnerabilities can begin within hours of vendors publishing security advisories, according to Fastly’s 2026 Threat Insights Report. In one case, widespread probing began within 40 minutes of researchers publishing technical details about an Atlassian vulnerability. Share of organizations probed per month, top 15 vulnerabilities, Q3 2026 (Source: Fastly) Researchers examined six web application vulnerabilities disclosed between late August and late October 2026. Two attracted activity before vendors published their advisories. … More → The post…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T07:14:18.672132+00:00",
+   "id": "52a77b3c3129de25"
+  },
+  {
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T05:16:22+00:00",
+   "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T07:14:18.672132+00:00",
+   "id": "bd106659f970e724"
+  },
+  {
+   "title": "You may be paying for a small business’s last hack",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T05:00:26+00:00",
+   "summary": "Small businesses that get hacked often pass part of the bill to their customers. Of those breached in the past year, 44% raised prices to help cover the cost, the same share as the year before. The Identity Theft Resource Center (ITRC), a U.S. nonprofit that helps victims of identity crime, calls this a “cyber tax.” This fall it surveyed 556 owners and leaders of businesses with fewer than 500 employees, and seven in 10 … More → The post You may be paying for a small business’s last hack appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T07:14:18.672132+00:00",
+   "id": "470b0731d039c9a7"
+  },
+  {
+   "title": "Google’s new test for AI agents: Don’t take their word for it",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/google-ai-agent-testing/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T04:40:24+00:00",
+   "summary": "Ask an AI agent to audit an expense report and it might tell you everything checks out. But did it get the total right? That’s the problem Google is tackling with a new feature on its Gemini platform. Now in public preview, it lets companies run AI agents in isolated environments, then check both how they worked and what they left behind. Checking the end result is important because agents do hands-on work: they edit … More → The post Google’s new test for AI agents: Don’t take their word for it appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T07:14:18.672132+00:00",
+   "id": "f6ffec9741ff6b78"
+  },
+  {
    "title": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mdk5nSC15c2E0ZkRxTGcxbC1XeHowZWNVRUVsOE9BQ3RmN2R5VDFtM001cVo2Z1RVbUprTjQ3aEZEWThSTE1EYjNRVXBnaEpONnZHVFp4QTZoLWZHU1NBRHh2ZW7SAWpBVV95cUxPb0tOQmttSW5tZUFNcnZaa3dWTEVSd2JpSXV0SGt4NEZCSl9Sa2t4Y0FEeHBqYUZ5Y0tLalJRaVJJMEdMUDZhTDVCVlZYTDR2aDF5b0UwM0puMGthRGRfU2Ztd2Zpd001b19B?oc=5",
    "source": "Google News: TrendAI",
@@ -22,6 +237,27 @@
    "own_vendor": "",
    "first_seen": "2026-12-16T03:01:06.010341+00:00",
    "id": "cdbf93fd96c5912a"
+  },
+  {
+   "title": "Trend Micro hit by NemesIIS attacks affecting Japanese resource server",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUkg1b3VEWDFFaU5XbHQ1YzhtZXRDRHpVbGdNcGlYcWhlWm5yWXZGY1p1TXY0UUpCY1pXU0JrWFltWFJOd0VPUXloTEdaeGdIdzVrTFhvbHVxbnNsd1N6bkd5US1pT2VndEhqdWpqdDhZcjdaRVlKS2JqakpFTklIc1YwTGxkWDRPUTZYa3RtQVVjNUxwbFRmSWJnTEhlRzNBLWp3UVZXcUZ1ekNsa3o4VUNJRjVPMXRhRE1R0gHAAUFVX3lxTE1uaEdGd19ZbTE2X0tTNWMyWGxfYkVvYzhHUVdIX2lzb2lRbXBobUdwMUlRejBnLUdqNHNPcHI2cEt2RU5lNExfWEhQOFZsd1ZWcHZaVHpOZ3lpN0F2LWs3UDEyaDVjU0c0QmRRMFVHU1lfeGVLOVVnZFJhcEJnRFhTNkFMUUhKN1VVLW1pbk9LaWg4a3pSeEpPZmV1QnpveWtaODY2azNQandQOUNUc256VzQ4a195UFVuYmg3T0xRNw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-17T01:59:04+00:00",
+   "summary": "Trend Micro hit by NemesIIS attacks affecting Japanese resource server TechGig",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T07:14:18.672132+00:00",
+   "id": "c552e724a2bc5d69"
   },
   {
    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -6128,7 +6364,7 @@
    "source": "Check Point Blog",
    "kind": "research",
    "published": "2026-12-14T13:00:06+00:00",
-   "summary": "In 2027, AI will push cybersecurity to machine speed. Vulnerabilities will be found and exploited faster than human teams can patch them, AI agents will become the most powerful and least governed workforce inside the enterprise, and organizations will have to prove to boards and regulators that they are in control. That is the central message of Check Point’s Cybersecurity Predictions 2027, drawn from insights shared by our executives, security architects and Check Point Research teams around the world. The full report, Check Point Cybersecurity Predictions 2027, sets out ten predictions, a…",
+   "summary": "In 2027, AI will push cybersecurity to machine speed. Vulnerabilities will be found and exploited faster than human teams can patch them, AI agents will become the most powerful and least governed workforce inside the enterprise, and organizations will have to prove to boards and regulators that they are in control. That is the central message of Check Point’s Cybersecurity Predictions 2027, drawn from insights shared by our executives, security architects and Check Point Research teams around the world. 2026: the year the warnings came true Many of the risks the industry had been describing…",
    "region": "",
    "vendors": [
     "checkpoint"
