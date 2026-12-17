@@ -1,6 +1,450 @@
 {
  "items": [
   {
+   "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+   "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-17T14:15:00+00:00",
+   "summary": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55 million ransom.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "83d6fe601a0834a0"
+  },
+  {
+   "title": "Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T14:14:07+00:00",
+   "summary": "A suspected Iran-aligned threat actor tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper, according to ESET. The malware, dubbed RandReaper, goes after UEFI, the firmware that boots a computer and hands control to the operating system. The group behind it, tracked as Rusty Boots, first came onto the researchers’ radar in mid-March 2026, when it hit the same organization with an earlier bootkit-style tool meant to … More → The post Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties appeared…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "f9d94973a51c8020"
+  },
+  {
+   "title": "Rein Security partners with E2B to bring runtime protection to sandboxed AI agents",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T14:00:05+00:00",
+   "summary": "Organizations are moving quickly to build sandboxed AI agents, and for the security teams asked to approve them, the appeal is clear. Running an agent inside its own isolated environment offers a level of control that few deployment models can match, which has made sandboxing one of the hottest trends in AI agent security. Approval at deployment, however, settles only part of the risk. The harder question is what that agent does once it is … More → The post Rein Security partners with E2B to bring runtime protection to sandboxed AI agents appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "dbbe16dcab14549a"
+  },
+  {
+   "title": "Your data, your models, your terms: Tenable’s commitment to AI sovereignty",
+   "url": "https://www.tenable.com/blog/tenable-commitment-to-ai-sovereignty",
+   "source": "Tenable Blog",
+   "kind": "research",
+   "published": "2026-12-17T14:00:00+00:00",
+   "summary": "Mistral AI is now an additional model for use in Tenable Hexa AI. You can choose the AI behind your exposure analysis and stay within your approved providers. The agents and workflows stay the same when you switch. Here is why Tenable treats model independence as part of AI sovereignty. Key takeaways Tenable is committed to enabling AI sovereignty. Customers decide which models analyze their exposure data, where that processing happens, and what terms apply. If your organization has already approved specific AI providers or models, our goal is to make it easier to use Tenable Hexa AI within…",
+   "region": "",
+   "vendors": [
+    "tenable"
+   ],
+   "title_vendors": [
+    "tenable"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "tenable",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "1d26f74810fa79e3"
+  },
+  {
+   "title": "TikTok fined $2 bilion in Europe over addictive design",
+   "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-17T13:24:48+00:00",
+   "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu",
+    "regulation"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "6183de788c54d1c2"
+  },
+  {
+   "title": "Check Point AI Security Now Available as a Third-Party Guardrail for Amazon Bedrock AgentCore",
+   "url": "https://blog.checkpoint.com/ai-security/check-point-ai-security-now-available-as-a-third-party-guardrail-for-amazon-bedrock-agentcore/",
+   "source": "Check Point Blog",
+   "kind": "research",
+   "published": "2026-12-17T13:05:44+00:00",
+   "summary": "AI agents are rapidly changing how enterprises use artificial intelligence. As organizations move from assistants that answer questions to agents that perform work across applications, data and enterprise systems, securing every action and interaction becomes critical. On December 1, Check Point announced its integration with Amazon Bedrock AgentCore through third-party guardrails, a new capability in AgentCore Policy announced during AWS re:Invent, and now generally available. Extending Security Beyond the Prompt As enterprises move from AI assistants that answer questions to agents that…",
+   "region": "",
+   "vendors": [
+    "checkpoint"
+   ],
+   "title_vendors": [
+    "checkpoint"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "checkpoint",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "843bbedd6c97c32b"
+  },
+  {
+   "title": "Is Your Security Stack Really in Sync?",
+   "url": "https://blog.checkpoint.com/security/is-your-security-stack-really-in-sync/",
+   "source": "Check Point Blog",
+   "kind": "research",
+   "published": "2026-12-17T13:00:52+00:00",
+   "summary": "Organizations have spent years investing in security technologies, from firewalls and endpoint protection to vulnerability scanners, cloud security platforms, and threat intelligence tools. Yet even with these technologies in place, security teams can struggle to turn what they know into action. A vulnerability scanner identifies a critical weakness, endpoint security holds information about the affected device, and threat intelligence suggests attackers are actively exploiting the vulnerability. Meanwhile, an existing firewall may already provide some protection. Connecting these findings…",
+   "region": "",
+   "vendors": [
+    "checkpoint"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "checkpoint",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "2e03aaba0f348147"
+  },
+  {
+   "title": "Germany commandeers Android malware to alert victims to device infections",
+   "url": "https://therecord.media/germany-android-malware-infection",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-17T13:00:00+00:00",
+   "summary": "Germany’s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infected.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "ea27dcd337a51427"
+  },
+  {
+   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T12:57:41+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "f0b359787748b7df"
+  },
+  {
+   "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+   "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-17T12:47:00+00:00",
+   "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it. Both OpenAI and the researcher recommend moving quickly to post-quantum cryptography. The article GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "d34f3a94bc8976fe"
+  },
+  {
+   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+   "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T12:40:00+00:00",
+   "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "09daa46bdf04485b"
+  },
+  {
+   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+   "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-17T12:34:51+00:00",
+   "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "4181c01c2849daff"
+  },
+  {
+   "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T12:30:04+00:00",
+   "summary": "Attackers are exploiting CVE-2026-131524, a remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software, Cisco warned on Wednesday. “This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of … More → The post Maximum-severity RCE flaw in Cisco firewalls under active attack…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "6a4e2f1f089dd941"
+  },
+  {
+   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-17T12:21:42+00:00",
+   "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "d38ef773975dc9b6"
+  },
+  {
+   "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+   "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-17T12:03:01+00:00",
+   "summary": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That means vulnerabilities previously considered hard to exploit could become more reliable targets. The article OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time appeared first on The Decoder .",
+   "region": "",
+   "vendors": [
+    "f5"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "2ab8cde1678891d3"
+  },
+  {
+   "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+   "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-17T11:56:38+00:00",
+   "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel. According to Artificial Analysis, that puts the model in first place on the Speech-to-Speech Index. Live 1 targets production voice agents with support for more than 70 languages. The article Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "f1ddcf9bdc3b2b82"
+  },
+  {
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-17T11:53:15+00:00",
+   "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-145705"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "0187562893802501"
+  },
+  {
+   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+   "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T11:30:39+00:00",
+   "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "ec7ab52d85d4e791"
+  },
+  {
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-17T11:19:46+00:00",
+   "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "f5301bb035a0cab9"
+  },
+  {
+   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-17T10:54:33+00:00",
+   "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "8d05e35d6bc5176e"
+  },
+  {
+   "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+   "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-17T10:49:51+00:00",
+   "summary": "Google is paying $1 billion in an FTC settlement, the largest penalty ever for violating children's online privacy rules in the US. The company will now let schools and parents choose an AI-free version of Google Search. The FTC also alleges that Google activated the Gemini chatbot for accounts belonging to children under 13 without parental consent. The article Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "b26bc16fab3d2d56"
+  },
+  {
+   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+   "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-17T10:37:49+00:00",
+   "summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "399e2435fe2b3336"
+  },
+  {
+   "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+   "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-17T10:27:01+00:00",
+   "summary": "Internal US documents show that a smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan, including Nvidia's Blackwell Ultra processors, which were subject to a strict export ban. According to the reports, the US Commerce Department under Howard Lutnick went more than 13 months without adding a single company to its sanctions list. Lutnick has called the allegations \"Fake News\" and is due to testify before the Senate on Thursday. The article Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China appeared first…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "d06a6f4fb2203b42"
+  },
+  {
    "title": "New GhostBroker Android malware uses 133 exploits to root devices",
    "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
    "source": "BleepingComputer",
@@ -188,6 +632,25 @@
    "id": "7829509fb294d566"
   },
   {
+   "title": "UK records hottest year ever as insurers brace for a second consecutive claims surge",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQVJGY1ZsNUlidVA4bTY3RGttMzdfM1NENVNjanE5cE5KdjUya01vNDhaN2lkT2NVd2Z3dDY1dzlmSE5DWFdrdTFxdEJNTDFENjRzTGVycEtheDdwX2MxSUZib3FTRHNOSWlyOXdIZ3VSUUFwSlZCYWpFaDlVTkJacEtxWUlTNXhIdHBCc3c3QUpJVDFpVE5rZlFwTTJ2aC1iOFVvRzdGRzBVQlc4TXN6TUNTZUk3VUUtTFp4Qk9wN3I2MXhJcVhBb2RrVXA3TUE4a2RhQ1BMbE4wYlRiNGRrdWF0bWRHZlZS?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-12-17T08:32:51+00:00",
+   "summary": "UK records hottest year ever as insurers brace for a second consecutive claims surge Insurance Business",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "7c4568f8315f065c"
+  },
+  {
    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
    "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
    "source": "The Hacker News",
@@ -334,7 +797,7 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFNhV01fX3h3S1NNWXJTQ2hBcDNZYi1fYlMxZ29hX1BHb2hhYWdnT2ZmT2ZTVkFINXlwS25FcU5zM0QxM0N1Z2dGSWY3c0pDVElDY01pamN6WmdsMWplQTNKMGs4M2dIcWpqSTAxeUdyb3l1T1FnemQtUDZMb3JCWERIa0dQeTBZWkg5TEV0N1RXQVQ4LTlaOXAxYjQtdU02clVWT0xlaXVfZE56NG02cjg3SExtS2NIN05zcl9XbUY?oc=5",
    "source": "Google News: Darktrace",
    "kind": "news",
-   "published": "2026-12-17T07:08:34+00:00",
+   "published": "2026-12-17T07:08:35+00:00",
    "summary": "Darktrace co-founder Poppy Gustafsson joins CFC board Insurance Business",
    "region": "",
    "vendors": [
@@ -669,6 +1132,25 @@
    "own_vendor": "",
    "first_seen": "2026-12-17T10:14:52.065543+00:00",
    "id": "3bf7f4bcfffbb288"
+  },
+  {
+   "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
+   "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-17T00:00:00+00:00",
+   "summary": "Critical infrastructure operators in Switzerland reported more cyberattacks in the first two weeks of December than in all of November, the government said Wednesday, blaming the surge at least in part to hackers using AI agents.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T14:21:32.693277+00:00",
+   "id": "36f091734c97c5b4"
   },
   {
    "title": "The Phish That Passed Every Check: What SoftSeal Means For Your Security Strategy",
@@ -6713,7 +7195,7 @@
    "source": "Check Point Blog",
    "kind": "research",
    "published": "2026-12-14T13:00:06+00:00",
-   "summary": "In 2027, AI will push cybersecurity to machine speed. Vulnerabilities will be found and exploited faster than human teams can patch them, AI agents will become the most powerful and least governed workforce inside the enterprise, and organizations will have to prove to boards and regulators that they are in control. That is the central message of Check Point’s Cybersecurity Predictions 2027, drawn from insights shared by our executives, security architects and Check Point Research teams around the world. 2026: the year the warnings came true Many of the risks the industry had been describing…",
+   "summary": "In 2027, AI will push cybersecurity to machine speed. Vulnerabilities will be found and exploited faster than human teams can patch them, AI agents will become the most powerful and least governed workforce inside the enterprise, and organizations will have to prove to boards and regulators that they are in control. That is the central message of Check Point’s Cybersecurity Predictions 2027, drawn from insights shared by our executives, security architects and Check Point Research teams around the world. Get the full cybersecurity Predictions 2027 2026: the year the warnings came true Many…",
    "region": "",
    "vendors": [
     "checkpoint"
