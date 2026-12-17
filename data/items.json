@@ -1,12 +1,89 @@
 {
  "items": [
   {
-   "title": "Google’s new zero-day hunting AI is for vetted defenders only",
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-17T10:00:00+00:00",
+   "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T10:14:52.065543+00:00",
+   "id": "94b0f5e33b2f4b61"
+  },
+  {
+   "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
+   "url": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-17T10:00:00+00:00",
+   "summary": "Researchers at ESET identified previously undocumented malware that crypto-thieving cybercriminals offered to victims through a bogus investment platform known as AuroraEx.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T10:14:52.065543+00:00",
+   "id": "9d9cf3cfc7c30464"
+  },
+  {
+   "title": "BM26-005 Sårbarhet i Ciscos VPN-webbserver",
+   "url": "https://www.cert.se/2026/12/sarbarhet-i-ciscos-vpn-webbserver.html",
+   "source": "CERT-SE",
+   "kind": "news",
+   "published": "2026-12-17T09:50:00+00:00",
+   "summary": "Cisco har publicerat information om en sårbarhet i Cisco Secure Firewall Adaptive Security Appliance (ASA) och Secure Firewall Threat Defense (FTD) Software VPN Web Server. [1] Sårbarheten har fått beteckningen CVE-2026-131524 och har fått en CVSS-klassning på 10.0. CISA har lagt till CVE-2026-131524 i KEV-katalogen. [2]",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T10:14:52.065543+00:00",
+   "id": "cb42dc715bdc4998"
+  },
+  {
+   "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+   "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-17T09:33:28+00:00",
+   "summary": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T10:14:52.065543+00:00",
+   "id": "7ae56d6664271e5f"
+  },
+  {
+   "title": "Google opens its new zero-day hunting AI to vetted defenders only",
    "url": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/",
    "source": "Help Net Security",
    "kind": "news",
    "published": "2026-12-17T09:12:42+00:00",
-   "summary": "Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners. Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted access is meant “to match strong dual-use capabilities with proportional vetting and safeguards.” She also noted that attackers have started using agents to automate cyberattacks. Access comes with vetting Titanium is available only through Fairwind Beacon, a new tier of … More → The post Google’s new zero-day hunting AI is for vetted defenders only…",
+   "summary": "Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners. Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted access is meant “to match strong dual-use capabilities with proportional vetting and safeguards.” She also noted that attackers have started using agents to automate cyberattacks. Access comes with vetting Titanium is available only through Fairwind Beacon, a new tier of … More → The post Google opens its new zero-day hunting AI to vetted defenders only…",
    "region": "",
    "vendors": [],
    "title_vendors": [],
@@ -20,6 +97,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-17T09:16:50.075499+00:00",
    "id": "4f7f45e5eaae1051"
+  },
+  {
+   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T08:47:35+00:00",
+   "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T10:14:52.065543+00:00",
+   "id": "7852360d63cf3c33"
   },
   {
    "title": "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources",
@@ -73,6 +167,42 @@
    "own_vendor": "",
    "first_seen": "2026-12-17T09:16:50.075499+00:00",
    "id": "1a005abb1af7f519"
+  },
+  {
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T08:36:28+00:00",
+   "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T10:14:52.065543+00:00",
+   "id": "7829509fb294d566"
+  },
+  {
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T08:30:11+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T10:14:52.065543+00:00",
+   "id": "f999c1ba40bf221c"
   },
   {
    "title": "Landlord insurance premiums rise across all cover types, with smallest properties hit hardest",
@@ -519,6 +649,26 @@
    "own_vendor": "",
    "first_seen": "2026-12-17T00:55:10.824996+00:00",
    "id": "ffb85e8a5d89e399"
+  },
+  {
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-17T00:00:00+00:00",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T10:14:52.065543+00:00",
+   "id": "3bf7f4bcfffbb288"
   },
   {
    "title": "The Phish That Passed Every Check: What SoftSeal Means For Your Security Strategy",
