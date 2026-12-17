@@ -1,6 +1,51 @@
 {
  "alerts": [
   {
+   "level": "critical",
+   "title": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQenpuWXExX2RVeWNHaXpPSmtHc0ZSZ01VX0VrZmdiajZFVUFHVnhOV3hTRkNuT1IxOS1yUzdhWHJOSTVBSWNKRmZLWmZMQzZYLXpPY0JpRnNwbWtYOW5qZl9aSmFWY2JwZ21Kb1h3VXQxVkM0eWpjWktkMVJKcUV4Y1lnWXJ6d19hWU9hX1VIajgtZmgyRWtaQWNUQWVBSGI2TFR3OUtuTDVDRU1vVHVTTjMxNkZ6SEV1WnRiVWlVMXlIWUl3ZWpFSTRJTVI?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-17T14:04:00+00:00",
+   "reason": "Binance: heist",
+   "id": "146d51bf6d8e4bd8",
+   "first_seen": "2026-12-17T14:20:57.735071+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Initia Network Halts Block Production After $3.5 Million Exploit, Upbit and Bithumb Suspend INIT Withdrawals",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSzJHMVpSRXNqdUd4ZEw5bEpnYWktMm91RHFodWRNY1FPVW5HdGJNeEd3WmhiMlhDeF94Q2FhVXVteVpaWW9WV2dZQ2JIejdmbTRlR2htME5xOTFQSktkUXBrQWlWaW4yLVJKLXZaNkYtc0RGdDRNNWxORzNCZ0hCLXRweFdDSzhrb2N4VC1yaEo5VkxSa00yZGdrcHVENzhWOU1jSUs1ZjVXRDhicEdlYUY0dDNfNHU2eWtMWC1lMTFyWUZtSEU2UFdDYUc?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-17T09:09:56+00:00",
+   "reason": "other exchange: Exploit",
+   "id": "33a06ce8dd9184ae",
+   "first_seen": "2026-12-17T14:20:57.735071+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "upbit:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Custodian Claims $1.17 Billion in USDC Frozen After Hack",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94ZktjcFp0aWpkOE5QNTJaWldEYUU1NHlHMjZHR3cwZ19mQTJKVmljWEx2TVZTdGpncl9GbXRCOFlnYWxCQUtqVlV0OTAwSnFBeHJxcXY2ZWR1SHUtMjNmWXJvX1MyY1U?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-17T08:54:19+00:00",
+   "reason": "Binance: Hack",
+   "id": "9930bf8d75cb262e",
+   "first_seen": "2026-12-17T14:20:57.735071+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "warning",
    "title": "Binance Moves to Establish Local Exchange in Ukraine, Plans License Application Next July",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83WWVHTFBLa3B3S01yYjVhVFZkOE1BdkluazR4c2ZaQ1VScERZSW9SeThKREUxaHdoOS16cjNRN3VEMF9fZnI2cnVlVHF3RkFHX3FVVlVab1ZYSFpoQ3NDLURQQl81bElTeUotWHkxNld0SDBTa1E?oc=5",
@@ -62,6 +107,21 @@
   },
   {
    "level": "critical",
+   "title": "Binance hack update: How the $6.3 billion crypto hack happened",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFOGNIOGgyZG5Sc1JuQ2kwMFk4Zl9BQU1zRDJvblZKakRtbTUtWmh1Sm5VZnhCQ0hIQTVLZUlydmJoOXF2RnYxTWNjN1Z1Y0dVMGlrOW1YT0wzcC16b2plU0pWQXhLTjhjZkxMSmNuRkRuRTJtWXc?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-16T22:56:40+00:00",
+   "reason": "Binance: hack",
+   "id": "a70cb63ce84afc35",
+   "first_seen": "2026-12-17T14:20:57.735071+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "Why Binance Hackers Couldn't Steal Cardano's ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlg0aFlwM05DSV9WUkd0ODJ3c0tWZUppT1hTNDQteVlCZEE5aHhiRjhtNmtjZDU1VzhKR3NGNEI0LXk4R2VSdV9iOXFKUlBxWDlNOThGZmoxWUIzTWhoM0FfMlBqTnBqNnBxbVd4QUtlbDd5YVM0bml6Qk82YmhrOENB?oc=5",
    "source": "Google News: Binance risk",
@@ -71,7 +131,8 @@
    "first_seen": "2026-12-17T00:54:46.665452+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
@@ -120,6 +181,21 @@
     "Google News: Binance risk"
    ],
    "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Initia (INIT) Network Halts Following Security Breach as Upbit and Bithumb Suspend Withdrawals",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHdXYnB3YWhTalMzUjNoNFVMSW5kekVaWEgyOWNBVDhPcl9LTFZ1ZVdjQ2pob1Q3OVhvNnVBWmhBb1FuXzcycjVRdXhPNk92bWpMaUtleXU5d0pGOUtXNUk3MVpFQjRjT29ZSlpkR0xSeXYyVkN6dWZzRktFZGNoNUFhMXhKeGgwTk5N?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-16T15:37:25+00:00",
+   "reason": "other exchange: Breach",
+   "id": "ab616df8b155c688",
+   "first_seen": "2026-12-17T14:20:57.735071+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "upbit:hack"
   },
   {
    "level": "critical",
