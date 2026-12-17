@@ -2,6 +2,67 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "Why Binance Hackers Couldn’t Steal Cardano’s ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTFNrbWtJVzNRblFSOV92dWdnWWE3TDdZekRENUV5cUVyWThEQ09zd1VqTVJlekVLbEZXdFo3LTZzVG0zdjI4MExMbzdGcF8wX0xnYjFwSnFqbmhxbmpybndneXg3ZVFUMUhZRnZqdFVQZ0VHWTcwa0ZSd01VNmtoUXBnSVZiYWpwR2lsX2VNOG9SSVF6RFhJ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-16T23:57:01+00:00",
+   "reason": "Binance: Hackers",
+   "id": "4deacc0705e4c324",
+   "first_seen": "2026-12-17T00:54:46.665452+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance hacked, billions in crypto stolen",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BazA0RVlTQ2o0NU5WZjNVR2xwT3JFbEdOenZTaC0zNEx1VWhUMjJOck5FWGRrOVpKdXVrSUpUQjAxY0ZRZU9kb2pfbDlMM2RpZ3dWRk91b3hyWFNxeE1mRlc3LXhTWUFOc05OaC1iVQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-16T23:37:02+00:00",
+   "reason": "Binance: hacked",
+   "id": "14b6111f676e8d46",
+   "first_seen": "2026-12-17T00:54:46.665452+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Why Binance Hackers Couldn't Steal Cardano's ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlg0aFlwM05DSV9WUkd0ODJ3c0tWZUppT1hTNDQteVlCZEE5aHhiRjhtNmtjZDU1VzhKR3NGNEI0LXk4R2VSdV9iOXFKUlBxWDlNOThGZmoxWUIzTWhoM0FfMlBqTnBqNnBxbVd4QUtlbDd5YVM0bml6Qk82YmhrOENB?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-16T21:14:13+00:00",
+   "reason": "Binance: Hackers",
+   "id": "cbc3cfe10fd40e4e",
+   "first_seen": "2026-12-17T00:54:46.665452+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "North Korean Hackers Steal Record $7.4 Billion Worth of Crypto in 2026, 86% From Binance",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNempfRGtGSkNIa3I3dnBKV1hRZjFDVGlBU0lxMDYydGxtM3dSLUEzbkRFQ0g5ek0wS3FGU0FBemJKRElJRFJyMEdJcUg0M2hVb3FVcXlwQVZkeXpOU3dnTnJDODFscU1hZGVrTFlvSjRneF9CZDBnaVRDZV95XzJ2bnVR?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-16T17:34:38+00:00",
+   "reason": "Binance: Hackers",
+   "id": "b7127d481b2c434e",
+   "first_seen": "2026-12-17T00:54:46.665452+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "North Korean Hackers Steal Record $7.4 Billion Worth of Crypto in 2026, 86% From Binance",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSnE4Y3F2WVlqYXhlemtuMXUtWllBNmNad0V2SlJsWFFMV1pEZ2VuaUo2eGdnTmJ5TU9UZl82VUE5OWMyT2VnaGxqeGFKSHp6MFNwSEg4U0paTk81UUJRMUl4VUdwUlZrT1NjTkZRX0ZKaWRBTWNURXRTTWZWN004cE9IczFhUVNxQ2IwSl9iSExIVjdjYlE2TTlfSkJIM1RIU3N5N1pLNlBGSUJ5Zk8xcmFGZWpHc2VvNDhidDdNX3ZLTkZ6YmJYdkNtYjVMVXIwbjlFVW80cnM2YVk?oc=5",
    "source": "Google News: Binance risk",
@@ -93,12 +154,42 @@
   {
    "level": "critical",
    "title": "CertiK Counts Record $9.6B in 2026 Crypto Hack Losses, Two-Thirds From Binance Theft",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmJ0YUZjQm1INnQ0Q1BxVXBObkVlSFBJV3RkcHZSOU9hdFR2eldpbVRPWVNRcGFxaF9pNDVldFhoLU9UUmphNlJCLU8zU19QRmZya0hGVUVFenZzTEZETXl1VnJXblVhZ0QzNmJzbTBNME9zcTI5TzFMQy03NU9QTDQ4V3VjeVdnME1mOGs1MWJiUjZEZXdPWTV4UkROd1hIeXlESWNFT1JFUmYzNG1lQU85LXZNZjhaTTZTSg?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-15T23:55:32+00:00",
+   "reason": "Binance: Hack",
+   "id": "37001bdddb770d0e",
+   "first_seen": "2026-12-17T00:54:46.665452+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "CertiK Counts Record $9.6B in 2026 Crypto Hack Losses, Two-Thirds From Binance Theft",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzVFc3c1UnAxSEp3S1RYV0JFM3M2TzFNMUplOUVqQ2hxLUc2TFEyVDd6dndMQlNyaVRkeU9NZGNWbmZxZkRYMUp1TlZOa3laS0xsM3p5Zy1ZVGNFbzcxdmU3MWRRWGlfdGJ2bzRLN1BFMXI1Y29OOVEzeVJKY1RhRng4bU1fSC1uQ1NXVXI5ZTRGOVlMcHJIRkl3THY5TFhPYjdKV2hRckowWVdB?oc=5",
    "source": "Google News: Binance risk",
    "published": "2026-12-15T19:50:00+00:00",
    "reason": "Binance: Hack",
    "id": "e486bd6e94a648a9",
    "first_seen": "2026-12-16T08:01:41.503289+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Crypto Hack Losses Reach $9.62B in 2026, Driven by Binance Breach and North Korean Theft",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQODhBTHhTS1A4T2lGc09JdjlmOHBZMUpaTFg0WGhQa0dZVm50NDVadGJMSVZjaXRHYWVRZ2ozVEdVN015VmNTWm5XUk5ES09nRDEzU19UUGNpWEhEQnpFLWJoNDFxc3NlVF9sTWFHdHBCLWM4MnpzZklWemR4M1hBbDJpR3hvUUM4MlhPcnZtZ2xDSGt2NnRUeC1FSFV0eFZtdkpLenJyZWRqWXRYeDNQY0N0Smg?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-15T19:34:29+00:00",
+   "reason": "Binance: Hack",
+   "id": "a245a8a5f97be579",
+   "first_seen": "2026-12-17T00:54:46.665452+00:00",
    "sent": false,
    "sources": [
     "Google News: Binance risk"
@@ -144,6 +235,21 @@
    "reason": "Binance: Hacker",
    "id": "986e56860f361846",
    "first_seen": "2026-12-16T08:01:41.503289+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "How the October 2026 Binance Breach Pivoted From AI Tooling to EIP-7702 Wallet Draining + Video",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BSlFJXzR6V0xQVVJMUi1QSHNFc0VHTWZEZTlpMWh4bG90WV9ueFltR3NkSFpSdW5BQ1ZR?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-15T17:21:44+00:00",
+   "reason": "Binance: Breach",
+   "id": "7952066ddcb9a297",
+   "first_seen": "2026-12-17T00:54:46.665452+00:00",
    "sent": false,
    "sources": [
     "Google News: Binance risk"
