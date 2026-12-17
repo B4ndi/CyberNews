@@ -1,6 +1,269 @@
 {
  "items": [
   {
+   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+   "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-17T16:38:25+00:00",
+   "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "4c405e0a3b38b9bd"
+  },
+  {
+   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+   "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-17T15:29:51+00:00",
+   "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "9620e9e43540e5d5"
+  },
+  {
+   "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+   "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-17T15:19:58+00:00",
+   "summary": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by a year and a half. The AI searched more than 54,000 lines of garbled historical handwriting in a single hour, a task that would be nearly impossible to do by hand. The article AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "b6aa872a9a0bc554"
+  },
+  {
+   "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+   "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-17T15:06:45+00:00",
+   "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor. The open question for the industry is whether a specialized model like π1 can compete with fast general-purpose agents like OpenAI's Skydive. The article Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "7842febc9e89b8ec"
+  },
+  {
+   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-17T15:01:11+00:00",
+   "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "0a2deefea7204723"
+  },
+  {
+   "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
+   "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-17T14:59:00+00:00",
+   "summary": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "eb8595599a0a3341"
+  },
+  {
+   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+   "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T14:55:00+00:00",
+   "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "a82e564db209e945"
+  },
+  {
+   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T14:49:19+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "supply_chain"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "d5942b39bff049f3"
+  },
+  {
+   "title": "Redis Development Systems Hacked, Customer Data Exposed",
+   "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-17T14:41:17+00:00",
+   "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "8b06de24739f252f"
+  },
+  {
+   "title": "Ironscales Agentic Shield quarantines emails carrying prompt injection",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-17T14:39:18+00:00",
+   "summary": "Ironscales announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees’ own accounts, long-time vendors and outbound mail. AI assistants now read, summarize and act on employees’ email, and attackers have started writing email for them: hidden text a person never sees, telling … More → The post Ironscales Agentic Shield quarantines emails carrying prompt injection…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "ed7d364eaa3aeeb5"
+  },
+  {
+   "title": "Google agrees to $1 billion fine for requiring AI search for children",
+   "url": "https://therecord.media/google-ai-overview-ftc",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-17T14:30:00+00:00",
+   "summary": "Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "b386514133bf9aeb"
+  },
+  {
+   "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
+   "url": "https://therecord.media/belarus-silver-fox-china-malware",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-17T14:28:00+00:00",
+   "summary": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "20121af2d2fe63d0"
+  },
+  {
+   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-17T14:27:54+00:00",
+   "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "4c83a0ad4a3da12a"
+  },
+  {
+   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T14:24:20+00:00",
+   "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "f585c5791cb60ecd"
+  },
+  {
    "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
    "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
    "source": "The Record",
@@ -77,6 +340,42 @@
    "own_vendor": "tenable",
    "first_seen": "2026-12-17T14:21:32.693277+00:00",
    "id": "1d26f74810fa79e3"
+  },
+  {
+   "title": "What artists taught us about creative tools in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "source": "Google AI Blog",
+   "kind": "ai",
+   "published": "2026-12-17T14:00:00+00:00",
+   "summary": "Scrolling collage of various artistic works",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "9536f9f14d7960b7"
+  },
+  {
+   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+   "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-17T13:51:19+00:00",
+   "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "7df030751b5ec488"
   },
   {
    "title": "TikTok fined $2 bilion in Europe over addictive design",
@@ -292,6 +591,67 @@
    "id": "2ab8cde1678891d3"
   },
   {
+   "title": "Crebri Technologies ERP",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: India Vulnerabilities CVE-2026-147536 In all versions of Crebri ERP, an unauthenticated attacker can access…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-147536"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "58e0f1a22027ed87"
+  },
+  {
+   "title": "OFFIS DCMTK",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of Resources Without Limits or Throttling Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-125131",
+    "CVE-2026-44031"
+   ],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "b361d2655869deac"
+  },
+  {
+   "title": "Oxford Instruments Imaris Viewer",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All +…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-1234",
+    "CVE-2026-12345"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "cbc26c00e41a1c54"
+  },
+  {
    "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
    "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
    "source": "The Decoder",
@@ -329,6 +689,29 @@
    "own_vendor": "",
    "first_seen": "2026-12-17T14:21:32.693277+00:00",
    "id": "0187562893802501"
+  },
+  {
+   "title": "Trend Micro Resets Partner Portal Passwords After NemesIIS Breach",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VX1U1SmZyRTlFQzZ4R3hKRzBLY3Mtbml6c3ExWmY1WUEyenlXbGFpYnFtSXFMRHBGelFHMmt3N1JHdWNFOEI2d0FqRWJIdWVZWkVfYzNxOEdLZ1MzOUo0RU4yWnBRRG05Z0l3cXlOWHRQOWhUSWpVbm1qMUJpZ2c?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-17T11:37:37+00:00",
+   "summary": "Trend Micro Resets Partner Portal Passwords After NemesIIS Breach Hackread",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "9dbaa7e390d24a1e"
   },
   {
    "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
@@ -548,7 +931,7 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-17T08:47:35+00:00",
-   "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+   "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years. \"These releases are part of PHP's",
    "region": "",
    "vendors": [],
    "title_vendors": [],
@@ -1151,6 +1534,44 @@
    "own_vendor": "",
    "first_seen": "2026-12-17T14:21:32.693277+00:00",
    "id": "36f091734c97c5b4"
+  },
+  {
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-12-17T00:00:00+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "2521eacaea280db2"
+  },
+  {
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-12-17T00:00:00+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T16:45:00.931699+00:00",
+   "id": "824bc9422260b81c"
   },
   {
    "title": "The Phish That Passed Every Check: What SoftSeal Means For Your Security Strategy",
