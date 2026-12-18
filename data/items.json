@@ -1,6 +1,159 @@
 {
  "items": [
   {
+   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-18T15:22:00+00:00",
+   "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2017-10271"
+   ],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T16:49:23.121193+00:00",
+   "id": "92642746f4c04ccb"
+  },
+  {
+   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+   "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-18T15:21:00+00:00",
+   "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T16:49:23.121193+00:00",
+   "id": "cd999295a3b50938"
+  },
+  {
+   "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+   "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-18T15:10:36+00:00",
+   "summary": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic's UK chief Pip White back to testify. Anthropic previously refused to hand over the report or let lawmakers review it in confidence. The article UK Parliament isn't letting Anthropic off the hook over that redacted METR report appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T16:49:23.121193+00:00",
+   "id": "a7b44e68e32c3ae3"
+  },
+  {
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-18T15:00:10+00:00",
+   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T16:49:23.121193+00:00",
+   "id": "21ab7510fabbc415"
+  },
+  {
+   "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+   "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-18T15:00:00+00:00",
+   "summary": "If your team can't report time to ownership, you need to build that metric.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T16:49:23.121193+00:00",
+   "id": "6538180a1b239eab"
+  },
+  {
+   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+   "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-18T14:36:17+00:00",
+   "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security",
+    "breach",
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T16:49:23.121193+00:00",
+   "id": "890f0950b3438343"
+  },
+  {
+   "title": "Fake Job Interview Led to 1Password Data Breach",
+   "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-18T14:31:09+00:00",
+   "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T16:49:23.121193+00:00",
+   "id": "4c319c4a75e37a72"
+  },
+  {
+   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+   "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-18T14:20:00+00:00",
+   "summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T16:49:23.121193+00:00",
+   "id": "f0c924e34cbdbc7f"
+  },
+  {
    "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
    "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
    "source": "Dark Reading",
@@ -684,6 +837,27 @@
    "id": "2a115ce16c311872"
   },
   {
+   "title": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iTUVTTnVPcXg1QTY1ZDEzZWtTalVZallOLThKZGJZT3ozOTRHNF9zZFIwcGt3eEtJZV93LW1kZ1N1dkpVV05GOXdKVkY4T2xicHNN?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-18T08:26:11+00:00",
+   "summary": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-03T05:25:48.655812+00:00",
+   "id": "0ef635c39cc04f6a"
+  },
+  {
    "title": "1Password links November security breach to fake job interview",
    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
    "source": "BleepingComputer",
@@ -701,6 +875,26 @@
    "own_vendor": "",
    "first_seen": "2026-12-18T11:17:35.658673+00:00",
    "id": "d188e5713effe4b4"
+  },
+  {
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T16:49:23.121193+00:00",
+   "id": "3aeade938fbaf241"
   },
   {
    "title": "The scam invoice that got almost everything right",
@@ -924,6 +1118,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-18T06:48:52.130912+00:00",
    "id": "5cf4792bfc4bb0d9"
+  },
+  {
+   "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-17T22:55:02+00:00",
+   "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T16:49:23.121193+00:00",
+   "id": "85e5cc2b88fd826f"
   },
   {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -3082,29 +3293,6 @@
    "own_vendor": "",
    "first_seen": "2026-12-17T07:14:18.672132+00:00",
    "id": "f6ffec9741ff6b78"
-  },
-  {
-   "title": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mdk5nSC15c2E0ZkRxTGcxbC1XeHowZWNVRUVsOE9BQ3RmN2R5VDFtM001cVo2Z1RVbUprTjQ3aEZEWThSTE1EYjNRVXBnaEpONnZHVFp4QTZoLWZHU1NBRHh2ZW7SAWpBVV95cUxPb0tOQmttSW5tZUFNcnZaa3dWTEVSd2JpSXV0SGt4NEZCSl9Sa2t4Y0FEeHBqYUZ5Y0tLalJRaVJJMEdMUDZhTDVCVlZYTDR2aDF5b0UwM0puMGthRGRfU2Ztd2Zpd001b19B?oc=5",
-   "source": "Google News: TrendAI",
-   "kind": "news",
-   "published": "2026-12-17T02:10:55+00:00",
-   "summary": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack CyberSecurityNews",
-   "region": "",
-   "vendors": [
-    "trendai"
-   ],
-   "title_vendors": [
-    "trendai"
-   ],
-   "cves": [],
-   "tags": [
-    "breach"
-   ],
-   "cvss": null,
-   "own_vendor": "",
-   "first_seen": "2026-12-16T03:01:06.010341+00:00",
-   "id": "cdbf93fd96c5912a"
   },
   {
    "title": "Trend Micro hit by NemesIIS attacks affecting Japanese resource server",
@@ -7152,6 +7340,29 @@
    "own_vendor": "",
    "first_seen": "2026-12-15T16:45:50.961780+00:00",
    "id": "ba2aeecae33d96a7"
+  },
+  {
+   "title": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mdk5nSC15c2E0ZkRxTGcxbC1XeHowZWNVRUVsOE9BQ3RmN2R5VDFtM001cVo2Z1RVbUprTjQ3aEZEWThSTE1EYjNRVXBnaEpONnZHVFp4QTZoLWZHU1NBRHh2ZW7SAWpBVV95cUxPb0tOQmttSW5tZUFNcnZaa3dWTEVSd2JpSXV0SGt4NEZCSl9Sa2t4Y0FEeHBqYUZ5Y0tLalJRaVJJMEdMUDZhTDVCVlZYTDR2aDF5b0UwM0puMGthRGRfU2Ztd2Zpd001b19B?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-15T15:38:40+00:00",
+   "summary": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack CyberSecurityNews",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-16T03:01:06.010341+00:00",
+   "id": "cdbf93fd96c5912a"
   },
   {
    "title": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack",
@@ -11637,27 +11848,6 @@
    "own_vendor": "",
    "first_seen": "2026-12-14T08:49:32.002990+00:00",
    "id": "4939b7216228d009"
-  },
-  {
-   "title": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iTUVTTnVPcXg1QTY1ZDEzZWtTalVZallOLThKZGJZT3ozOTRHNF9zZFIwcGt3eEtJZV93LW1kZ1N1dkpVV05GOXdKVkY4T2xicHNN?oc=5",
-   "source": "Google News: TrendAI",
-   "kind": "news",
-   "published": "2026-12-11T11:44:24+00:00",
-   "summary": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "region": "",
-   "vendors": [
-    "trendai"
-   ],
-   "title_vendors": [
-    "trendai"
-   ],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "own_vendor": "",
-   "first_seen": "2026-12-03T05:25:48.655812+00:00",
-   "id": "0ef635c39cc04f6a"
   },
   {
    "title": "TrendAI’s Bharat Mistry: What Japan’s Cyberattacks Teach Us",
