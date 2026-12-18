@@ -1,6 +1,76 @@
 {
  "items": [
   {
+   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+   "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-18T18:38:26+00:00",
+   "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T19:04:59.200892+00:00",
+   "id": "60eaf6ccf8c83ea7"
+  },
+  {
+   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+   "url": "https://therecord.media/italy-social-media-ban-children",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-18T18:32:00+00:00",
+   "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T19:04:59.200892+00:00",
+   "id": "842f889b3c367a9f"
+  },
+  {
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-18T17:45:31+00:00",
+   "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T19:04:59.200892+00:00",
+   "id": "3f7cfb7c7d371236"
+  },
+  {
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-18T17:44:35+00:00",
+   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-146888"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T19:04:59.200892+00:00",
+   "id": "76687b0fff96a887"
+  },
+  {
    "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
    "source": "The Record",
@@ -210,6 +280,27 @@
    "own_vendor": "",
    "first_seen": "2026-12-18T14:06:34.461075+00:00",
    "id": "85b9354456e4fef6"
+  },
+  {
+   "title": "[R1] Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.8.2, 1.9.2, 1.10.0",
+   "url": "https://www.tenable.com/security/tns-2026-45",
+   "source": "Tenable Advisories",
+   "kind": "advisory",
+   "published": "2026-12-18T13:21:27+00:00",
+   "summary": "[R1] Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.8.2, 1.9.2, 1.10.0 Arnie Cabral Fri, 12/18/2026 - 08:21 Tenable Enclave Security leverages third-party software to help provide underlying functionality. Several of the third-party components ( PHP , Go toolchain, PostgreSQL JDBC Driver , Netty , and Jackson ) were found to contain vulnerabilities, and updated versions have been made available by the providers. Out of caution and in line with best practice, Tenable has opted to upgrade these components to address the potential impact of the issues. This release…",
+   "region": "",
+   "vendors": [
+    "tenable"
+   ],
+   "title_vendors": [
+    "tenable"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T19:04:59.200892+00:00",
+   "id": "04d5844837a28d67"
   },
   {
    "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
@@ -897,6 +988,26 @@
    "id": "3aeade938fbaf241"
   },
   {
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T19:04:59.200892+00:00",
+   "id": "d7e1ba763c15f50e"
+  },
+  {
    "title": "The scam invoice that got almost everything right",
    "url": "https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/",
    "source": "Help Net Security",
@@ -1099,6 +1210,26 @@
    "id": "2bce7c1a02278a90"
   },
   {
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-18T00:00:00+00:00",
+   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T19:04:59.200892+00:00",
+   "id": "73dd2a7b8870ab58"
+  },
+  {
    "title": "Trend Micro Confirms Partner Portal Passwords Exposed in Japan",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUVZBbUFaMGpNSG1EcFduanJ3eG90YlgzUWVZUXgwSTdFelVLTzZJMlBTRlJrMFhRc09JMnJzTW1DV0RhQ3J5ZkhFYklDRXFRQmZvUVZRLTFUZm9kQVJqUmlDa1VFYVlVSDFSNzUwN05DYUhaYVNxcmhLT21PSEllcTV4VnZPaFB4aE55ajhldEZXMUxF?oc=5",
    "source": "Google News: TrendAI",
@@ -1135,6 +1266,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-18T16:49:23.121193+00:00",
    "id": "85e5cc2b88fd826f"
+  },
+  {
+   "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-17T22:55:02+00:00",
+   "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T19:04:59.200892+00:00",
+   "id": "3818f5121552a717"
   },
   {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
