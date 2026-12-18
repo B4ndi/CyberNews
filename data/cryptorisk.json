@@ -2,6 +2,81 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "Patrick Boyle: Binance hack showed crypto is exactly like the bank it claims not to be",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQelpxc1pWcWYtYk1nZ210eGZoNDdwT05iOUt2R1lraE16OGJLS0pIZXFDNWh5Q25XcGU0NHI1R3BUekNkaGlPLUFSazlRREhudXJnVURobmE1dklsVjZNZk5uOHUwOWhmQXhZZFJJQTcyVGIzZG9tMDliSWJwNW0tY19EQ19WR1E5Uzd4VkJaajI5SzlmbkxOQmFlM2NTcW9tOGtISg?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-18T09:45:34+00:00",
+   "reason": "Binance: hack",
+   "id": "6d2e8d2f3375f907",
+   "first_seen": "2026-12-18T11:17:10.124410+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "3 Cybersecurity Stocks Investors May Be Searching After The Binance Hack",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3ZEOTRJSkhjS1JZUjBuM0JuMFdsRC1oMGpUT0pxWkVJTHIycW5mbkkzZjYzV0xHUmhnbHd0ZklTUHREaWN4bTRBMEJLb29yQkxOX3ltSE8xVDlLQ0RCQkwzdmEwUUF4eFRwMl9zTzZFYXZhbnJ4Uk1IOTBmWEZRdnNOZDcxMEM0Y05GblR0TFUtNnhtWlhPM1lmYTRWUDFsRUE?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-18T09:14:50+00:00",
+   "reason": "Binance: Hack",
+   "id": "29f9505fd8bd7798",
+   "first_seen": "2026-12-18T11:17:10.124410+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Is your exchange collateral safe after the Binance hack and MiCA?",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSEpBSWlrYV9ybjdER0pYNnNFaFJiQXlRZ09lWTNpRXhyQ3dvOG5TSkM4R18tTko2d3Y0QUpac0JGUmF3ZG9hZ1c2bkx3cEV4d0lQMWNodk96b2JuZW1PclBuN1dnSE9KczkzMDBrQkplN1ZtU2JTaFhrNE1yNXJLa0tuQi1PS2FjODQxQ2tZTlZhU1huOUphc1NOa3p5OERYNWUwNWNnQnlOTlZNWVQtMlh1STZwLTlwLXFZNjhmSTAyQQ?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-18T09:01:03+00:00",
+   "reason": "Binance: 'hack' (denial/indirect)",
+   "id": "be5a4c53873063ae",
+   "first_seen": "2026-12-18T11:17:10.124410+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Crypto Thefts Top $10 Billion in 2026 After Binance Hack",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUxNQ2NfaHJQYjV5ZWZ0UTNrSE5rNGJ6d0U0aTFrVUZWSS1vN0VkLXhjcjRGd3UtODFvVkU3NVl3N3hXQ2JJY2J6cFZRb0hXMnZYa1p0MFNXNk5VeUxRM3hYVHpQN3pzZWYtTjNHUGxoLWNkb2tWOV9TMFc4UVJYY3pB?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-18T08:09:24+00:00",
+   "reason": "Binance: Hack",
+   "id": "f86bb32411efaf0f",
+   "first_seen": "2026-12-18T11:17:10.124410+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Crypto in 2026: From a $6.3 billion Binance hack to Bitcoin's fall",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeFU4TU8zbER3eUg2cmR0UWtQX0QtN2dQV2ROdE95TzJyUmRWRDE2ME9sNHo3S2VvRHF0NnhKb1RmM19qTTVhZlExbW1oYnpkT2hzdUU4dXJnYjMwc1Jxdmw5NUlmVTdETnZ1TGk1MWhhMkw4X2Uyd29YOXVPNGt4WFduUmVFbDhsb2I1aWlpUUJaQU43ZVNJNzQtVkZ0MHdsMXNnUWhHQjhUMHAwTzJoaEVzWjBjN3dRRVJCa2xieFdvVWtxeVHSAcwBQVVfeXFMTmxsWnJ0XzhIcUp5SU43U29hSkNqQUUyaDFoZndBMFNOdGtubE05WVRSMk8xa0FJeHlHRFpUeVF2TUdsek1BWDFfeTV1dHJBZVcwUDRtMmJ2dkdoWjlLS2FaTFpJbUhldEhaSXlxbUJURW5vVkZEbFJoUHdRbWhWOVFwd0ktYi1HUWV3VzlmTUZmRVpoeS1NLUtqWno4S1dKcUNOSExMX1pXT01Ydm5OeU5naUU1ZThkNHFUbXdTcjM1d3NUX1d3b0hfamNm?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-18T06:10:28+00:00",
+   "reason": "Binance: hack",
+   "id": "69acda5965c7cd79",
+   "first_seen": "2026-12-18T11:17:10.124410+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "Crypto Theft Reaches Record $10 Billion in 2026, Led by Binance Hack",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RazBUVTl2Z3A3elVQRG04b09KM25LLVdaQ3pmZXNKWWsxb0xOMUFLcXZIYlVnNHJ5akxLdjNMTGZ2V3BQcnVUd2VDZ0ZfdGFQMW9iQ1hQdWlRYWJKN0hDck40cV9WMFowMTQzTlFOZ3NnQQ?oc=5",
    "source": "Google News: Binance risk",
