@@ -2,6 +2,126 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "Attention: Was This Altcoin Listed on Binance Hacked? Price Dropped Sharply",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DcnlSLWZNTDY1UnNaRE94REJfdnZta2FxeGNpMUZsRzY1OHJaMGUzQk1ZMkxBcU5ZQWdMRmhzdWJxNGpnbDJzMGlVamxGSTQzWTBpYmRBYjFtUQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-18T21:03:20+00:00",
+   "reason": "Binance: Hacked",
+   "id": "b960f9086d9b8b9c",
+   "first_seen": "2026-12-18T21:07:59.218209+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance’s $6.3B hack linked to fake blockchain startup",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3d3NScjF0S0ZHbk56S3hKMjVtSFBHc3hvR19ZOWE4dVlLbGY2cWhnckJLQjBSaGNfZF8xd2tSNERxVW5CaG5VbGJNNVdxaDNxcDV4b0Y4VDRJNmE2WWNXOGFzQTJ4Z3YxemYtdld6UGNCQzRqT3RlY0l2aFBjZw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-18T20:43:23+00:00",
+   "reason": "Binance: 'hack' (denial/indirect)",
+   "id": "7b18a5537cf65814",
+   "first_seen": "2026-12-18T21:07:59.218209+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Bloomberg Links CITA Lab to $6.3 Billion Binance Hack",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPREoyVk5xSW1aV3I3WW5jTTVIbU5md0pWa2M1SjB6bzBublVNT0FFOFNyVTVFSF9JeFhyUjNxRU1pdEk0NldVaDY1dGVLalEtVWM3YWZSMHUtZHVtOUk2bmwwSjFzN3pIVzVacmVtdFZKX1hLZWdGQ0M0RXVIUzBFRURzUGd1dzVOaGdMc2lB?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-18T19:52:33+00:00",
+   "reason": "Binance: Hack",
+   "id": "bffecf1cac4c5da2",
+   "first_seen": "2026-12-18T21:07:59.218209+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXYzOXNYNWxrdUZ3bWpIa3FBSVBkdDhxWm9CbDQwbnZjd2JkY3J2eWtub1NfV2lZcDdCOUUzMmxReWFHS3FlTlhjTzRXTHNwMmR5a3oySWlqaEM4LUZvN1hTZUZ3U2MyQ2stcnVVZGZXM2pzU3ZiYzd1bGFVSWFScnAwMElvUTJWeVpRamoya3M5ekhabFBNTUpzWjFCemZILTNEVlh2M1BaOGI1U3N6QzBR?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-18T19:00:09+00:00",
+   "reason": "Binance: Heist",
+   "id": "f1b47e60b43cfaf9",
+   "first_seen": "2026-12-18T21:07:59.218209+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase claims no SSNs were accessed in Au10tix breach",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS3c5LTBLRnRyVjlvdEZ0Zm5NNWlBSTQ0Zy1QNW9OMEJ4eWFvM2R2UlZZQml4SVFWU3F6eHBuUnVrVDYtVnA3ci0zeXdmTFFOdFVPdDZldHI1alA3a25zY2lRSkxYdmFFdDFYZFg1VmRCMnpuTDVGOWZlM2ZRZkpsN2FsMUFRN1ZxZlVuNFJ5Z3NKdlY3Q0syNA?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-18T18:29:30+00:00",
+   "reason": "other exchange: breach",
+   "id": "a0e84b2de53c565b",
+   "first_seen": "2026-12-18T21:07:59.218209+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+   "source": "Decrypt",
+   "published": "2026-12-18T17:52:03+00:00",
+   "reason": "other exchange: Breach",
+   "id": "81545e9c95af3846",
+   "first_seen": "2026-12-18T21:07:59.218209+00:00",
+   "sent": false,
+   "sources": [
+    "Decrypt"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Crypto thefts top US$9bn in 2026 as Binance hack dominates",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pYmkwMm1rdFdQdnlaRmViVmVyUmJCLWJpVjhJZk9iNnBmdTN5b1BqbERiNDI4QVZJdFhBVkZFTGYyQXA5NVhFU2N4amZHUW1aSW1DeGQ0cjN6am5QYy12MmRR?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-18T17:37:00+00:00",
+   "reason": "Binance: hack",
+   "id": "a53d815044df6b45",
+   "first_seen": "2026-12-18T21:07:59.218209+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Crypto theft hits record USD 10 Billion in 2026 as Binance hack fuels losses",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU25mZHlUSEFwekdzSFVTNnZlOFhrZHk3VTZ2TVhreWNaYTZKWTNLSHlaSHVHWVdkVWltOWRKVWlZTFNRNk12eGlMQUhtWVk2UEkwWEZNOFBLTGZtU3FBa3pGRE1WMzVXWTZHaUdXQXZyNTViR0lKUzFlVmk1TmhTOHZjNTA0ZDBTUkNaelNXNG9rVE5VbmhmTG1qZkd2SUpmdWwwMlpBcmlrZlh4YnB2a1J5RS1rRlRLdHJN?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-18T15:19:58+00:00",
+   "reason": "Binance: hack",
+   "id": "2dc2246782420056",
+   "first_seen": "2026-12-18T21:07:59.218209+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "Patrick Boyle: Binance hack showed crypto is exactly like the bank it claims not to be",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQelpxc1pWcWYtYk1nZ210eGZoNDdwT05iOUt2R1lraE16OGJLS0pIZXFDNWh5Q25XcGU0NHI1R3BUekNkaGlPLUFSazlRREhudXJnVURobmE1dklsVjZNZk5uOHUwOWhmQXhZZFJJQTcyVGIzZG9tMDliSWJwNW0tY19EQ19WR1E5Uzd4VkJaajI5SzlmbkxOQmFlM2NTcW9tOGtISg?oc=5",
    "source": "Google News: Binance risk",
