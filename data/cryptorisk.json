@@ -41,6 +41,7 @@
    "first_seen": "2026-12-18T11:17:10.124410+00:00",
    "sent": false,
    "sources": [
+    "Google News: Binance risk",
     "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
@@ -59,6 +60,21 @@
     "Google News: Binance risk"
    ],
    "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Bitfinex Review 2026: The 2016 Hack, Safety Record, and Who It Suits",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NZW9ELXZILWVjaDNuS3BwelVydE9kREt3c1Q4TkQwWmQ4MjcyNGhaMVVzdG1OcHNkQUp1ckM0VHlBVnZGd3ZrZnpoQ2Q0bDJ0RVN0cV9udk5SRnVHV1puT1gxOEFFWG1lWE5CS1Q1eVhpb0dl?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-18T07:49:26+00:00",
+   "reason": "other exchange: Hack",
+   "id": "8cfe757e2365a52b",
+   "first_seen": "2026-12-18T16:48:32.431147+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "bitfinex:hack"
   },
   {
    "level": "critical",
@@ -238,6 +254,21 @@
    "sources": [
     "Google News: Binance risk",
     "Google News: exchange hacks"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "North Korean Hackers Steal Record $7.4 Billion Worth of Crypto in 2026, 86% From Binance",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZnRWZldJV3RGd1lvazl4TjRNVm5Xb2ZFaWlRSEVBS3hWbzNSSVpwRXVMVnM2d2gyYnBBV3hNN2pUMUdyMy1IR2NaNVJQaldrdVprSTBTcWlTMjZJVHpMbDJHVXV4ZWo0aGpBZ3EwLXV2amN2MFpna2lMVTFHRlZPaTBjU2FTSXVROS1ObTNJdmlOcTFUam04cjUyb2E4NjFVSHNOcEFCZXZ4M1B4MjRySTRuejZfOUo4V2RJNEFjQXhvSXh5VGVxVmZvMGtaTS1rLWJ4UnJiQ2tCUQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-16T18:44:06+00:00",
+   "reason": "Binance: Hackers",
+   "id": "b436d872ac94cbb7",
+   "first_seen": "2026-12-18T16:48:32.431147+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
    ],
    "incident": "binance:hack"
   },
