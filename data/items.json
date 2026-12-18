@@ -1,6 +1,422 @@
 {
  "items": [
   {
+   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-18T11:13:35+00:00",
+   "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "e1dc9bae8138cb85"
+  },
+  {
+   "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-18T11:05:52+00:00",
+   "summary": "Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection. In a short video selfie, users read randomized digits aloud and say what they’re authorizing, such as opening an account or approving a transfer. This helps businesses confirm that the person they verified is present and explicitly approves the action while giving users a chance to spot a scam before proceeding. “Businesses need to know whether the … More → The post Persona introduces spoken authorization to defend against phishing and injection attacks…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "22db0beff313f3a8"
+  },
+  {
+   "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+   "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-18T11:05:32+00:00",
+   "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "96be222ad6542194"
+  },
+  {
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-18T11:04:15+00:00",
+   "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-154269"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "c738d75e21f66357"
+  },
+  {
+   "title": "Red Hat offers free readiness review to kick-start post-quantum migration",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-18T10:56:09+00:00",
+   "summary": "Red Hat has announced the global availability of the Post-Quantum Cryptography (PQC) Readiness Review from Red Hat Consulting. This no-cost, expert-led engagement is designed to help organizations evaluate current Red Hat infrastructure and establish a practical path to quantum readiness. While fault-tolerant quantum computers are still emerging, the risk to enterprise data is already active with “harvest now, decrypt later” activities. Through this attack vector, adversaries can intercept and store encrypted traffic today to decrypt … More → The post Red Hat offers free readiness review to…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "551c0f154cc36aae"
+  },
+  {
+   "title": "Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-18T10:55:29+00:00",
+   "summary": "A Russian cybercriminal who paid a state-backed hacking group to break into the control systems of oil and gas facilities, and then tried to sell one of its attacks to buyers that included the Russian government, will spend 100 months in a US federal prison. Artem Vladimirovich Revenskii, 31, of Moscow, also known as “Digit” and “Digits,” has been in US custody since November 2025 and pleaded guilty in May to conspiracy to commit wire … More → The post Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "5a757784d60f53c8"
+  },
+  {
+   "title": "Fiorano AI Shield detects malicious requests before they reach critical business systems",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-18T10:49:58+00:00",
+   "summary": "Fiorano Software has announced Fiorano AI Shield, an on-premise AI cybersecurity threat protection product that can sit beside API gateways, AI agents and applications. Enterprises are adopting agentic digital transformation faster than they can secure it. Prompt injection, jailbreaks, data leakage and suspicious logins now sit alongside traditional application risks that most existing cybersecurity products are not built to address. Fiorano AI Shield covers: Application and API attacks: the full OWASP Top 10, including injection, … More → The post Fiorano AI Shield detects malicious…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "bece2f2d5e40845a"
+  },
+  {
+   "title": "GitLab 19.7 adds safeguards for agent-driven software development",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-18T10:40:22+00:00",
+   "summary": "GitLab has announced GitLab 19.7, which delivers more than 270 new capabilities that improve how teams build, secure, and release software at agent scale. New capabilities let teams govern the skills coding agents follow, catch breaking changes before they merge, find more leaked secrets with a new detection engine, and control daily agent spend. Agents write a growing share of enterprise code, and that speed only lasts when review, security checks, and spend limits keep … More → The post GitLab 19.7 adds safeguards for agent-driven software development appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "48dc054715387ee9"
+  },
+  {
+   "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+   "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-18T10:39:24+00:00",
+   "summary": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "0b44f1a2cdb86542"
+  },
+  {
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-18T10:20:40+00:00",
+   "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "f23de44869f1aeda"
+  },
+  {
+   "title": "NCSC – CERT-SE veckobrev v.51",
+   "url": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v51.html",
+   "source": "CERT-SE",
+   "kind": "news",
+   "published": "2026-12-18T10:15:00+00:00",
+   "summary": "I veckan publicerades ett blixtmeddelande med anledning av en sårbarhet i VPN-webbservern i Cisco Secure Firewall Adaptive Security Appliance (ASA) Software och Cisco Secure Firewall Threat Defense (FTD) Software. Sårbarheten CVE-2026-131524 har fått en CVSS-klassning på 10.0. En säkerhetsuppdatering publicerades redan i september för att åtgärda sårbarheten och det finns uppgifter om att den utnyttjas aktivt sedan åtminstone november.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "ef41aff86fef7b4b"
+  },
+  {
+   "title": "Cloaked phishing kit built for live vishing calls targets customers of some 40 banks",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-18T10:12:36+00:00",
+   "summary": "Customers of some 40 US and UK banks are being targeted by a phishing kit that serves its pages only when a human operator approves the visitor. The kit has been spotted impersonating Chase, Wells Fargo, Bank of America, USAA, Navy Federal Credit Union, Charles Schwab, TD Bank, Barclays, Santander and others, the urlscan Threat Research Team has found. The researchers assess with high confidence that it is designed to be used during live voice … More → The post Cloaked phishing kit built for live vishing calls targets customers of some 40 banks appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "e45d0a08b13aacb0"
+  },
+  {
+   "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+   "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-18T10:03:32+00:00",
+   "summary": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's usual commission. The article Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "721ecb317152d797"
+  },
+  {
+   "title": "NIST wants forensic labs’ deepfake findings to stand up in court",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-18T10:01:21+00:00",
+   "summary": "The U.S. National Institute of Standards and Technology (NIST) has announced a new effort to strengthen deepfake detection in digital forensics, addressing growing concerns over the authenticity of digital evidence. Through its Guardians of Forensic Evidence initiative, the agency aims to develop an evaluation framework and best practices for identifying manipulated images, videos and audio recordings. Addressing deepfake detection challenges The project aims to help forensic examiners and law enforcement agencies improve the reliability of … More → The post NIST wants forensic labs’…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "fa6c219e721ce656"
+  },
+  {
+   "title": "Upwind positions itself for the next phase of AI security as the market consolidates",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-18T09:50:34+00:00",
+   "summary": "The proposed acquisitions of Zenity and Noma are raising an important question for CISOs: As AI security becomes a priority for enterprises, which platforms can keep pace with the technology’s rapid development? While established technology companies are acquiring specialized vendors to strengthen their AI security capabilities, Upwind is pursuing a different strategy: building AI security into its existing cloud security platform. The distinction matters as organizations move beyond experimenting with generative AI and begin deploying … More → The post Upwind positions itself for the next…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "d5da60d94907f32a"
+  },
+  {
+   "title": "Booking.com discloses second breach this year, customers’ ID verification data exposed",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-18T09:46:05+00:00",
+   "summary": "Data that Booking.com customers handed over to verify their identity may have been accessed by unauthorized third parties, the travel platform has warned some users. The incident happened at “an independent identity verification service provider used by Booking.com,” the company said in a data breach notification shared by a Reddit user. Booking.com didn’t name the provider or disclose when the unauthorized access took place, how the attackers got in, or how many customers are affected. … More → The post Booking.com discloses second breach this year, customers’ ID verification data exposed…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "a9c06c4df1df728f"
+  },
+  {
+   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-18T09:16:32+00:00",
+   "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "3a41d3cb0e15f7b3"
+  },
+  {
+   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+   "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-18T09:12:30+00:00",
+   "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-151754"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "ad4e33f9e9d76f03"
+  },
+  {
+   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+   "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-18T09:06:31+00:00",
+   "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "8dd5a2defac949e1"
+  },
+  {
+   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-18T08:56:08+00:00",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-133146"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "73d77e45cf9bd7fb"
+  },
+  {
+   "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-18T08:55:23+00:00",
+   "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs. Google says the change will help prevent malicious activity and keep its platforms stable. The article Google will ban AI agents from accessing its ad platforms starting in January 2027 appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "2a115ce16c311872"
+  },
+  {
+   "title": "1Password links November security breach to fake job interview",
+   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-18T08:13:51+00:00",
+   "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "d188e5713effe4b4"
+  },
+  {
    "title": "The scam invoice that got almost everything right",
    "url": "https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/",
    "source": "Help Net Security",
@@ -16,6 +432,42 @@
    "own_vendor": "",
    "first_seen": "2026-12-18T06:48:52.130912+00:00",
    "id": "6932a3b5a7f7a9b1"
+  },
+  {
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-18T06:04:58+00:00",
+   "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "1cd8a463c6b19422"
+  },
+  {
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-18T06:00:54+00:00",
+   "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "2621a255233d0a9a"
   },
   {
    "title": "Three controls to consider for third-party vendor risk",
@@ -92,12 +544,12 @@
    "id": "7ad7d1ad5b679869"
   },
   {
-   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
    "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-18T05:18:19+00:00",
-   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
    "region": "",
    "vendors": [],
    "title_vendors": [],
@@ -145,6 +597,45 @@
    "own_vendor": "",
    "first_seen": "2026-12-18T06:48:52.130912+00:00",
    "id": "e86c773126ef292a"
+  },
+  {
+   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+   "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-18T00:00:00+00:00",
+   "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "8f64ba1416ff1ce7"
+  },
+  {
+   "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+   "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-18T00:00:00+00:00",
+   "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "bfad511bbafd7716"
   },
   {
    "title": "Trend Micro Confirms Partner Portal Passwords Exposed in Japan",
@@ -9559,6 +10050,27 @@
    "id": "0ab452a09bfd20ca"
   },
   {
+   "title": "Darktrace warns of AI governance gaps in retail cyber risk",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVjRrbFR4MWM0c3BqVjMzaERoSWlWeVoyVS1uTFRVWDZLMS04XzliWE5mNk1NLVUwVDFQaTBhZ3FZSGd6c0hDdk9QYU5ja0YxMW5Ea3JLZjZLMjhqc3hQcUFLSVBsOGVEcGtYUDVuenZ3bmRocXdZYjBYaVRKSUQ5dDhSa2llQlhZV0lCU1BqOE8?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-12-14T02:22:56+00:00",
+   "summary": "Darktrace warns of AI governance gaps in retail cyber risk IT Brief Australia",
+   "region": "",
+   "vendors": [
+    "darktrace"
+   ],
+   "title_vendors": [
+    "darktrace"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "eeac4d5ee19b2f89"
+  },
+  {
    "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
    "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
    "source": "The Record",
@@ -9805,6 +10317,29 @@
    "own_vendor": "",
    "first_seen": "2026-12-14T08:49:32.002990+00:00",
    "id": "0a3de4ee84300023"
+  },
+  {
+   "title": "Darktrace - 2026 Funding Rounds & List of Investors",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSWNkQnZWZmNEM3RIdjBieHBsYWVuRVNvSTdaQmlaS2xodVBGOXE4aFBZREtGNFFXVVVBQ3FZSTlKVFVOd2g0bzFZckR6YXgtd1Q3WDBfUFdqYnI4OTExT01tYmxZZlpOaEtCTm14amRrcFpXTTdBYWRRRFlZTlpFOU9UbXBzM1hOZmFmNU4tR29mS3ZvMnNvU2drbXdRaWFFWUdCSVRHaVhCWkRn?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-12-13T08:02:36+00:00",
+   "summary": "Darktrace - 2026 Funding Rounds & List of Investors Tracxn",
+   "region": "",
+   "vendors": [
+    "darktrace"
+   ],
+   "title_vendors": [
+    "darktrace"
+   ],
+   "cves": [],
+   "tags": [
+    "deal"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "7d78864d9f295959"
   },
   {
    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
