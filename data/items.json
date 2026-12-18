@@ -1,6 +1,61 @@
 {
  "items": [
   {
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-18T22:41:27+00:00",
+   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T22:55:12.537140+00:00",
+   "id": "f2bf7c7ca86faf41"
+  },
+  {
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-18T21:36:22+00:00",
+   "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T22:55:12.537140+00:00",
+   "id": "7174ad189a4027eb"
+  },
+  {
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-18T21:11:31+00:00",
+   "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T22:55:12.537140+00:00",
+   "id": "96d4e41f6a10f0a7"
+  },
+  {
    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
    "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
    "source": "BleepingComputer",
@@ -1299,27 +1354,6 @@
    "id": "2a115ce16c311872"
   },
   {
-   "title": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iTUVTTnVPcXg1QTY1ZDEzZWtTalVZallOLThKZGJZT3ozOTRHNF9zZFIwcGt3eEtJZV93LW1kZ1N1dkpVV05GOXdKVkY4T2xicHNN?oc=5",
-   "source": "Google News: TrendAI",
-   "kind": "news",
-   "published": "2026-12-18T08:26:11+00:00",
-   "summary": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "region": "",
-   "vendors": [
-    "trendai"
-   ],
-   "title_vendors": [
-    "trendai"
-   ],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "own_vendor": "",
-   "first_seen": "2026-12-03T05:25:48.655812+00:00",
-   "id": "0ef635c39cc04f6a"
-  },
-  {
    "title": "1Password links November security breach to fake job interview",
    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
    "source": "BleepingComputer",
@@ -1601,6 +1635,25 @@
    "id": "73dd2a7b8870ab58"
   },
   {
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-18T00:00:00+00:00",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T22:55:12.537140+00:00",
+   "id": "d89c0cd582d77935"
+  },
+  {
    "title": "Trend Micro Confirms Partner Portal Passwords Exposed in Japan",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUVZBbUFaMGpNSG1EcFduanJ3eG90YlgzUWVZUXgwSTdFelVLTzZJMlBTRlJrMFhRc09JMnJzTW1DV0RhQ3J5ZkhFYklDRXFRQmZvUVZRLTFUZm9kQVJqUmlDa1VFYVlVSDFSNzUwN05DYUhaYVNxcmhLT21PSEllcTV4VnZPaFB4aE55ajhldEZXMUxF?oc=5",
    "source": "Google News: TrendAI",
@@ -1692,6 +1745,27 @@
    "own_vendor": "",
    "first_seen": "2026-12-17T23:36:31.850110+00:00",
    "id": "45b9ec9960f02c63"
+  },
+  {
+   "title": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iTUVTTnVPcXg1QTY1ZDEzZWtTalVZallOLThKZGJZT3ozOTRHNF9zZFIwcGt3eEtJZV93LW1kZ1N1dkpVV05GOXdKVkY4T2xicHNN?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-17T22:03:26+00:00",
+   "summary": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-03T05:25:48.655812+00:00",
+   "id": "0ef635c39cc04f6a"
   },
   {
    "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
