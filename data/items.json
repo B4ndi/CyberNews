@@ -1,6 +1,173 @@
 {
  "items": [
   {
+   "title": "The scam invoice that got almost everything right",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-18T06:30:04+00:00",
+   "summary": "In this interview with Help Net Security, Ben Skean, Director of Cyber Threat Intelligence at 360 Privacy, walks through a recent scam aimed at the family office of an ultra-high-net-worth family. The attacker sent fake permit invoices tied to a real renovation, using real municipal names, addresses and letterhead. Skean explains how the attacker likely pieced together the details from a networking profile, business filings, permit records and a licensing directory. He ranks where scammers … More → The post The scam invoice that got almost everything right appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T06:48:52.130912+00:00",
+   "id": "6932a3b5a7f7a9b1"
+  },
+  {
+   "title": "Three controls to consider for third-party vendor risk",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-risk-video/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-18T06:00:16+00:00",
+   "summary": "In this Help Net Security video, Phil Greenwood, founder of CodeIntero, looks at three incidents and what they show about third-party vendor risk. Greenwood says a questionnaire records what a vendor says on one day, but the software keeps changing after that. He covers three controls. The first is monitoring, which means asking what changed and checking what you download. The second is contract clauses that set deadlines for incident notices. The third is access … More → The post Three controls to consider for third-party vendor risk appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T06:48:52.130912+00:00",
+   "id": "fd0cb1ee457e8d59"
+  },
+  {
+   "title": "Old OT vulnerabilities can stay dangerous for years",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-18T05:30:07+00:00",
+   "summary": "Industrial companies are running out of time to patch operational technology (OT), the equipment that runs factories, utilities and even supermarket refrigeration. Cyolo went through three years of U.S. government data and found new flaws being exploited within days of disclosure, while others were flagged years after they became public. Researchers worked from the records of CISA, the federal cybersecurity agency, which keeps a catalog of vulnerabilities known to have been exploited. The catalog covers … More → The post Old OT vulnerabilities can stay dangerous for years appeared first on…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T06:48:52.130912+00:00",
+   "id": "16a4b538a3728c16"
+  },
+  {
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-18T05:21:43+00:00",
+   "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-138442"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T06:48:52.130912+00:00",
+   "id": "e20f692d93d667d9"
+  },
+  {
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-18T05:21:26+00:00",
+   "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T06:48:52.130912+00:00",
+   "id": "7ad7d1ad5b679869"
+  },
+  {
+   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-18T05:18:19+00:00",
+   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-149556"
+   ],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T06:48:52.130912+00:00",
+   "id": "559a1aa04ff3deee"
+  },
+  {
+   "title": "Steal a session and many ZTNA setups won’t ask who you are again",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/vpn-to-ztna-survey/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-18T05:00:58+00:00",
+   "summary": "Many companies that have moved to zero trust network access, or ZTNA, still run it a lot like the VPN it was meant to replace. They check who you are at the door, then leave you alone for the rest of the visit. A thief who steals your session gets the same courtesy. Versa surveyed 293 security and IT leaders whose organizations have at least some ZTNA in place. The idea behind the technology is … More → The post Steal a session and many ZTNA setups won’t ask who you are again appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T06:48:52.130912+00:00",
+   "id": "5c56bf98f68504e1"
+  },
+  {
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-12-18T05:00:13+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T06:48:52.130912+00:00",
+   "id": "e86c773126ef292a"
+  },
+  {
+   "title": "Trend Micro Confirms Partner Portal Passwords Exposed in Japan",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUVZBbUFaMGpNSG1EcFduanJ3eG90YlgzUWVZUXgwSTdFelVLTzZJMlBTRlJrMFhRc09JMnJzTW1DV0RhQ3J5ZkhFYklDRXFRQmZvUVZRLTFUZm9kQVJqUmlDa1VFYVlVSDFSNzUwN05DYUhaYVNxcmhLT21PSEllcTV4VnZPaFB4aE55ajhldEZXMUxF?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-17T23:06:43+00:00",
+   "summary": "Trend Micro Confirms Partner Portal Passwords Exposed in Japan eSecurity Planet",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T06:48:52.130912+00:00",
+   "id": "5cf4792bfc4bb0d9"
+  },
+  {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
    "source": "Hugging Face Blog",
@@ -5012,6 +5179,29 @@
    "own_vendor": "",
    "first_seen": "2026-12-16T08:02:08.719153+00:00",
    "id": "33bb5d46865e2bd0"
+  },
+  {
+   "title": "Trend Micro Data Breach Exposes Partner Portal Passwords After NemesIIS Attack",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRVFozSHI3TGwwVHlzZzBPcmRJa3FNYmszWXgwT1Bka0NXWExGM1JvbXZSZ0tKM2pSVUx3Nm1LMVFxM0lRVzlNZVJsR2FXa2x1OGhzV1dDT05nWlnSAVtBVV95cUxQUVRaM0hyN0xsMFR5c2cwT3JkSWtxTWJrM1l4ME9QZGtDV1hMRjNSb212UmdLSjNqUlVMdzZtSzFRcTNJUVc5TWVSbEdhV2tsdThoc1dXQ09OZ1pZ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T05:25:54+00:00",
+   "summary": "Trend Micro Data Breach Exposes Partner Portal Passwords After NemesIIS Attack Cyber Press",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T06:48:52.130912+00:00",
+   "id": "7887cb6049916e65"
   },
   {
    "title": "Trend Micro Data Breach Exposes Customer Credentials in Ongoing NemesIIS Attacks",
