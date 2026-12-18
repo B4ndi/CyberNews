@@ -1,6 +1,253 @@
 {
  "items": [
   {
+   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+   "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-18T14:00:00+00:00",
+   "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T14:06:34.461075+00:00",
+   "id": "24098f0ad5561f3f"
+  },
+  {
+   "title": "Trend Micro Attack",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU2swcndSOFB6X0JseXBZR1ppdEZJd1FLelR3aklDM213Q3pSalMxMVFhSDdOV3F3UENTZGFJZGdYWmRyOHZjMUs2TXJvYWNkZUpVQzF3UzhMaG5vX1ZwNWJiNUgxZHdTb0Q5bHExRW1mNHpkTm5CSGJpSVh3cU1veDBB?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-18T13:27:15+00:00",
+   "summary": "Trend Micro Attack eSecurity Planet",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T14:06:34.461075+00:00",
+   "id": "61449868f974578c"
+  },
+  {
+   "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+   "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-18T13:22:46+00:00",
+   "summary": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline to ask before acting. The article Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T14:06:34.461075+00:00",
+   "id": "85b9354456e4fef6"
+  },
+  {
+   "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-18T13:02:58+00:00",
+   "summary": "A flaw (CVE-2026-151754) that lets unauthenticated attackers run commands on Barracuda Email Security Gateway (ESG) appliances through the devices’ own log files has been exploited in the wild, Barracuda confirmed in a security advisory. The fix for the flaw, which has a CVSS score of 9.2, arrived on Wednesday. The company has “identified exploitation activity affecting a limited number of ESG appliances,” but did not say how many customers were compromised or who might be … More → The post Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-151754"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T14:06:34.461075+00:00",
+   "id": "309bc5a2a14516ed"
+  },
+  {
+   "title": "Microsoft Security Scan Triggered Major Azure Outage",
+   "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-18T12:53:57+00:00",
+   "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "outage"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T14:06:34.461075+00:00",
+   "id": "f055506286166982"
+  },
+  {
+   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+   "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-18T12:20:42+00:00",
+   "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T14:06:34.461075+00:00",
+   "id": "9616900b4a35fef0"
+  },
+  {
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-18T12:02:23+00:00",
+   "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "deal"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T14:06:34.461075+00:00",
+   "id": "3ae866dfddc080fb"
+  },
+  {
+   "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+   "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-18T11:49:29+00:00",
+   "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model outside China. Still, a wide gap remains between Flash and top closed models from OpenAI, Anthropic, and Google. The article Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T14:06:34.461075+00:00",
+   "id": "9a9d591df1ef0616"
+  },
+  {
+   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-18T11:41:57+00:00",
+   "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T14:06:34.461075+00:00",
+   "id": "52eb28b41ea437e9"
+  },
+  {
+   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-18T11:37:38+00:00",
+   "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T14:06:34.461075+00:00",
+   "id": "12db1dfe5357769f"
+  },
+  {
+   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+   "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-18T11:26:00+00:00",
+   "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T14:06:34.461075+00:00",
+   "id": "da5dc26b98a40bde"
+  },
+  {
+   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-18T11:25:19+00:00",
+   "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T14:06:34.461075+00:00",
+   "id": "8a086d7abc3495e4"
+  },
+  {
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-18T11:24:48+00:00",
+   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T14:06:34.461075+00:00",
+   "id": "6536eaddc32dd109"
+  },
+  {
    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
    "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
    "source": "The Hacker News",
@@ -300,6 +547,26 @@
    "id": "a9c06c4df1df728f"
   },
   {
+   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+   "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-18T09:17:00+00:00",
+   "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "8f64ba1416ff1ce7"
+  },
+  {
    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
    "source": "BleepingComputer",
@@ -336,6 +603,25 @@
    "own_vendor": "",
    "first_seen": "2026-12-18T11:17:35.658673+00:00",
    "id": "ad4e33f9e9d76f03"
+  },
+  {
+   "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+   "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-18T09:10:00+00:00",
+   "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-18T11:17:35.658673+00:00",
+   "id": "bfad511bbafd7716"
   },
   {
    "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
@@ -599,43 +885,24 @@
    "id": "e86c773126ef292a"
   },
   {
-   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-   "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-   "source": "The Record",
-   "kind": "news",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
    "published": "2026-12-18T00:00:00+00:00",
-   "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+   "summary": "",
    "region": "",
    "vendors": [],
    "title_vendors": [],
    "cves": [],
    "tags": [
-    "breach",
-    "crypto"
+    "ai_industry",
+    "ai_security"
    ],
    "cvss": null,
    "own_vendor": "",
-   "first_seen": "2026-12-18T11:17:35.658673+00:00",
-   "id": "8f64ba1416ff1ce7"
-  },
-  {
-   "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
-   "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-18T00:00:00+00:00",
-   "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
-   "region": "",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "eu"
-   ],
-   "cvss": null,
-   "own_vendor": "",
-   "first_seen": "2026-12-18T11:17:35.658673+00:00",
-   "id": "bfad511bbafd7716"
+   "first_seen": "2026-12-18T14:06:34.461075+00:00",
+   "id": "2bce7c1a02278a90"
   },
   {
    "title": "Trend Micro Confirms Partner Portal Passwords Exposed in Japan",
