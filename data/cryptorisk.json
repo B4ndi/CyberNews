@@ -106,6 +106,22 @@
    "incident": "binance:hack"
   },
   {
+   "level": "warning",
+   "title": "CNA938 Rewind - Binance US$6.3 billion hack: What happened and how safe are crypto exchanges?",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNGx6YklBbjFkdXltUnJrQmQxeTZYbk1kc1JDaHpBQ1N2SzhybUxqcExrLTVKMHBZb2R2cG0yUGNveHhNbXY5V0JLRmNqa1hKSFZFQ2dGOUhTQTdfWlZpcDlZWlRFbkR5OEhnb3BPNnpKai0wRjRHM3cwMUJOeHBjNjFLNURBZHcyLUVjUXQtQUQxazFFSVM4akNSRi1zVHFtbHVXNFFQZEozOUkySUNKTk4yQktHQS1sMkx0SUZSMVZSX25Dc0h5cVNIYk9sekVrM0ZqT1hMUHRSZw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-19T04:33:26+00:00",
+   "reason": "Binance: 'hack' (denial/indirect)",
+   "id": "2b06ae4c79534989",
+   "first_seen": "2026-12-19T20:14:26.538182+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "critical",
    "title": "The Risk Beyond the Binance Hack",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSlBMbk1CMmtxNVNWMmlzTnBIUXhpZ3lRQ25DR0tLM2F6bU9aY0JDeHBKWUpJNnR5VDRHcHppMHpMS1FhM01zRGJaX0NQNjI4eDZMejcyVWxhbTBNOHVxc25HYUEwZ2VEZTdtU2wtaW5ORzkwVmo3ajV3dExLVnhjOUlWR0k1QjVReUlQZkVQT21GMHJyejdr?oc=5",
