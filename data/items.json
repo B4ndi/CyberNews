@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+   "url": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-19T02:23:06.304887+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "crowdstrike",
+   "first_seen": "2026-12-19T02:23:06.304887+00:00",
+   "id": "7df29f131ed70119"
+  },
+  {
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
    "source": "BleepingComputer",
@@ -1595,6 +1618,27 @@
    "id": "e86c773126ef292a"
   },
   {
+   "title": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iTUVTTnVPcXg1QTY1ZDEzZWtTalVZallOLThKZGJZT3ozOTRHNF9zZFIwcGt3eEtJZV93LW1kZ1N1dkpVV05GOXdKVkY4T2xicHNN?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-18T01:25:10+00:00",
+   "summary": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-03T05:25:48.655812+00:00",
+   "id": "0ef635c39cc04f6a"
+  },
+  {
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
    "source": "Hugging Face Blog",
@@ -1652,6 +1696,45 @@
    "own_vendor": "",
    "first_seen": "2026-12-18T22:55:12.537140+00:00",
    "id": "d89c0cd582d77935"
+  },
+  {
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-18T00:00:00+00:00",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T02:23:06.304887+00:00",
+   "id": "82e2ef08ecd121b5"
+  },
+  {
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-18T00:00:00+00:00",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T02:23:06.304887+00:00",
+   "id": "d0c14dbf5a76a849"
   },
   {
    "title": "Trend Micro Confirms Partner Portal Passwords Exposed in Japan",
@@ -1745,27 +1828,6 @@
    "own_vendor": "",
    "first_seen": "2026-12-17T23:36:31.850110+00:00",
    "id": "45b9ec9960f02c63"
-  },
-  {
-   "title": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iTUVTTnVPcXg1QTY1ZDEzZWtTalVZallOLThKZGJZT3ozOTRHNF9zZFIwcGt3eEtJZV93LW1kZ1N1dkpVV05GOXdKVkY4T2xicHNN?oc=5",
-   "source": "Google News: TrendAI",
-   "kind": "news",
-   "published": "2026-12-17T22:03:26+00:00",
-   "summary": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "region": "",
-   "vendors": [
-    "trendai"
-   ],
-   "title_vendors": [
-    "trendai"
-   ],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "own_vendor": "",
-   "first_seen": "2026-12-03T05:25:48.655812+00:00",
-   "id": "0ef635c39cc04f6a"
   },
   {
    "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
