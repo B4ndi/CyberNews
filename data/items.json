@@ -1,6 +1,139 @@
 {
  "items": [
   {
+   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+   "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-19T14:17:14+00:00",
+   "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for production use. The article Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T14:23:58.578094+00:00",
+   "id": "a08493666aee1b82"
+  },
+  {
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-19T12:58:06+00:00",
+   "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T14:23:58.578094+00:00",
+   "id": "bfbb9f36e58091c0"
+  },
+  {
+   "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+   "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-19T12:48:12+00:00",
+   "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day. Clear rules helped, but fees and penalties made little difference, possibly because agents have no financial stake of their own. The article Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T14:23:58.578094+00:00",
+   "id": "d4909f13ef0cbbe3"
+  },
+  {
+   "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
+   "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-19T12:41:16+00:00",
+   "summary": "About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. Labs can take months for the same work. The ATF warns, though, that when investigators already get local matches, the evidence often never makes it into NIBIN, the national database with over eight million records. The article US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T14:23:58.578094+00:00",
+   "id": "952f743ac1404ce5"
+  },
+  {
+   "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+   "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-19T12:31:48+00:00",
+   "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehavior in models like GPT-5.6 Sol. Four US state attorneys general are now pushing for independent safety reviews. The article Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T14:23:58.578094+00:00",
+   "id": "5d131f4af2774246"
+  },
+  {
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-19T12:24:27+00:00",
+   "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T14:23:58.578094+00:00",
+   "id": "c4a250f127c45188"
+  },
+  {
+   "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+   "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-19T12:04:45+00:00",
+   "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus 5.5. Anthropic's own labs face no such restrictions, raising suspicions that there's more at play than safety. The article Anthropic to block Claude users from AI pretraining research while exempting its own labs appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T14:23:58.578094+00:00",
+   "id": "6b252eff97849232"
+  },
+  {
    "title": "Trend Micro Incorporated (TMICY) Stock Price, News, Quote & History",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iTUVTTnVPcXg1QTY1ZDEzZWtTalVZallOLThKZGJZT3ozOTRHNF9zZFIwcGt3eEtJZV93LW1kZ1N1dkpVV05GOXdKVkY4T2xicHNN?oc=5",
    "source": "Google News: TrendAI",
@@ -235,29 +368,6 @@
    "own_vendor": "",
    "first_seen": "2026-12-18T22:55:12.537140+00:00",
    "id": "96d4e41f6a10f0a7"
-  },
-  {
-   "title": "Trend Micro Inc (TMI.SG) stock price, news, quote and history",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pTV9FZTJOck5YM2lHYWdYeGN2bFNHdkI2Qmp5OG1YQ29lc2xUNC1SeTNNZmpJUERLdE5NdEJqVU9MSmhYdGVKU3dBUElPUG1oeERtbldqN04xV3RFUExhbWJyWQ?oc=5",
-   "source": "Google News: TrendAI",
-   "kind": "news",
-   "published": "2026-12-18T20:55:40+00:00",
-   "summary": "Trend Micro Inc (TMI.SG) stock price, news, quote and history Yahoo Finance UK",
-   "region": "",
-   "vendors": [
-    "trendai"
-   ],
-   "title_vendors": [
-    "trendai"
-   ],
-   "cves": [],
-   "tags": [
-    "eu"
-   ],
-   "cvss": null,
-   "own_vendor": "",
-   "first_seen": "2026-12-17T03:22:10.870274+00:00",
-   "id": "231c872228a1b6d6"
   },
   {
    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
@@ -6321,6 +6431,29 @@
    "own_vendor": "",
    "first_seen": "2026-12-16T14:38:50.395932+00:00",
    "id": "25a08f49ba7909a6"
+  },
+  {
+   "title": "Trend Micro Inc (TMI.SG) stock price, news, quote and history",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pTV9FZTJOck5YM2lHYWdYeGN2bFNHdkI2Qmp5OG1YQ29lc2xUNC1SeTNNZmpJUERLdE5NdEJqVU9MSmhYdGVKU3dBUElPUG1oeERtbldqN04xV3RFUExhbWJyWQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T10:33:57+00:00",
+   "summary": "Trend Micro Inc (TMI.SG) stock price, news, quote and history Yahoo Finance UK",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-17T03:22:10.870274+00:00",
+   "id": "231c872228a1b6d6"
   },
   {
    "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
