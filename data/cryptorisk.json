@@ -2,6 +2,66 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "Scott Melker: Binance Confirms Cita Lab Behind Record $6.3 Billion Hack",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMXE5RHFjQ29MLWI1UnJmV1BiUXNRZjFNbURkT19LY0c3NnpPQWFBZF9uT3RlLVlLSWxxaUZDUDZ5aVZxRFNveExLemtDX3Y4b2dpc3N3anZtV1BoRUdjSjFTYzJJbEpnU2RoY21QSFJGb2hYaS02SlF6Qjg5NjQtdTJHbWU3UQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-19T07:56:06+00:00",
+   "reason": "Binance: Hack",
+   "id": "2e3724fcb73a001a",
+   "first_seen": "2026-12-19T11:57:18.277256+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Hack Headhunters: North Korea Paid Real Recruiters",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU2lNeENfZHpGbm5Ec0htbEJtdHQ0SHo1WVZ2T3B1UmVHTmFVUmFZcWhkU0xxUW5YMUFOa1NmVDNON1Z0aHlJbnl0cHBjVVRwTnV1eDFsQWc3dGJLNWdORFJQbm1BcS1BQ1E3Q0VORTliTlVHZEk2TnRJTkxzZC1URw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-19T06:50:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "4fda560284172222",
+   "first_seen": "2026-12-19T11:57:18.277256+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "CITA Lab Binance Hack Report: What the FBI Says",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWVlfTlRCUEptTWs3ZW5HN3JDRHlsX2dyWndPRi1nNGVwQU03MFlKdVNva05YSkx3X09JZmhzNEtucUo4dEswVXY4QlVaSVpZbXZVei12MjlyeWE1Rk9wZDBiamoyVHpyM3hBTURKaWppUkxDbWRGakJ3YlRtX09uRjBNRjhWdXJDWnNTUU5hOG5CSVhHano0eG9uRHFnZw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-19T06:29:29+00:00",
+   "reason": "Binance: Hack",
+   "id": "19227d053b48e063",
+   "first_seen": "2026-12-19T11:57:18.277256+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Founder CZ Points to North Korea’s CITA Lab Behind $6.3B Hack",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQzY2NlY0cDB1WmVVbjBwd0EtdzEwVW94dGVOSWhaSGk0Y3lUQ0thYTJkN1lWODU0aXVNb2JBZXJmNmNCUnpmU2M3d2RWSXNjQ1FmZEgtYkp1VFFuMl9neW1YOUh2TjNkYWREQU5ORFZkVndheFEzNHozNEdGbEJiMlROWGMteTI4UXVNY3NGckE3N1EwSVdiOF96LUZoWWktWFpjdWRFWUYzQQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-19T06:27:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "ef869396c259b288",
+   "first_seen": "2026-12-19T11:57:18.277256+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "The Risk Beyond the Binance Hack",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSlBMbk1CMmtxNVNWMmlzTnBIUXhpZ3lRQ25DR0tLM2F6bU9aY0JDeHBKWUpJNnR5VDRHcHppMHpMS1FhM01zRGJaX0NQNjI4eDZMejcyVWxhbTBNOHVxc25HYUEwZ2VEZTdtU2wtaW5ORzkwVmo3ajV3dExLVnhjOUlWR0k1QjVReUlQZkVQT21GMHJyejdr?oc=5",
    "source": "Google News: Binance risk",
