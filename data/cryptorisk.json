@@ -2,6 +2,81 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "The Risk Beyond the Binance Hack",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSlBMbk1CMmtxNVNWMmlzTnBIUXhpZ3lRQ25DR0tLM2F6bU9aY0JDeHBKWUpJNnR5VDRHcHppMHpMS1FhM01zRGJaX0NQNjI4eDZMejcyVWxhbTBNOHVxc25HYUEwZ2VEZTdtU2wtaW5ORzkwVmo3ajV3dExLVnhjOUlWR0k1QjVReUlQZkVQT21GMHJyejdr?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-19T04:15:14+00:00",
+   "reason": "Binance: Hack",
+   "id": "39a6afadf018a953",
+   "first_seen": "2026-12-19T06:09:27.159981+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "CITA Lab Binance: FBI Warning Raises New Questions on the $6.3B Hack",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdUVydDVCU2hCNUx5T1hYdVYzNXhhUGs4VEoydkd3bFhsdzlYQUtoZ3dtaXZmMG9udlAtZHJvaXZ4YlRuZ0xBQlRROC1oTGV2SXkzeXNTUnRkVjZ3c25BVmZvcFJhNmhFdVdaN1E5UlpJSGxGOU9YUXRpelNWVG0zeTFHby04T1c1THc?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-19T03:30:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "371aacbd0bed0923",
+   "first_seen": "2026-12-19T06:09:27.159981+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance hack: How the biggest crypto heist unfolded — the mystery firm, North Korea links behind $6.3 billion theft",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaC15ZnlBdmw2c2VfaUszU1AwOUVhYUpGb1JkNzJMeGFGaXd6VlJYVjFEek0yOEJxbFF6ZkcwUVc0WFNESThFeGI2NWJMSDgtZ3hyTE14elhvOUZxXzN5c1E0a2cxUzF4aXBQUW03bkJDaTJjSTRpdzNNbXRFWmxKaXBsWVpGRHYwX0QzRlpuemxya0w2UjMwNW4yREhkU2N4d212RVZZUmxUZEZkYi01LU1YQlNUZUJGQ0JNRWptbnZCYXJ5V0lWRDJxNEtZcmh2blFyNGRqVHhPQ1pSSWlTUzZLbVoxajl3RnVxVDFkQzNsbjFSY0Z5SHF6cDNYREnSAYQCQVVfeXFMTjhBcUh6WGRyeldldnBDRW9VVHNUa09wTlRLYk9JODFReG1ZX2J6LWl2MjVRcDYySGJFSk8yblo0WGxHYjBSM0xGQU9udnNaRmVROEJsUkdkNVNUdDRrNWpKVGJZbmlyeEY3UFpEaEhvaWtlSUpsaXBBRzlTakhzbUl1M2tCcERwNl8yb3pwTUZMR1BxV3hPcEVWa0RndGwxcjUwMkJMVGZwTmdNdVRZdTV1RDZOdWh4ZEhTZTd0Rjc3R0MtRHBMdEVpc1dWRHV6RzZtZ1YzcENfVnZKQ2l2UEFNajFCeXR5bzVrTklTV1Z1QUNXY0lRNEJGbXVlV2djdGVFcEY?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-19T03:25:43+00:00",
+   "reason": "Binance: hack",
+   "id": "9e43a5b77690cf02",
+   "first_seen": "2026-12-19T06:09:27.159981+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "North Korean fake startup linked to $6.34 billion Binance hack",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY296dnEwQ1daMUNHbTBFUG4tdnpVTmQtNU5kV2E4bUJJRUJueVp0dk5qLXFIeGdBX3NIYTBqSHR3dFlENlgxektUeC1UZkhtaVhDMHB1UEJ4YVM1aURsN0x3dDRpa2YwaG1TX2NTb0ZOVzdRV3pLRGYtTDNvNndPV2Z5emZNLUY40gGcAUFVX3lxTFA4OFF5NnZIakFZcWJ1VlVFUHM0cjFBNi1uVi10TkpDTHBOTWh6YjA4OTlLbTVPelplNGJnRjVoQ2JmWFpUenVEa0hmOXhEYVJqU3NmbHRRSzl3OXE3dlhfc1BqSHBaQkVYNDJIaV9IOHhOaHViR29YOGYwYXhWcDM4QTFVUWF3RU8xRXF0TjR2SWNrQVpzYlRlX2YxQw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-19T02:12:00+00:00",
+   "reason": "Binance: 'hack' (denial/indirect)",
+   "id": "830f56269f4d6d35",
+   "first_seen": "2026-12-19T06:09:27.159981+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "North Korea's Fake Blockchain Startup Behind $6.3 Billion Binance Hack",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FWFk0NDloRjExVXJNUWUyazU2bmpTakFWTThrdGd1OXVzX1FLclZvbVRxNGhjUUpyaWRyTlB4cVEyYjA3ZkRsc1pJdTRSV3k5ak5IVWViS3hJVTVoNEJCQ1J4QWdkc1RqYl9mVTJ3?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-19T01:47:31+00:00",
+   "reason": "Binance: 'Hack' (denial/indirect)",
+   "id": "eb8bcca5f1735f29",
+   "first_seen": "2026-12-19T06:09:27.159981+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "Attention: Was This Altcoin Listed on Binance Hacked? Price Dropped Sharply",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DcnlSLWZNTDY1UnNaRE94REJfdnZta2FxeGNpMUZsRzY1OHJaMGUzQk1ZMkxBcU5ZQWdMRmhzdWJxNGpnbDJzMGlVamxGSTQzWTBpYmRBYjFtUQ?oc=5",
    "source": "Google News: Binance risk",
