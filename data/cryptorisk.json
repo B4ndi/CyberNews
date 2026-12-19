@@ -1,6 +1,51 @@
 {
  "alerts": [
   {
+   "level": "warning",
+   "title": "Binance $6.3B hack began with a fake coding task from someone claiming to be CITA Lab’s CEO",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Sc09tOUJwc1ZlbkJGYS13Zk9ESDJ2a2xYa3JwRW9vbGVlUlV3bGl4WTdUZ0F2QTVPR1QtaWJ1My1KSEZXVXR3WE8yRGZpV1dDM0h6bmFIREpIbUZaS3prOVlZNkM?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-19T16:46:38+00:00",
+   "reason": "Binance: 'hack' (denial/indirect)",
+   "id": "04ebd2c2e04bb864",
+   "first_seen": "2026-12-19T16:58:32.488022+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance’s US$6.3 Billion Hack Draws Attention to Fake Blockchain Firm CITA Lab",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLW9uMGE5dXVrMWt6Q2Z0RE1iYXpBZ05ZSWJqNzJtYXpvV0R5UDZYWXdRSkFZMnRZYTVYYmNROGJEcmtSVUpFajd0ODM1N19ZeHNGbEZmcmtNVDl6dzNfZEhyOU1YZEszY0M3SUtjZGJLamxFTWo1YXVQN2tIZERnVmk3RmJZbEdwZ0ZjSDMycEdvS0dyQmQtMU5kbEtBbXdSVnN6SmNCMnlXcUJQNElwcWFjTdIBwAFBVV95cUxNaGNHdHU3UXlGdm1hMkQ4aG5BbEhmdVBFc0NraG5RN3hJUDNUTTAyVFBsV0s5am5Ha2llMG5EZjZLai1LT1dLelo0TkxNbXpyNzB2Ym44N1pwaTVNM0w5c18yaXRtNXdqbHZKZ3g5NHd3aVpEeG9LX2RPMG83VGQ0QVF5WDAtLV84VzdEZzlGSm9CeFM3RjJBQ3QwTE84cW9EM2puNVd6bVhpWGlIWVhIekxfeGJxdHFjeU5TUGJzbXI?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-19T14:30:00+00:00",
+   "reason": "Binance: 'Hack' (denial/indirect)",
+   "id": "7122a66a4473c7c5",
+   "first_seen": "2026-12-19T16:58:32.488022+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Founder CZ Warns of Recruiter Scams After $6.3B Hack",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ09xa2VuM1BjbFZ4ckh3bXh6MWROdlI3amFjYXhGUGNua0xYYlduNmNlT28zMVYyRy12T1p2QTNYZ1lJX1VUaFM0ZlBFdUMxd0VpcXhmM1JrZEJ2ejM5YVlWNlU3bTJ0RkdqSHRQTklXR2tNVmdhTm52NzZMUzUyQTY5cXNuN2JuUEp4NA?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-19T12:05:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "ed10a051154d9d7f",
+   "first_seen": "2026-12-19T16:58:32.488022+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "critical",
    "title": "Scott Melker: Binance Confirms Cita Lab Behind Record $6.3 Billion Hack",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMXE5RHFjQ29MLWI1UnJmV1BiUXNRZjFNbURkT19LY0c3NnpPQWFBZF9uT3RlLVlLSWxxaUZDUDZ5aVZxRFNveExLemtDX3Y4b2dpc3N3anZtV1BoRUdjSjFTYzJJbEpnU2RoY21QSFJGb2hYaS02SlF6Qjg5NjQtdTJHbWU3UQ?oc=5",
@@ -189,6 +234,21 @@
    "reason": "Binance: Heist",
    "id": "f1b47e60b43cfaf9",
    "first_seen": "2026-12-18T21:07:59.218209+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "CNA938 Rewind - Binance US$6.3 billion hack: What happened and how safe are crypto exchanges?",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTGprOU11X3c5ejF2OVBwT2EyNDRJZHRDZTRmNmZFWmVwSUR0dkMtUHpkcGFBaTF3RUtTUFM1c0FUXzh1SDF1RW41TDJ1Ukk3Z3gzWW1FVzdtZzBfem1COEJDUVJpVHduNmFlRXZzZm9LZ21hRTJRUGhLUnFtbm9NRjlBTklsaDI4RkJrV3ZLbGw3YzdMdnZVVFJzWTU4RC02QWJSUkljSVROQkRqVnBHYmJfYlB3UnpXY1lFNk5TLUl5aWpWWEZOcmFlQ1NNRjRkUjBRN1lpNjZTdXZhUkFWN0R3emU3S1g4ZUpSU0xpSG05ektxYnFHVEl4VQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-18T18:36:32+00:00",
+   "reason": "Binance: 'hack' (denial/indirect)",
+   "id": "987f5e8768f6e1af",
+   "first_seen": "2026-12-19T16:58:32.488022+00:00",
    "sent": false,
    "sources": [
     "Google News: Binance risk"
