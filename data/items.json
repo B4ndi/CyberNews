@@ -1,6 +1,89 @@
 {
  "items": [
   {
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-19T15:26:32+00:00",
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T16:58:59.237515+00:00",
+   "id": "f595eb2636fcbbf5"
+  },
+  {
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-19T15:17:34+00:00",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T16:58:59.237515+00:00",
+   "id": "dd53c142f6d7bf42"
+  },
+  {
+   "title": "Trend Micro Announces Final Terms for 3,950 Stock Acquisition Rights",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNk1nSzZnNUxHOFAtREtOYzQ4M1lhQXVmNnF2OTRYRmE3aWZkaTVtSElneWw5YmRJQkFvUlRkYmtNZUU1eno1TzU4M3VCQk8xcTJTMFZzT2tBR2ppekJ1Ulp6NzB5TEpwbEMwZHcxQTRYZ3F1a3Z5bHQ4QWtfbkxJMU50YlNsMHJCRFNwbGpOaWN3SDRCekJiQm1iWGFvTHhEWFExRTJsT21ISTBLamdiQjVpWDVwOGNFUzUzNmlCdTNqdk04YzNJUS1UbGtYYWtFcldZTDZEWGFpeHh6SXFCR0Q1aw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-19T15:04:42+00:00",
+   "summary": "Trend Micro Announces Final Terms for 3,950 Stock Acquisition Rights The Globe and Mail",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "deal"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T16:58:59.237515+00:00",
+   "id": "a0322438cd35b8b0"
+  },
+  {
+   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-19T14:30:32+00:00",
+   "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, however, are locked out at launch. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security",
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-14T22:29:09.533736+00:00",
+   "id": "b7ec5f09b0d671c2"
+  },
+  {
    "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
    "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
    "source": "The Decoder",
@@ -9879,26 +9962,6 @@
    "own_vendor": "",
    "first_seen": "2026-12-14T22:29:09.533736+00:00",
    "id": "f3c1d6a9e2d94859"
-  },
-  {
-   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-   "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-   "source": "The Decoder",
-   "kind": "ai",
-   "published": "2026-12-14T20:08:32+00:00",
-   "summary": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder .",
-   "region": "",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [
-    "ai_industry",
-    "ai_security"
-   ],
-   "cvss": null,
-   "own_vendor": "",
-   "first_seen": "2026-12-14T22:29:09.533736+00:00",
-   "id": "b7ec5f09b0d671c2"
   },
   {
    "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
