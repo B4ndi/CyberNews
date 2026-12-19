@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+   "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-19T18:46:58+00:00",
+   "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important decisions correctly. The article OpenAI's AI agents took on more research decisions while humans lost track appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T20:14:53.398214+00:00",
+   "id": "4417cffe31076c8f"
+  },
+  {
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
    "source": "BleepingComputer",
@@ -26,7 +46,7 @@
    "source": "BleepingComputer",
    "kind": "news",
    "published": "2026-12-19T15:17:34+00:00",
-   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
    "region": "",
    "vendors": [],
    "title_vendors": [],
@@ -4342,6 +4362,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-17T03:22:10.870274+00:00",
    "id": "25817a02b56c0938"
+  },
+  {
+   "title": "Autonomous AI attack tools accelerate enterprise and government security breaches",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNTY3bUpWaGszekRrSjZGTXVBWlRHN1VFa1ZlT19BT1dwaldzV3hZYVhDVm8wdzFKS3U2RmhJY2FFMC1HTExwTFFaeGtLMkk5RkcyOE1YSnM3cmtVZk5VenNsZXhQdDUycEM3VnNmbld0Rl95ZDNILTd4bXMtXzQ0ZHkwVkVxdDJNWDdlc1U0NTlfRjFhb19MTW5XbHFWaVJ0Yl93UFRlajV5cHRQeFpxNXlGeVZ5TF93WjJyMElidEFpbWQydS1XQVR30gHPAUFVX3lxTFBRZE9RZDZvWUFKaW9YckJzQzJQTmhKRW5WX1lfQ0FrN1VRNnNGb3BrZGdZYWVHbzFMQ09sV2luS1pROHd5VUdUTFN1a1Bmd0hDanZlZFBhYVZoNXp6V1EzZ2xjZk1mOGszaXNiVFgzN2lXSFZNXzVBcjFCUlBBRGZWZ25ScXBWTUdlZUIwb0Iwd0pVdVpwWXltdUFWNmhyVlBGSmpOOUtxajY0RTM0Rzd3YW1UeHZzU3hKZGZFb2dqQkgtOGZaLUdHQkRGZU5Uaw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-17T00:40:46+00:00",
+   "summary": "Autonomous AI attack tools accelerate enterprise and government security breaches TechGig",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T20:14:53.398214+00:00",
+   "id": "fc41a2ad7c2ec386"
   },
   {
    "title": "TrendAI: Economics of cyber attacks shifted by AI - with more to come in 2027",
