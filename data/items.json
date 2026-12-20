@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-20T23:12:25+00:00",
+   "summary": "Anthropic has released Rattle, a Rust-like programming language designed so that a program’s correctness can be proved all the way down to the bytes of its compiled x86 executable. The company published the language, its proof assistant and a formal model of x86 processors on GitHub as a research preview, and warns that Rattle “should not be used for deployment or verification of untrusted or malicious code.” That warning points at the limits of the … More → The post Anthropic releases Rattle, a Rust-like language, for when AI writes most code appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-20T23:29:48.423224+00:00",
+   "id": "c0ca01d514d010f7"
+  },
+  {
    "title": "Senate approves FISA renewal, sending it to Trump",
    "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
    "source": "The Record",
