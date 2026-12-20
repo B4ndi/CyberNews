@@ -76,6 +76,21 @@
    "incident": "binance:hack"
   },
   {
+   "level": "info",
+   "title": "Coinbase data breach at Au10tix: access detected on November 25",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SY3F0VjU1UmpSczZtU2FwX3VabF9HUmlCbFBLYW5WQmpTWXgxYi1fWFlUMWtwaDlHeUdkVkRFOTdNU2NiTXdCeXlhRFpDQmZHMEtkbFJST3pVMmxmaC1KYy02SnkxNVk?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-19T12:26:28+00:00",
+   "reason": "other exchange: breach",
+   "id": "e4a91520b298c394",
+   "first_seen": "2026-12-20T23:29:17.526456+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
    "level": "critical",
    "title": "Binance Founder CZ Warns of Recruiter Scams After $6.3B Hack",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ09xa2VuM1BjbFZ4ckh3bXh6MWROdlI3amFjYXhGUGNua0xYYlduNmNlT28zMVYyRy12T1p2QTNYZ1lJX1VUaFM0ZlBFdUMxd0VpcXhmM1JrZEJ2ejM5YVlWNlU3bTJ0RkdqSHRQTklXR2tNVmdhTm52NzZMUzUyQTY5cXNuN2JuUEp4NA?oc=5",
