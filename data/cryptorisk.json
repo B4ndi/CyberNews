@@ -71,7 +71,8 @@
    "first_seen": "2026-12-19T11:57:18.277256+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
@@ -101,7 +102,8 @@
    "first_seen": "2026-12-19T11:57:18.277256+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
@@ -147,7 +149,8 @@
    "first_seen": "2026-12-19T06:09:27.159981+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
@@ -177,7 +180,8 @@
    "first_seen": "2026-12-19T06:09:27.159981+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
@@ -192,7 +196,8 @@
    "first_seen": "2026-12-19T06:09:27.159981+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
@@ -222,7 +227,23 @@
    "first_seen": "2026-12-18T21:07:59.218209+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Attention: Was This Altcoin Listed on Binance Hacked? Price Dropped Sharply",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUkd2dElfTHhHSml2cGdVSUFMUUZ4cmVSWUtPUGFZWW1rLW9YMzhNQ0FzQXp1SXg1S1V5M0l5TVNOTzF0OGhjWFN5R1hlcm1xQkdDYTVtWURwWXR6REpZN3UyUk5Vb1FsZ2tBYWJsX2xPeXctemZfbk9YLU54MEQ5Tnd4RmdYWHA1T2twSWZxOTR0eGJ0SkdyekNZMnFOZXZva0kzUjBjMA?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-18T20:28:08+00:00",
+   "reason": "Binance: Hacked",
+   "id": "ff0845a617d39893",
+   "first_seen": "2026-12-20T08:02:09.317505+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
@@ -237,7 +258,8 @@
    "first_seen": "2026-12-18T21:07:59.218209+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
@@ -252,7 +274,8 @@
    "first_seen": "2026-12-18T21:07:59.218209+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
@@ -297,7 +320,8 @@
    "first_seen": "2026-12-18T21:07:59.218209+00:00",
    "sent": false,
    "sources": [
-    "Decrypt"
+    "Decrypt",
+    "Google News: exchange hacks"
    ],
    "incident": "coinbase:hack"
   },
@@ -327,7 +351,8 @@
    "first_seen": "2026-12-18T21:07:59.218209+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
