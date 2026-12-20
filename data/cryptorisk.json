@@ -1,6 +1,36 @@
 {
  "alerts": [
   {
+   "level": "critical",
+   "title": "Binance covered hack losses on Nov. 12 but lifted its last withdrawal freeze 14 days later",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnhjNDh3cXd0VFB4WmdyR25seFh1b04wZEYtMlNRY1RGRmNwbzlSM3F4b1VieTk3S2NHWTlFYkN2ZnVWeHhXZ21wQW1OUHM1MTdGcVZtc21hX2lTM29GV29NUWdNQlQ1dkFwWjJpdkRoeGIwd3I0RlJLY21WVVBoS3BUUkJQRmxnZ09MY1ZSTGhtODFfaGpFWlJaTlBpWTdqYi1KcDNaTmNGMFU?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-20T13:02:15+00:00",
+   "reason": "Binance: hack",
+   "id": "3820e8abf3543fc9",
+   "first_seen": "2026-12-20T14:29:03.074938+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance said it covered balances after the hack. Its last withdrawal freeze ended 14 days later",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa0lfX3YxYzJZZG94RjZFTnFKMHNSRVB5Q3lJR1VCNTJsWlRMZ09ES0wxUkZPS0VwdGRHZ3c0MldrblY2QkRxVmpIN1hndEpuNEltWVB0ZmZob21WdzFjV1JMSU1NMThpQW1yUWlBZ3ZFWXlORHl4b1hrOFNFREtmREJBZGhQOW4yZ0pKeUo1NC14aEl0TE5JTThhRi1ZXzRhVDNGSThtSkFGX19RZ25CVkduZjBvcWhWQ3BJ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-20T12:12:31+00:00",
+   "reason": "Binance: hack",
+   "id": "af080c35aced4caf",
+   "first_seen": "2026-12-20T14:29:03.074938+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "warning",
    "title": "Binance $6.3B hack began with a fake coding task from someone claiming to be CITA Lab’s CEO",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Sc09tOUJwc1ZlbkJGYS13Zk9ESDJ2a2xYa3JwRW9vbGVlUlV3bGl4WTdUZ0F2QTVPR1QtaWJ1My1KSEZXVXR3WE8yRGZpV1dDM0h6bmFIREpIbUZaS3prOVlZNkM?oc=5",
@@ -9,6 +39,21 @@
    "reason": "Binance: 'hack' (denial/indirect)",
    "id": "04ebd2c2e04bb864",
    "first_seen": "2026-12-19T16:58:32.488022+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance Confirms North Korean Fake Job Offer Led to $6.34 Billion Hack",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ2REMlNOZkNwdFZRMlctRFBFUlFobEk2VUUtTlo3bFRPR09BXzZJR3VsNVQxR2VuV1o2RFNuNGUxcFdWUnM1V1pvTXhRdURQYThKNm90QVhNNWJKNVdDV3FjdDl2aTZiS0xkSEM0YlMzSkRYd01KRTlBY29aTExwWEdkdjVNQlNnWHh0endSQ2xObVhjQ1dEenp0WXE?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-19T15:01:47+00:00",
+   "reason": "Binance: 'Hack' (denial/indirect)",
+   "id": "482d2a96792e0dac",
+   "first_seen": "2026-12-20T14:29:03.074938+00:00",
    "sent": false,
    "sources": [
     "Google News: Binance risk"
@@ -151,6 +196,21 @@
    "sources": [
     "Google News: Binance risk",
     "Google News: exchange hacks"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance says CITA Lab targeted staffer with fake job interview in $6.3B hack",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0wcnR4TDZTc0xXQUMxVEkzYmlDWXFReUdVaU8tb2luaUxwUDJqd25TRXNhM1FTRUs0ZmxtMTNZTVJIUUVQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-19T03:26:03+00:00",
+   "reason": "Binance: 'hack' (denial/indirect)",
+   "id": "7ced9a85a67cc861",
+   "first_seen": "2026-12-20T14:29:03.074938+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
    ],
    "incident": "binance:hack"
   },
