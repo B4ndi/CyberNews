@@ -1,6 +1,307 @@
 {
  "items": [
   {
+   "title": "AI-Powered ARTEX attacks target US chipmakers, federal agencies",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-21T19:02:59+00:00",
+   "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "58779bbaf7ae3142"
+  },
+  {
+   "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+   "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-21T18:55:59+00:00",
+   "summary": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student. Brown thinks AI models are just beginning to make rapid strides in research. The article OpenAI's GPT-Ada solves a research problem that stumped an expert for years appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "750d39fa58e7f22f"
+  },
+  {
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-21T18:53:31+00:00",
+   "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "dfc95b7439e7db3d"
+  },
+  {
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-21T18:33:29+00:00",
+   "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "9adcd3568737c0bc"
+  },
+  {
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-12-21T18:12:39+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "a1a890e0b687450f"
+  },
+  {
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-21T18:09:44+00:00",
+   "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "9559a4de8ecef263"
+  },
+  {
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-21T17:56:57+00:00",
+   "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "31472bf1e9224a6e"
+  },
+  {
+   "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+   "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-21T17:47:33+00:00",
+   "summary": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users. In some cases, consumer apps are less safe than their developer APIs. Transluce is calling for legal protections for independent testers, especially as more children and other vulnerable people turn to chatbots. The article AI chatbot companies are blocking independent tests for mental health risks, study finds appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "6b87f8dbd3e68dbc"
+  },
+  {
+   "title": "New York requires AI developers to disclose what data they train their models on",
+   "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-21T17:44:41+00:00",
+   "summary": "New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the origins of AI-generated content. It's unclear whether a summary alone will help creators prove that developers used specific works. The article New York requires AI developers to disclose what data they train their models on appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "2e248cceb95c1714"
+  },
+  {
+   "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+   "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-21T17:38:31+00:00",
+   "summary": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots. The company is limiting access for now because GPT-Ada could accelerate AI development across the board and poses significant cybersecurity risks. The article OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "d66ec8cac240037e"
+  },
+  {
+   "title": "21st December– Threat Intelligence Report",
+   "url": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/",
+   "source": "Check Point Research",
+   "kind": "research",
+   "published": "2026-12-21T17:23:50+00:00",
+   "summary": "For the latest discoveries in cyber research for the week of 21st December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 state unemployment systems, aiming to prevent incidents from spreading through systems used to verify applicants’ identities. […] The post 21st December– Threat Intelligence Report appeared first on Check Point Research .",
+   "region": "",
+   "vendors": [
+    "checkpoint"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "checkpoint",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "38946cff6cc63ce5"
+  },
+  {
+   "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+   "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-21T17:09:23+00:00",
+   "summary": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two weeks to show off what the model can do: \"CRITTERZ\" and \"Bite Size Town.\" Studios can apply for access through OpenAI Voyager, a new early access program. The article OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "8af37b5c416b24bd"
+  },
+  {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "source": "Hugging Face Blog",
+   "kind": "ai",
+   "published": "2026-12-21T17:08:49+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "d7185ea5b9e127b4"
+  },
+  {
+   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+   "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-21T16:59:49+00:00",
+   "summary": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "a9305b21338ca334"
+  },
+  {
+   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+   "url": "https://therecord.media/quest-cyberattack-data-sec",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-21T16:15:00+00:00",
+   "summary": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "facaf60185dfa7f1"
+  },
+  {
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-21T16:01:21+00:00",
+   "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "1467247adfd34a93"
+  },
+  {
    "title": "How SelectQuote Turned Compliance Into Better Access Control",
    "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
    "source": "Dark Reading",
@@ -16,6 +317,79 @@
    "own_vendor": "",
    "first_seen": "2026-12-21T15:03:44.844981+00:00",
    "id": "006278598f52a0c7"
+  },
+  {
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-21T15:26:55+00:00",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "cee293d629becc94"
+  },
+  {
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-21T15:10:41+00:00",
+   "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "2bfa370fefb6ac67"
+  },
+  {
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-21T15:01:11+00:00",
+   "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "d98fb7b1696184fb"
+  },
+  {
+   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-21T15:00:00+00:00",
+   "summary": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "52d266e1514df70d"
   },
   {
    "title": "China-linked attackers used AI agents to target nearly 300 organizations",
@@ -2923,6 +3297,27 @@
    "own_vendor": "",
    "first_seen": "2026-12-18T19:04:59.200892+00:00",
    "id": "d7e1ba763c15f50e"
+  },
+  {
+   "title": "How to Accelerate Incident Response with Darktrace",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPekYwa3pDU1l0LXpyNUZUWk14T1Z3VHZBWTZBdS10dTFlSU5STk5pZGZCMjJyQVZ1NjhySGZtV2d3MWJORDRRQXpyVm1Hdkl2cDhpajdJM29kUGdSVGw2aUJqOGxxQkctVnFLTGhKUURfLXZYSndxQ2pXUlFXQ2UyM1lfZkpiMUNa?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "How to Accelerate Incident Response with Darktrace Darktrace",
+   "region": "",
+   "vendors": [
+    "darktrace"
+   ],
+   "title_vendors": [
+    "darktrace"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "7e415766a29c5e33"
   },
   {
    "title": "The scam invoice that got almost everything right",
@@ -6404,7 +6799,7 @@
    "source": "CERT-SE",
    "kind": "news",
    "published": "2026-12-16T15:20:00+00:00",
-   "summary": "Uppdatering Artikeln har uppdaterats 2026-12-21 med kompletterande information.",
+   "summary": "Uppdatering Artikeln har uppdaterats 2026-12-21 med kompletterande information och en PDF med en fördjupning.",
    "region": "nordic",
    "vendors": [],
    "title_vendors": [],
@@ -7770,6 +8165,29 @@
    "own_vendor": "",
    "first_seen": "2026-12-16T14:38:50.395932+00:00",
    "id": "07435931083841c9"
+  },
+  {
+   "title": "Trend Micro hit by data breach following NemesIIS attack",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2F6U2pFOUZxV3lGeE9VbFJEei1VZ3UwOWhkVmx5c1JhdlhzRU5TcC1FVHk4U0ZvQ2lHNFdnNVk5TEd6cHZnR0dLamExYjR3QmZ2MlMyVy1HdWZzdkg0OFdITnRTVUcxdFZUY3RhbVNaT1doU1NxMXY0R0NkOGd1Tmt0Y0tEMkdwQTZUaTJjZUh1UGNSdUJlTExoem1TczFyR2dTZUhn?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T09:54:50+00:00",
+   "summary": "Trend Micro hit by data breach following NemesIIS attack Techzine Global",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T19:15:14.478369+00:00",
+   "id": "a366fd5b82c6cf6d"
   },
   {
    "title": "Allstate blames AI-driven cyberattacks for widespread system outages",
