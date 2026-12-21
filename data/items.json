@@ -1,7 +1,149 @@
 {
  "items": [
   {
-   "title": "AI-Powered ARTEX attacks target US chipmakers, federal agencies",
+   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-21T21:48:37+00:00",
+   "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T22:36:41.630461+00:00",
+   "id": "0453a29beff9f6c3"
+  },
+  {
+   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+   "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-21T21:20:00+00:00",
+   "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T22:36:41.630461+00:00",
+   "id": "4dd8e20cb6ef8472"
+  },
+  {
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+   "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-21T21:06:47+00:00",
+   "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost per task has actually gone down. The article Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T22:36:41.630461+00:00",
+   "id": "153f06de80f0c2ed"
+  },
+  {
+   "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-21T21:02:55+00:00",
+   "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T22:36:41.630461+00:00",
+   "id": "4280acacd89b4f79"
+  },
+  {
+   "title": "Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic's Claude Opus 5.6",
+   "url": "https://www.tenable.com/blog/tenable-tests-anthropic-claude-opus-5-6-attack-path-analysis-benchmarks",
+   "source": "Tenable Blog",
+   "kind": "research",
+   "published": "2026-12-21T20:07:00+00:00",
+   "summary": "In Tenable Research’s testing with Red Team Access in Anthropic’s Cyber Verification Program, Claude Opus 5.6 outperformed four previous Anthropic models at ranking critical attack paths and validating exploits. However, Tenable Research also identified blind spots, missed findings, and new crypto safeguards that still require human oversight. Key takeaways Opus 5.6 sets a new bar among the Anthropic models we tested for prioritizing the most critical attack paths. In our tests, Opus 5.6 put more of the most dangerous paths at the top of its rankings than any other Anthropic model we tested,…",
+   "region": "",
+   "vendors": [
+    "tenable"
+   ],
+   "title_vendors": [
+    "tenable"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security",
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "tenable",
+   "first_seen": "2026-12-21T22:36:41.630461+00:00",
+   "id": "6961ba6d100bf5a8"
+  },
+  {
+   "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+   "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-21T19:31:58+00:00",
+   "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T22:36:41.630461+00:00",
+   "id": "8aac241eac87d4aa"
+  },
+  {
+   "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+   "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-21T19:28:37+00:00",
+   "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI. The article OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T22:36:41.630461+00:00",
+   "id": "142a1f058bc85268"
+  },
+  {
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
    "source": "BleepingComputer",
    "kind": "news",
@@ -18,6 +160,29 @@
    "own_vendor": "",
    "first_seen": "2026-12-21T19:15:14.478369+00:00",
    "id": "58779bbaf7ae3142"
+  },
+  {
+   "title": "Cyber security LLM training and long-context inference at TrendAI",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMVFqcElTd1N1SkViRlRLRDJ0QURFU3ZDd3BtcExCUGNKUnE2ZmRDV0o2MF82QlZVV3ZOVXFzZ0p0cEV4cTJPREd6R1I1OGZOTmZzUlNPaWxaY3JTUmU0WFktRGpXS0pRcE9RVS1qeHdvdm12ckZkbV9qX1FMSzZlcVZvWHdOV0E1SkFMN01neVEzekNoVjNSZ2s2ZmNjM3dqNFo5UTVONmdXRGN2b1JiNnRR?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-21T18:57:41+00:00",
+   "summary": "Cyber security LLM training and long-context inference at TrendAI Amazon Web Services",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T22:36:41.630461+00:00",
+   "id": "b86d7356525d02df"
   },
   {
    "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
@@ -302,6 +467,25 @@
    "id": "1467247adfd34a93"
   },
   {
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "source": "Google AI Blog",
+   "kind": "ai",
+   "published": "2026-12-21T16:00:00+00:00",
+   "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T22:36:41.630461+00:00",
+   "id": "7bf8937b38a7eda9"
+  },
+  {
    "title": "How SelectQuote Turned Compliance Into Better Access Control",
    "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
    "source": "Dark Reading",
@@ -337,6 +521,26 @@
    "own_vendor": "",
    "first_seen": "2026-12-21T19:15:14.478369+00:00",
    "id": "cee293d629becc94"
+  },
+  {
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-21T15:26:55+00:00",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T22:36:41.630461+00:00",
+   "id": "7bc36d9fc6b69f95"
   },
   {
    "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
@@ -1103,6 +1307,25 @@
    "own_vendor": "",
    "first_seen": "2026-12-21T05:30:35.421870+00:00",
    "id": "a5bf198d314ebcf5"
+  },
+  {
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-21T00:00:00+00:00",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-21T22:36:41.630461+00:00",
+   "id": "996a2b0ffaad8494"
   },
   {
    "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
