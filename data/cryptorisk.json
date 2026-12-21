@@ -2,6 +2,141 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "Optimism vote to return Binance’s hacked OP heads into its final two days",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLMnJzeU9KVjFXc182ajVfcm8zWkIxRm80MHFCMzhDcmlLTEdON2N5UlRUYW1HQzVuNGItdUN4anIyb1dJVmlkWmlBbHdxUXRuRWlkVktQNHVHUQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-21T21:56:10+00:00",
+   "reason": "Binance: hacked",
+   "id": "2234710d2a9c3481",
+   "first_seen": "2026-12-21T22:36:17.006148+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance Recovers $20.51 Million Assets Frozen After October Hack",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOGM1RndRa0VKN21QS1J1RXdONFdZVGwyUVJPY3RYWmRKQmU0a2t3YU00dDRPVXl0SkhBdG5VZlB6S3N6VGh0WGJrRmJIdHVSMnNNaE9KMkRDbjNBTnR6U29lRTBTSVNGTmIzYjc5VkhtbWYyZzZGZGkycE9hcFZISFVHVlY3VVJGVGJ3VXdVZ3lSVlFj?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-21T20:21:08+00:00",
+   "reason": "Binance: 'Hack' (denial/indirect)",
+   "id": "841703b8ca5fa31f",
+   "first_seen": "2026-12-21T22:36:17.006148+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "FBI Names North Korea’s TraderTraitor Group Behind Record $6.3 Billion Binance Hack",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb3BYMVdhQ2hlNk1UUjVzRDNhUkw5cUYwR0hXbFM4N1NZZjR5cEt6bHV3cmV4enBJWmJmN2dDSm9adkVkRUZWTDZyay1fTkItTnY4ZGNvTXRGXzN3cTFLa0VYRTJ5Yi1vUnRiWnFRTS02UXpibWFjMnNvbnpkaFEzdUM2WE02LW9lQklTY3RqS3BJVjlfTXRRcUV5YmFUcC13dGpsUG9nTXJCQUY5TkNR?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-21T19:54:30+00:00",
+   "reason": "Binance: Hack",
+   "id": "df487d7008f5f8f8",
+   "first_seen": "2026-12-21T22:36:17.006148+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase Says Customers’ ID Verification Data Stolen in AU10TIX Hack",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLUQzbnkta2dVdzVkaGprVnpKSXMxOUlIQ2pEdDUxa0VnQmdscGdqSmp5RlpoSncwblViOHlBeHNfdDNiSnA5dHBHeXdaRGx6eFFtRGpSM0dyaUxJajFEbnBsWGdTNHF3emhxcWFDaVdtX1RQdF9PMUtMa2N0X282Z1NGQWs0RmtPSjZRQTlhazdWTlZ1LTBVTEhR?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-21T19:15:30+00:00",
+   "reason": "other exchange: Hack",
+   "id": "51eeff23833e0556",
+   "first_seen": "2026-12-21T22:36:17.006148+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Asks Optimism to Return 44.2M OP Frozen After Hack",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZjAtazlUMlJiZ29UTGxESEdfWkhtWjFiR2I2dGNDUmFKcFhWNlZ0R1kxYV9EanBGQ202TzJCVmdQU1BqTTdsN3FlemJJWFBpc0NKMWtBRGt6aGRQOS15azhuVGV6NWo0anBhOEhWamJxZ3A5dkhKdE9BQlZKZ1lndVlWQ081UUxaaThsc292a2xvdw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-21T18:45:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "dc601782e13d759d",
+   "first_seen": "2026-12-21T22:36:17.006148+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Arbitrum returns $20.51 million in frozen ETH and ARB to Binance after October hack",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yWUt1anFWQ0x1TUhtZUljNWN0cFh2NlZKMFhKMU9NSGMyQmdVWWtFUEpleVRIRjVHWGRVUFRKdHYzSXVTOVVZaEZsNmJvcndMMTMydy1ZQWRwSWowODM2bmZGU3NUR25Wc0NsQ0JhdlpFbDBWNGc?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-21T16:06:37+00:00",
+   "reason": "Binance: 'hack' (denial/indirect)",
+   "id": "29f0ced96d990468",
+   "first_seen": "2026-12-21T22:36:17.006148+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "source": "BleepingComputer",
+   "published": "2026-12-21T15:26:55+00:00",
+   "reason": "other exchange: breach",
+   "id": "7bc36d9fc6b69f95",
+   "first_seen": "2026-12-21T22:36:17.006148+00:00",
+   "sent": false,
+   "sources": [
+    "BleepingComputer"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejdUcGhiSWtiRVhtSXRjZGRNRTlvOTlJWFI4blo0Y3ZmbTdJZVZyaHY4eDlJbmxFVnlDZG9OVVdMYWFCbFZOWDJmWWp4R3I1TG11MVhMV040eTlTemI4SW1fakt6ZVJPX0s0Y0loVUV3RE9DM083SjFJTGFnUVdZaGZpRVNjYUMzYm0xM2pGVFdsR0kxVWhROWdRZ19kRGpjRHZ4ZGg4aE02MlVwRXFTMktMNnLSAboBQVVfeXFMTWZXWGFESVQ3UTk5UFJRaG5WNnZra1FJS1JTdGM1U21TUDdtMkJ5OVUyU0ZKdEtPZ0k0c2h5a0Q2Q3JzNDVGMXFGanhWeVgtVmtncUNfRVY2NDRWMWItU0lBQ3hrajV0MnhsRFRaQUhTYWdIN0IwRXpGWGx5YXhOZHpvdUs1R19HeEJJVzhlT24zVnY4RXNNZGFNTWJtSjlWaG02XzJVblBXWU00Rl9XUEtWOHFsbE9kcENB?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-21T15:26:55+00:00",
+   "reason": "other exchange: breach",
+   "id": "315b4039ff2cb3f2",
+   "first_seen": "2026-12-21T22:36:17.006148+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Bitget Secure EU MiCA License, While Binance Faces EU Deadline",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN2xQWUE0bGIyYjZiSXZuNEw5aDNEeXNuNnhYVVh4dnA5eGN0SGU5NXlxdnNKZEJ5VlR4RzRPRmhtNW1yNnJlRHM3SmhCcFZCVXIyRnpTNGRrS1FydTlCd3hfSEs4TmpXdDdCZDcxdHIyd056S3dPUUExZXJXU1preS1RbTRsNEkyTGlpOE5DbTlPNGRmeHotadIBmAFBVV95cUxNN2xQWUE0bGIyYjZiSXZuNEw5aDNEeXNuNnhYVVh4dnA5eGN0SGU5NXlxdnNKZEJ5VlR4RzRPRmhtNW1yNnJlRHM3SmhCcFZCVXIyRnpTNGRrS1FydTlCd3hfSEs4TmpXdDdCZDcxdHIyd056S3dPUUExZXJXU1preS1RbTRsNEkyTGlpOE5DbTlPNGRmeHotaQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-21T15:12:36+00:00",
+   "reason": "Binance: License",
+   "id": "9833243f5e241312",
+   "first_seen": "2026-12-21T22:36:17.006148+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:legal"
+  },
+  {
+   "level": "critical",
    "title": "TraderTraitor - CITA Lab: FBI Reveals More Details About Binance Hack",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vNV9XSWVlUW16SjRRNHNMNHk4VVp0eEQ2dUFTU1pRQmNDM1d3dkM1ZHZCOTBEMkJaMVpvLU55NXZZS24wRUowYU83cVVvWTRSMEdVdXNlLUZZdFZTMzdMTmJKY2pwaG10TEZxMlMzbGdIazloRExXdWZ3?oc=5",
    "source": "Google News: Binance risk",
@@ -44,6 +179,21 @@
     "Google News: Binance risk"
    ],
    "incident": "kucoin:hack"
+  },
+  {
+   "level": "critical",
+   "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yZS0za1FEZUc2c295VnBUOTdTaDhDWGtDdENTcnBOOUR6UVZPQXNvRUcySUc1ZFk3RV8xQ3ZvWWl3OXBQU1FmR3dnenZYRW45eFVXQ1VUVkttR2dwVElMbFdONkxfOFhvSTQzVUE0VDlGdlNRSlloZm5xbU5WUQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-21T10:30:44+00:00",
+   "reason": "Binance: Heist",
+   "id": "0fb8d996924405e0",
+   "first_seen": "2026-12-21T22:36:17.006148+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
   },
   {
    "level": "info",
@@ -99,6 +249,21 @@
    "reason": "Binance: heist",
    "id": "bbe80317d60fb2b1",
    "first_seen": "2026-12-21T05:30:03.001181+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance suffers record $6.3 billion crypto heist linked to North Korea",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSExSRVJqWDZSNy1nTktBRTNWRWgtX2dTcGhadl9qbGhYSENzdDNOMFdJS2d1eWtoWmZCcDRkMXU0WlZWTDZzWmxqanBYajlDaVZBV0Ntbi1VU0xBV2g0X0ZIQkJic3pibEFWMEtXejRVYnJ4d1lrdld0Y0RSQlBobzF6dTRHMGJHOUhPQU9yMk5SNjBwb2pwSktrbXlkMmdzTE1ITVJtQXZUNGI2YUdCU09aQm55dXVJV19LVHVzSdIBvwFBVV95cUxQSExSRVJqWDZSNy1nTktBRTNWRWgtX2dTcGhadl9qbGhYSENzdDNOMFdJS2d1eWtoWmZCcDRkMXU0WlZWTDZzWmxqanBYajlDaVZBV0Ntbi1VU0xBV2g0X0ZIQkJic3pibEFWMEtXejRVYnJ4d1lrdld0Y0RSQlBobzF6dTRHMGJHOUhPQU9yMk5SNjBwb2pwSktrbXlkMmdzTE1ITVJtQXZUNGI2YUdCU09aQm55dXVJV19LVHVzSQ?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-20T23:30:22+00:00",
+   "reason": "Binance: heist",
+   "id": "4945378046642397",
+   "first_seen": "2026-12-21T22:36:17.006148+00:00",
    "sent": false,
    "sources": [
     "Google News: exchange hacks"
