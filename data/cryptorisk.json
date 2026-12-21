@@ -2,6 +2,96 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "TraderTraitor - CITA Lab: FBI Reveals More Details About Binance Hack",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vNV9XSWVlUW16SjRRNHNMNHk4VVp0eEQ2dUFTU1pRQmNDM1d3dkM1ZHZCOTBEMkJaMVpvLU55NXZZS24wRUowYU83cVVvWTRSMEdVdXNlLUZZdFZTMzdMTmJKY2pwaG10TEZxMlMzbGdIazloRExXdWZ3?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-21T11:13:18+00:00",
+   "reason": "Binance: Hack",
+   "id": "e580ee4689e4cbc3",
+   "first_seen": "2026-12-21T15:03:16.907914+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "FBI Exposes Fake North Korea-Linked Firm Behind US$ 6.3B Binance Heist",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ0VGYUhSOF90dUxaMmdNUHlFSzRuSXlqa1hsdHRrVFoyRzVkY2tBUE5Fa1FuOERuWmFtc1Q2SGVWSG1SMnllZExhbEp6Q0lNSm81UjlaTWNwV0V4OU1SZTFYX2dKc0w0TXZYS2ZIZHpsQ05SeEl3bE9pRDVHaHVaUzN1dnRsUDZiNWdPcHZZc3BpNm5MWVNGYTFvUnFxczNtTXN5bjlKNWh4Z9IBtwFBVV95cUxNS2RfOUNhNGdxMXJWd3Y5RkZQbDRwLW82T0c4S3pLZDJUZUQzSlcwVjUyOTV1cEtWeDROME02a3lsUHpnaXRRRklmajcySDBETFlsNWRjbENsZlFuZ3hxcDlpejk5TWRuWDNKNkVCd3JmMlFuS0JaSW83ZnpwZEctX0pTWUh2NHVWRFF5cDQ2TnpRakZ1cnFrTFpTTGhYWEQtSE5tcnhManVyUDNfYXhncjhJMnp0WUk?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-21T11:12:51+00:00",
+   "reason": "Binance: 'Heist' (denial/indirect)",
+   "id": "b06aef83cbd69085",
+   "first_seen": "2026-12-21T15:03:16.907914+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Crypto News: KuCoin Ban, Zcash Upgrade, Block Fine & Hack Losses",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd2JrUW5JblluZW81dTRWcjZpRXpVdnFFcTZCZzQ2MlYzUUhPX1NTUXVhRVRnNWJHbmZqV3V5U2d6SlJkMS1fbDhzOFRyR3B2WUc4TFBlLUhkZnNsRnV5RllucWFiejEyV19qRGRVVlo2RXlHU0VoUjNNWkdiZDk2QVEtU0dSc3NDQUJxZWZYcw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-21T10:56:46+00:00",
+   "reason": "other exchange: Hack",
+   "id": "5cf9eb3cbdc54b22",
+   "first_seen": "2026-12-21T15:03:16.907914+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "kucoin:hack"
+  },
+  {
+   "level": "info",
+   "title": "Kraken and Bitget Restrict GALA Transfers After Bridge Exploit",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DUmp5Rl8tLU9BVjhtdjRvdnJDalZ5SlNRZHBadUZ2cE0zbTF4X1ZsOUd1azd6Z0Jrb3hRNDNCcTNyZFpGOVhsY0tXazFpNGJnS2M5NlRiTzFBMms?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-21T10:24:52+00:00",
+   "reason": "other exchange: Exploit",
+   "id": "c542422a822a4826",
+   "first_seen": "2026-12-21T15:03:16.907914+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "kraken:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance $6.3 Billion Outflow: North Korea-Linked Hackers Infiltrated Workers Through Fake Job Interviews",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YaGZsTVY3c0tYcEFjcXFJdm92elJTWGVFODd0TGNFNFBMUzJEYVA4VFNxZDRnLXhVRWZuLUNHSGdDZE5yMzlnV09JOTg0UC11blhjTzJiQ0pTb1hVbGotRk8yc2F4WktwMEtYTG5jc3VhY2xlSEE?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-21T06:56:00+00:00",
+   "reason": "Binance: 'Hackers' (denial/indirect)",
+   "id": "e8b1c4d409bf7303",
+   "first_seen": "2026-12-21T15:03:16.907914+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance Calls Ukraine a Key Market, Cautious on Timing for Local License Application",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44NEFfaUpHYTdfLVhxck45THI0UUlfdTI0NDd3dnlSWW9ieGFYQXR1RzAtaWxxQmRVdkdxRkQ2bmxYMklqVlNtQndVT203a1REQ0Fadg?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-21T06:31:03+00:00",
+   "reason": "Binance: License",
+   "id": "072424170a382306",
+   "first_seen": "2026-12-21T15:03:16.907914+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:legal"
+  },
+  {
+   "level": "critical",
    "title": "Binance suffers record $6.3 billion crypto heist linked to North Korea",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOa1VQa2FKR2RSbVJJeEs3Skx0MUZnbGNRaU5zZE1zbGc0LVJQUDNldFUzdGFKOEdpQTR1WkxXZmNDSHVRNXRPd1hjUkM3Skd6TWFzVF9ob21JN3BNT0pZaVZUWFhDZVVDXzEwYUE3ODBZaU5sVlRVdkFybWhrdXpYTVh5cnBreGh4UzBhcFBPRllzWHgzVWE2SXlCZkpiNTQ4YnRVV1RtWjlJc0tRVFNWUk9ibkctaS1Lamk2dFJoYjRMMXpMazNkRzA3TWZ2ZE5fa2ppcE5xb0dYVmdTRWJhVXhtdlZ2VnJoU2NPcl9NZ9IBvwFBVV95cUxQSExSRVJqWDZSNy1nTktBRTNWRWgtX2dTcGhadl9qbGhYSENzdDNOMFdJS2d1eWtoWmZCcDRkMXU0WlZWTDZzWmxqanBYajlDaVZBV0Ntbi1VU0xBV2g0X0ZIQkJic3pibEFWMEtXejRVYnJ4d1lrdld0Y0RSQlBobzF6dTRHMGJHOUhPQU9yMk5SNjBwb2pwSktrbXlkMmdzTE1ITVJtQXZUNGI2YUdCU09aQm55dXVJV19LVHVzSQ?oc=5",
    "source": "Google News: exchange hacks",
@@ -39,6 +129,36 @@
    "reason": "Binance: hack",
    "id": "af080c35aced4caf",
    "first_seen": "2026-12-20T14:29:03.074938+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "The mystery firm behind a record $9.7b heist at Binance",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbHhWTVVtTlJER1FQNV9hS2RHME1aZndYYmFETmhGVEFxbVpISjNmMWdlYXBId2dCcjVyd1V1bEV6ZHJRZ1VoRThYd1NnUklHMXEtak4zMmtOQm9xNXVzSUZnOThDN2M1R1Fsam9HSGthUmZYRnlzVUhGZHk3TlVhLTUwNl91REI5aG44NGtDTWVfckJpQklaeUdFUUdHRk9WQzZhRlk1TGtsREFIV0E?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-19T20:59:00+00:00",
+   "reason": "Binance: heist",
+   "id": "6dcb7d82a50794cb",
+   "first_seen": "2026-12-21T15:03:16.907914+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Founder CZ Warns of Recruiter Scams After $6.3B Hack",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xU21JYnBZRDRuRzdlbmJNQl9LalZDTjB4cUNwX1Y3MWlWeU5CRG92S0dBdDhYaVVqUWZJYTBmX0NhSUhTYVppaFZvMkJmNUhZdDZCUUJralZjUQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-19T19:13:15+00:00",
+   "reason": "Binance: Hack",
+   "id": "94454251006d8eaa",
+   "first_seen": "2026-12-21T15:03:16.907914+00:00",
    "sent": false,
    "sources": [
     "Google News: Binance risk"
