@@ -1,6 +1,21 @@
 {
  "alerts": [
   {
+   "level": "warning",
+   "title": "Binance Gets $20.51M Back From Arbitrum Freeze, Down 32%",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWwwNW5XdUo0S0pqYWU4d2M3cmNCbW9jRGg5b19BSEhYTnhocFdWSzF3WjY0UEVnTTVkMHJzQlM0LXg0VXRIVG5tcHh3elV5eTRHM0FsUkJCc2VySDhoQWJqMHFyUUpjd0ZhSDZkc204RHh2d0ZrSTBzUXJ6UUlteUpmZ2p5Sy14TU9xS0cyZXZpZG9KNGYwQmR6MkVCamZ1c0U4LVpScmt2QQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-22T06:54:05+00:00",
+   "reason": "Binance: Down",
+   "id": "4ade39446c9044c7",
+   "first_seen": "2026-12-22T11:29:25.073844+00:00",
+   "sent": true,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:outage"
+  },
+  {
    "level": "critical",
    "title": "Optimism vote to return Binance’s hacked OP heads into its final two days",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLMnJzeU9KVjFXc182ajVfcm8zWkIxRm80MHFCMzhDcmlLTEdON2N5UlRUYW1HQzVuNGItdUN4anIyb1dJVmlkWmlBbHdxUXRuRWlkVktQNHVHUQ?oc=5",
@@ -94,6 +109,22 @@
   {
    "level": "warning",
    "title": "Arbitrum returns $20.51 million in frozen ETH and ARB to Binance after October hack",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SY0RiaVctZ2dNS0xOMnRqOVpDbWJzLUJhU3hqNkpMT3dGNnJ1Q2tveVNuTWZDa0ptWUstWjV0dHBTWlZIbGI4S0d4TjF0X0NPRUNfUTBWa093Zw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-21T17:45:53+00:00",
+   "reason": "Binance: 'hack' (denial/indirect)",
+   "id": "92d0ef1d4b8d8c71",
+   "first_seen": "2026-12-22T11:29:25.073844+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Arbitrum returns $20.51 million in frozen ETH and ARB to Binance after October hack",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yWUt1anFWQ0x1TUhtZUljNWN0cFh2NlZKMFhKMU9NSGMyQmdVWWtFUEpleVRIRjVHWGRVUFRKdHYzSXVTOVVZaEZsNmJvcndMMTMydy1ZQWRwSWowODM2bmZGU3NUR25Wc0NsQ0JhdlpFbDBWNGc?oc=5",
    "source": "Google News: Binance risk",
    "published": "2026-12-21T16:06:37+00:00",
@@ -151,6 +182,21 @@
     "Google News: Binance risk"
    ],
    "incident": "binance:legal"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach as Brian Armstrong Declares Speculative Crypto Era Over",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRVhGb1N1eVBKVHpVT3pHZWd5N20xY1lpVTRySkhOcmo0SjFwUHNPaTQwemx0M2wwa1d6VU0tOTlmS0NjQjQzYzI3TUVGVVAyUFc2aXRnbWgxVUFrcjVsYUctek5PRWpBVTVHd0FHUjN5d2pmaE0zVVpqcFdGdE5KRzU0cjVGYmV5M1V1VU5KWjJZUlpXUVJXUlc4eEZ6aFpBazRRWHdaQzR6TGphbVpDZ1pEVk1BdzQ4TU1xSUFsZjQ3T3FyaUU2T3UwNFIwbDhHZU5OcTJfWDFER3lqb1d4blJGMTNIRmVZ?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-21T14:44:11+00:00",
+   "reason": "other exchange: Breach",
+   "id": "b1f86863021827cf",
+   "first_seen": "2026-12-22T11:29:25.073844+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
   },
   {
    "level": "critical",
