@@ -1,6 +1,52 @@
 {
  "alerts": [
   {
+   "level": "critical",
+   "title": "Binance Posts $3B 2025 Profit, Twice Coinbase's, Before $6.3B Hack",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTWR3Qy1kMU1XZmoxVWtvU2VhZmFPekt3RGo2U2tVTHYybUsxcDRBUXRsaF9TeG94RFFXQ01XMFVsckJKT0k3dVlvR29kNTVnN1g4MzJUT2NXRERRTDVqX1d6aEhmVWl3dkk5TU5Xek41N3RCNktKel9LMnI4X3dYWk5YNE0tWWRhLTdnbDdYbk9HZUNUWmQwNG1OM3lrUENDR1FkYXBlaVpnbnFLcXFtT0VfUWJTSXoxWEVuQnBkWVI?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-22T13:51:30+00:00",
+   "reason": "Binance: Hack",
+   "id": "9d18ecf23c5cb3d3",
+   "first_seen": "2026-12-22T19:15:46.605871+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "A $6.36 billion Binance hack drove North Korea's record year of crypto theft, researchers say",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS25ZTEdSdlU4b01qR2V3MTNoNTd6Qk5DUE95WVRwM2w0Y2JDSk40TUJYTmg3WlY2VGFZN1B1VnBZdm9ZMlBsOFhnSDI3YkREa3lIQ1QwcjFxUTlad2psMnFXVjNkUXFLSVJTSU5JSjVkZmdQaC1HY205RUtLNnFLdFJUTGd3OTBXVXc?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-22T12:43:00+00:00",
+   "reason": "Binance: hack",
+   "id": "77da277d890072f5",
+   "first_seen": "2026-12-22T19:15:46.605871+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Key facts: Arbitrum returned hack funds; Binance will cover claims; holders approved return",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVGpYNFdYLVhSWU5FTjVOTXpwTXF6QVdFb3B3clhzbi1kcGRCWVdGTXc3aVFNVnF2RnBPbThEejI0TFdNX3NrcDZpTC1Va1pFR0VRNGJ6ODFfSW80NkVYVEUxV3Q4ZE5oOTdVdHpRQjNHTHBrZ3Zla085MmJiS3FmTHNraEg1RTdvS09QWmhnM1NPTW9sV2hMVTllOWdQSXhQTExuVXk0UTVtZWZDNTNEY1V6dktTQ3FGX0k0Y045azR5aExicVFFRTgtM1ozTmlLZWhoenIza29IWEVGTExjMWx2a2k?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-22T12:00:00+00:00",
+   "reason": "Binance: hack",
+   "id": "6b4ba2ea582a3799",
+   "first_seen": "2026-12-22T19:15:46.605871+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "warning",
    "title": "Binance Gets $20.51M Back From Arbitrum Freeze, Down 32%",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWwwNW5XdUo0S0pqYWU4d2M3cmNCbW9jRGg5b19BSEhYTnhocFdWSzF3WjY0UEVnTTVkMHJzQlM0LXg0VXRIVG5tcHh3elV5eTRHM0FsUkJCc2VySDhoQWJqMHFyUUpjd0ZhSDZkc204RHh2d0ZrSTBzUXJ6UUlteUpmZ2p5Sy14TU9xS0cyZXZpZG9KNGYwQmR6MkVCamZ1c0U4LVpScmt2QQ?oc=5",
