@@ -2,6 +2,21 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "The Binance Hack Is a National Security Alarm",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQczFFMURpQWl0cVlNcUdWY0tpZmJqV25sYThIZ3dTU1g2VExUSEFSLXhVb1FNVmNfWDZDQlRRZjZnd1JGZHQxRVN6RFdjS3BGSlhYU3NSMWx4elFvVE9WQmwwelJqaU16NEdRa25tODFFdUY4WVR5bzVTQTJzaWkydGdzRDk0SlhR?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-22T15:38:14+00:00",
+   "reason": "Binance: Hack",
+   "id": "df752169de0be0c7",
+   "first_seen": "2026-12-22T23:50:47.235708+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "Binance Posts $3B 2025 Profit, Twice Coinbase's, Before $6.3B Hack",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTWR3Qy1kMU1XZmoxVWtvU2VhZmFPekt3RGo2U2tVTHYybUsxcDRBUXRsaF9TeG94RFFXQ01XMFVsckJKT0k3dVlvR29kNTVnN1g4MzJUT2NXRERRTDVqX1d6aEhmVWl3dkk5TU5Xek41N3RCNktKel9LMnI4X3dYWk5YNE0tWWRhLTdnbDdYbk9HZUNUWmQwNG1OM3lrUENDR1FkYXBlaVpnbnFLcXFtT0VfUWJTSXoxWEVuQnBkWVI?oc=5",
    "source": "Google News: Binance risk",
