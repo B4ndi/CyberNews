@@ -1,6 +1,138 @@
 {
  "items": [
   {
+   "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+   "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-22T19:11:10+00:00",
+   "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program. The article \"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T19:16:14.718765+00:00",
+   "id": "8e2d20d4f908d852"
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-22T19:00:00+00:00",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T19:16:14.718765+00:00",
+   "id": "aeb6ccc70b9b6bc6"
+  },
+  {
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T18:50:58+00:00",
+   "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T19:16:14.718765+00:00",
+   "id": "2011bb0ebc6def17"
+  },
+  {
+   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+   "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-22T18:14:00+00:00",
+   "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T19:16:14.718765+00:00",
+   "id": "a93e102c773ad9a3"
+  },
+  {
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T17:42:41+00:00",
+   "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T19:16:14.718765+00:00",
+   "id": "b0131a4859cc532a"
+  },
+  {
+   "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+   "url": "https://therecord.media/uk-labor-party-data-breach",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-22T17:39:00+00:00",
+   "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T19:16:14.718765+00:00",
+   "id": "3e9c6ee4d1003fd5"
+  },
+  {
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T17:31:20+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "deal"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T19:16:14.718765+00:00",
+   "id": "4e3d83064b283916"
+  },
+  {
    "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
    "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
    "source": "SecurityWeek",
@@ -512,12 +644,54 @@
    "id": "1d74cd32766aafa2"
   },
   {
+   "title": "KEV: ServiceNow ServiceNow AI Platform — ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+   "source": "CISA KEV",
+   "kind": "kev",
+   "published": "2026-12-22T12:00:00+00:00",
+   "summary": "CVE-2026-138442 added to CISA's Known Exploited Vulnerabilities catalog on 2026-12-22. ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (federal due date 2026-12-25).",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-138442"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T19:16:14.718765+00:00",
+   "id": "03da5e1a82be732c"
+  },
+  {
+   "title": "KEV: Apple iOS and iPadOS — Apple iOS and iPadOS SQL Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+   "source": "CISA KEV",
+   "kind": "kev",
+   "published": "2026-12-22T12:00:00+00:00",
+   "summary": "CVE-2026-145459 added to CISA's Known Exploited Vulnerabilities catalog on 2026-12-22. Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (federal due date 2026-12-25).",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T19:16:14.718765+00:00",
+   "id": "02695a13cdadbe42"
+  },
+  {
    "title": "Former Darktrace CEO joins InsurTech CFC",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBucWlyZ2JocEttLV9YNVhWX1ItNDlsQVlxU0g3aC1ETUlDUUowZjNSVTVIQl9NLW0zODE3bWt4Q1o5NW94RlZjWEZlQ29saF9NYnExOWJIQmt2bVhDUHFsbWItQXFRZlNmcHdXRTNKY3lPUzlzUW50VE5KMGVSUkE?oc=5",
    "source": "Google News: Darktrace",
    "kind": "news",
-   "published": "2026-12-22T11:55:38+00:00",
-   "summary": "Former Darktrace CEO joins InsurTech CFC businesscloud.co.uk",
+   "published": "2026-12-22T11:55:59+00:00",
+   "summary": "Former Darktrace CEO joins InsurTech CFC BusinessCloud",
    "region": "",
    "vendors": [
     "darktrace"
