@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "source": "Krebs on Security",
+   "kind": "news",
+   "published": "2026-12-21T23:05:56+00:00",
+   "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T01:40:23.059632+00:00",
+   "id": "c529b7d71ebbf889"
+  },
+  {
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-21T23:00:16+00:00",
+   "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T01:40:23.059632+00:00",
+   "id": "3b27e6fce4fea946"
+  },
+  {
    "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
    "source": "Dark Reading",
@@ -59,7 +98,7 @@
    "id": "153f06de80f0c2ed"
   },
   {
-   "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
    "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
    "source": "BleepingComputer",
    "kind": "news",
@@ -1326,6 +1365,25 @@
    "own_vendor": "",
    "first_seen": "2026-12-21T22:36:41.630461+00:00",
    "id": "996a2b0ffaad8494"
+  },
+  {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-21T00:00:00+00:00",
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T01:40:23.059632+00:00",
+   "id": "1c9692f315920718"
   },
   {
    "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
