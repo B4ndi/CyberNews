@@ -1,6 +1,85 @@
 {
  "items": [
   {
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T21:25:12+00:00",
+   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T22:13:40.313174+00:00",
+   "id": "084bd074643d6dae"
+  },
+  {
+   "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+   "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-22T19:33:21+00:00",
+   "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. The article European banks are getting hit with twice as many cyber incidents in 2026, ECB reports appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T22:13:40.313174+00:00",
+   "id": "f082f5bf673512da"
+  },
+  {
+   "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+   "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-22T19:28:55+00:00",
+   "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article Anthropic says AI agents now handle roughly half of its AI research work appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T22:13:40.313174+00:00",
+   "id": "42d754cb3e0b5136"
+  },
+  {
+   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+   "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-22T19:22:06+00:00",
+   "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "deal",
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T22:13:40.313174+00:00",
+   "id": "b872206fd0433ccc"
+  },
+  {
    "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
    "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
    "source": "The Decoder",
@@ -39,6 +118,25 @@
    "own_vendor": "",
    "first_seen": "2026-12-22T19:16:14.718765+00:00",
    "id": "aeb6ccc70b9b6bc6"
+  },
+  {
+   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-22T18:51:00+00:00",
+   "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T22:13:40.313174+00:00",
+   "id": "8f586e49341d874e"
   },
   {
    "title": "German police investigate teen behind AI-built Prime Market drug platform",
@@ -686,6 +784,47 @@
    "id": "02695a13cdadbe42"
   },
   {
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-22T12:00:00+00:00",
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB)…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-138442",
+    "CVE-2026-145459"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T22:13:40.313174+00:00",
+   "id": "cf9436cdbd7c1766"
+  },
+  {
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-22T12:00:00+00:00",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T22:13:40.313174+00:00",
+   "id": "c0efd3bb69fc754a"
+  },
+  {
    "title": "Former Darktrace CEO joins InsurTech CFC",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBucWlyZ2JocEttLV9YNVhWX1ItNDlsQVlxU0g3aC1ETUlDUUowZjNSVTVIQl9NLW0zODE3bWt4Q1o5NW94RlZjWEZlQ29saF9NYnExOWJIQmt2bVhDUHFsbWItQXFRZlNmcHdXRTNKY3lPUzlzUW50VE5KMGVSUkE?oc=5",
    "source": "Google News: Darktrace",
@@ -1286,12 +1425,12 @@
    "id": "28d968d7b7b008c0"
   },
   {
-   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
    "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
    "source": "Dark Reading",
    "kind": "news",
    "published": "2026-12-21T23:18:38+00:00",
-   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
    "region": "",
    "vendors": [],
    "title_vendors": [],
