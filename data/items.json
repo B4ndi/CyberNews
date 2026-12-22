@@ -1,6 +1,219 @@
 {
  "items": [
   {
+   "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T09:01:11+00:00",
+   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T09:15:04.192479+00:00",
+   "id": "d036d4c5678e5c39"
+  },
+  {
+   "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+   "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-22T08:32:23+00:00",
+   "summary": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The article Around 9,100 malicious skills trick AI agents into installing malware appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security",
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T09:15:04.192479+00:00",
+   "id": "3c0d90879f71f515"
+  },
+  {
+   "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+   "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-22T08:25:09+00:00",
+   "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expands the attack surface for an agent that's had several security flaws in recent months. The article Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T09:15:04.192479+00:00",
+   "id": "f1d56cf2cdfb94e0"
+  },
+  {
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T07:33:08+00:00",
+   "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T09:15:04.192479+00:00",
+   "id": "bc872b7ed5670ead"
+  },
+  {
+   "title": "Open-weight AI models are just a few months behind the best closed ones at hacking",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T07:17:13+00:00",
+   "summary": "The strongest freely downloadable AI models can carry out multi-stage cyberattacks with little help and almost never refuse to do it, according to new tests by Irregular. “Open-weight models are steadily improving in cyberoffensive capabilities, and trail frontier closed models by roughly 3–4 months,” Irregular said. Open-weight models are those whose trained weights are published, so anyone can download, run and modify them on their own hardware. The company took nine recently released models of … More → The post Open-weight AI models are just a few months behind the best closed ones at…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T09:15:04.192479+00:00",
+   "id": "d00d83c2d9cb751a"
+  },
+  {
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T07:06:58+00:00",
+   "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "tags": [
+    "ai_industry",
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T09:15:04.192479+00:00",
+   "id": "e490a367aec6bedb"
+  },
+  {
+   "title": "Approving AI requests all day? The fix is fewer approvals, not more attention",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T07:00:22+00:00",
+   "summary": "In this interview with Help Net Security, Ricardo Amper, CEO at Incode, discusses AI agent security and what companies get wrong when they hand work to agents. He explains why asking one person to approve hundreds of requests a day does not work, and why human sign-off should be kept for a few critical decisions. Amper says each agent needs its own identity, limited permissions and a record of its actions. He also talks about … More → The post Approving AI requests all day? The fix is fewer approvals, not more attention appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T09:15:04.192479+00:00",
+   "id": "0eee89c5c50dca57"
+  },
+  {
+   "title": "Your AI agent installed a package, but who checked what came with it?",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T06:30:51+00:00",
+   "summary": "AI coding agents will install software with known security holes if a project asks for it. Two researchers at the Qatar Computing Research Institute have built a tool that checks each package first. In their tests, it stopped every risky install command the agents issued. Developers who let an agent run commands on their machines are the ones exposed. A Python package can run code while it installs, so a malicious one can act before … More → The post Your AI agent installed a package, but who checked what came with it? appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T09:15:04.192479+00:00",
+   "id": "dff66d2a3c7f1b69"
+  },
+  {
+   "title": "Federal Authorization to Operate (ATO) is a decision about trust",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/rapidfort-federal-authorization-to-operate/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T06:00:13+00:00",
+   "summary": "Government leaders are not simply approving documentation. They are accepting mission risk. The central challenge for vendors is often not whether a product performs well, but about whether government stakeholders can clearly understand how the system works, what it depends on, how it is governed, and what happens if it fails. The difference between capability and explainability can determine whether an otherwise strong technology moves successfully through authorization. For technology companies seeking to bring products … More → The post Federal Authorization to Operate (ATO) is a decision…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T09:15:04.192479+00:00",
+   "id": "f1d27c1cf6d9fb16"
+  },
+  {
+   "title": "Product showcase: Certo AntiSpy checks for spyware and security slip-ups",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/product-showcase-certo-antispy/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T05:30:08+00:00",
+   "summary": "Certo AntiSpy, developed by Certo Software, is a mobile security app designed to identify potential signs of compromise, assess device settings and protect personal information. It is available for iOS, iPadOS and Android, with companion software for Windows PC and Mac that supports deeper scans of Apple devices. Device security scanning The Home screen provides access to two scanning options: Quick Scan and Deep Scan. My Quick Scan returned zero issues. Certo found no known … More → The post Product showcase: Certo AntiSpy checks for spyware and security slip-ups appeared first on Help Net…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T09:15:04.192479+00:00",
+   "id": "74701c96c11116e6"
+  },
+  {
+   "title": "Cybersecurity jobs available right now: December 22, 2026",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T05:00:03+00:00",
+   "summary": "AI Red Teamer, Cybersecurity Handshake | USA | Remote – View job details As an AI Red Teamer, Cybersecurity, you will design adversarial prompts and evaluate AI model responses across the cyber kill chain, assessing technical accuracy, real-world exploitability, and potential harm. You will test dual-use boundaries, simulate attacker personas and multi-step attack scenarios, and develop cybersecurity-specific evaluation frameworks. Cyber Security Specialist Confidentiel | UAE | On-site – View job details As a Cyber Security … More → The post Cybersecurity jobs available right now: December…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T09:15:04.192479+00:00",
+   "id": "f6656cc088dff5c2"
+  },
+  {
    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
    "source": "The Hacker News",
@@ -879,7 +1092,7 @@
    "id": "fc6d92de1dd578b3"
   },
   {
-   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
    "source": "The Hacker News",
    "kind": "news",
