@@ -11,7 +11,8 @@
    "first_seen": "2026-12-21T22:36:17.006148+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
@@ -61,6 +62,21 @@
    "incident": "coinbase:hack"
   },
   {
+   "level": "warning",
+   "title": "Foreign Money Returns to India, Binance Survives a Record Hack, and Democrats Retake Congress",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ3F5cy00dzRLLTVrXzNpdEV2X0tWR1kwazRiNUtpZzFGcExFQnpVY2hhMUFmenR4T0FMODVCa3NCQjdfVElfdGZ5UUNTLW02TVJhUlV3ME1XaDlnXzJPRUhqVzZ4OUNwaVMtV0ZHeTRmUy1HRmRXV282S213YlJsWkpkYklXbktaX3JiU2xCQWRTSFFWT0Y4RHBPY0hiNkVxRUo3U3dtSVZJcnRrNjFLUVNCVkkxNTlM?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-21T19:14:10+00:00",
+   "reason": "Binance: 'Hack' (denial/indirect)",
+   "id": "fb43eaa3384bb64d",
+   "first_seen": "2026-12-22T03:54:09.727482+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "critical",
    "title": "Binance Asks Optimism to Return 44.2M OP Frozen After Hack",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZjAtazlUMlJiZ29UTGxESEdfWkhtWjFiR2I2dGNDUmFKcFhWNlZ0R1kxYV9EanBGQ202TzJCVmdQU1BqTTdsN3FlemJJWFBpc0NKMWtBRGt6aGRQOS15azhuVGV6NWo0anBhOEhWamJxZ3A5dkhKdE9BQlZKZ1lndVlWQ081UUxaaThsc292a2xvdw?oc=5",
@@ -101,7 +117,8 @@
    "first_seen": "2026-12-21T22:36:17.006148+00:00",
    "sent": false,
    "sources": [
-    "BleepingComputer"
+    "BleepingComputer",
+    "Google News: exchange hacks"
    ],
    "incident": "coinbase:hack"
   },
@@ -209,6 +226,21 @@
     "Google News: exchange hacks"
    ],
    "incident": "kraken:hack"
+  },
+  {
+   "level": "warning",
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwTU5jclctY1E2Y0t3S3VFaVhvUl82ZU1VT1dxLWJYenJ1b3JhZ3FpcnlkUzByYWtYX05jamstakNBYzhuOVJISDZkM3lROEp6b0FMTHZnRG4wcGxmMHlSY01ucTB6WnIzYjRjanZvTUtMZUo3OEdrUzJuSGY1dE0?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-21T07:27:00+00:00",
+   "reason": "Binance: 'Heist' (denial/indirect)",
+   "id": "4bd66b390f2abdc0",
+   "first_seen": "2026-12-22T03:54:09.727482+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
   },
   {
    "level": "warning",
