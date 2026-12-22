@@ -1,6 +1,221 @@
 {
  "items": [
   {
+   "title": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T11:20:48+00:00",
+   "summary": "Anthropic introduced Claude Opus 5.6 and Sonnet 5.6, expanding their capabilities in software development, vulnerability discovery, and analysis. The company delayed the general release of Opus 5.6 to strengthen safeguards against misuse. Customers participating in Anthropic’s Cyber Verification Program found that Opus 5.6 matched or exceeded Mythos 5.2 in vulnerability discovery. In some cases, the model uncovered security flaws in code that Mythos 5.2 had already examined. Vulnerability discovery Opus 5.6 scored 91.2% on Anthropic’s … More → The post Anthropic puts limits on Claude Opus…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T11:29:52.520993+00:00",
+   "id": "5b80696d99b930d3"
+  },
+  {
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T11:11:31+00:00",
+   "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T11:29:52.520993+00:00",
+   "id": "5c9dde347603a288"
+  },
+  {
+   "title": "TrendAI advances sovereign AI and cyber resilience across UAE: Salah Suleiman",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa05nVUI0elE0ODg3U3E1c1AzUm5MZVYyb0pOc1E3eFlHTTdsTWNhSWJxdmhVTXVDZ3pQaWt3Q0kyNFdfQ3g0YjlmeWJTNTdpVXVCNEtLTnBRV1NPR2hqNXhGMXpFNG9YRUpkWGdoUHMtbEIwLWdqMnFnUVNFdDNQVGVpam5NV1c4SkM4Vmd4Qy1vUkV2UzN6OHRFbmpRbG13cnAwbFFaSFVfdmtGRW5yLUp1dU0yUWs?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-22T10:59:01+00:00",
+   "summary": "TrendAI advances sovereign AI and cyber resilience across UAE: Salah Suleiman TahawulTech.com",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T11:29:52.520993+00:00",
+   "id": "1083c9a60395eb55"
+  },
+  {
+   "title": "TrendAI Details Cyber LLM Training",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtYmdlclpadGxHQ1ozX2U0TEVPYjE1QVlWczFZQ0Jab1h0cmNleC1nWUZLLUt3QmEzZ3ctaFBWZGg1VnhjcUxwNFlac1F5blh6NWRWbnNOTVJxQjlvLXQwMzd4SHNKZUt6bGFnS1JyVDNDMDJBdjcwWUJUU2c?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-22T10:50:59+00:00",
+   "summary": "TrendAI Details Cyber LLM Training remio",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T11:29:52.520993+00:00",
+   "id": "e05d3aec397ad866"
+  },
+  {
+   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+   "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T10:50:26+00:00",
+   "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T11:29:52.520993+00:00",
+   "id": "45768f51e97c09c9"
+  },
+  {
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T10:05:05+00:00",
+   "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T11:29:52.520993+00:00",
+   "id": "21bd7aa4c1f71130"
+  },
+  {
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+   "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T09:44:41+00:00",
+   "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T11:29:52.520993+00:00",
+   "id": "03beff685cdedee7"
+  },
+  {
+   "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+   "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-22T09:40:04+00:00",
+   "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting factor is no longer code, he says, but imagination. The article Claude Code creator Boris Cherny says the \"software singularity\" has arrived appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T11:29:52.520993+00:00",
+   "id": "2e5fbd0562590874"
+  },
+  {
+   "title": "Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T09:38:23+00:00",
+   "summary": "Cybercriminals are emptying cryptocurrency wallets on iPhones and breaking into their owners’ Instagram and Telegram accounts with exploit kits once associated with cyberespionage, according to Kaspersky. The campaign was spotted in early December and involves two kits, Coruna and DarkSword. Coruna targets iPhones running iOS 13 through 17, while DarkSword goes after those on iOS 18. If the phone is vulnerable, loading a malicious page is enough to infect it, and the owner doesn’t have … More → The post Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T11:29:52.520993+00:00",
+   "id": "6247a9775d221751"
+  },
+  {
+   "title": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T09:30:18+00:00",
+   "summary": "OpenAI introduced GPT-6.2 Cyber, an AI model designed to discover software vulnerabilities, develop patches, and test whether attackers can bypass them, even without access to the original source code. The model is available to select Daybreak Red customers. Vulnerability discovery and patching According to OpenAI’s evaluations, GPT-6.2 Cyber and GPT-6.3 Astra outperformed previous models in cybersecurity tasks. In ExploitBench Plus, which tests whether models can exploit a known vulnerability to execute arbitrary code within the … More → The post OpenAI’s GPT-6.2 Cyber finds and fixes…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T11:29:52.520993+00:00",
+   "id": "f5f9100b44c5856b"
+  },
+  {
+   "title": "trend-micro-inc-trendai-vision-one-service-gateway (Vendor products) vulnerabilities | OX.Radar",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYi1pQW1ya3JsN0piTUh2b2YtLWlVcW1QTG5GSTFLM0FMNEtkdWNRWlhydG9LYnlnVlRfY0V1dVFjNm1ObnB1dVVnVjNRb2hGM0R3V0tELTJOZTBKRjF4cmJKaXZKXzFnRTludFNkQUYtRTBpVkNncjlJeWNVakVwU3JiYUNiRlJrV09NdTNwcWFRZ3JRMUE?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-22T09:03:18+00:00",
+   "summary": "trend-micro-inc-trendai-vision-one-service-gateway (Vendor products) vulnerabilities | OX.Radar OX Security",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T11:29:52.520993+00:00",
+   "id": "80ce254f14756153"
+  },
+  {
    "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
    "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
    "source": "BleepingComputer",
@@ -19,6 +234,25 @@
    "own_vendor": "",
    "first_seen": "2026-12-22T09:15:04.192479+00:00",
    "id": "d036d4c5678e5c39"
+  },
+  {
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T08:51:20+00:00",
+   "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T11:29:52.520993+00:00",
+   "id": "6897a54dd161ef7d"
   },
   {
    "title": "Around 9,100 malicious skills trick AI agents into installing malware",
