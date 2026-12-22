@@ -1,6 +1,596 @@
 {
  "items": [
   {
+   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+   "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T16:33:51+00:00",
+   "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "d64fa61346b3619e"
+  },
+  {
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T16:32:08+00:00",
+   "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "b40b894716086405"
+  },
+  {
+   "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+   "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-22T16:20:00+00:00",
+   "summary": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "dfc21351ab94020f"
+  },
+  {
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T15:36:47+00:00",
+   "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "cd20216b17a8f3af"
+  },
+  {
+   "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-22T15:30:00+00:00",
+   "summary": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "e492fc310c7cfb06"
+  },
+  {
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T14:53:38+00:00",
+   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "supply_chain"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "7633dadf49bd0560"
+  },
+  {
+   "title": "Archetyp dark web drug market founder sentenced to nine years in prison",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T14:48:47+00:00",
+   "summary": "The founder of a dark web drug market that took more than two million orders in under three years has been sentenced to nine years in prison in Germany and ordered to give up about €176 million in criminal proceeds. The site, Archetyp Market, was shut down by police in June 2025. “Archetyp Market operated for over five years, facilitating the sale of illicit drugs, including cocaine, heroin, crystal methamphetamine and fentanyl. At the time … More → The post Archetyp dark web drug market founder sentenced to nine years in prison appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "e76e79efd8f5eeaf"
+  },
+  {
+   "title": "Anthropic filters out select training data that could turn Claude against the company",
+   "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-22T14:47:18+00:00",
+   "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future models, not criticism written by humans. The article Anthropic filters out select training data that could turn Claude against the company appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "c4ac2e967f3d0c4b"
+  },
+  {
+   "title": "Abstract introduces real-time detection and response for AI-driven threats",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T14:34:10+00:00",
+   "summary": "Abstract launched Abstract Agentic Detection and Response, which detects and stops attacks run by AI agents. It collects evidence from systems agentic attacks hit first, detects threats in the data stream before anything is stored, and uses Astro AI to investigate and contain each attack within the policies the customer sets. It works alongside the security tools a company already runs, with no migration needed. Attackers now use AI agents that go from first access … More → The post Abstract introduces real-time detection and response for AI-driven threats appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "22bb18a4853871c3"
+  },
+  {
+   "title": "Game Over: Continue?",
+   "url": "https://www.securityweek.com/game-over-continue/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T14:30:00+00:00",
+   "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "3909bd126ca44dbb"
+  },
+  {
+   "title": "Amazon opens its product catalog to AI assistant Instinct",
+   "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-22T14:16:48+00:00",
+   "summary": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads. You'll still have to leave the chat to check out. The article Amazon opens its product catalog to AI assistant Instinct appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "f89d9728a9dff112"
+  },
+  {
+   "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+   "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-22T14:15:00+00:00",
+   "summary": "Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "57db85a035fa33df"
+  },
+  {
+   "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+   "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-22T14:12:59+00:00",
+   "summary": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating into much of that cost advantage. The article Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "a3846e2543d71828"
+  },
+  {
+   "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T13:48:11+00:00",
+   "summary": "Attackers got into the cloud infrastructure of digital signage provider Yodeck and used that access to send a malicious widget to customers’ screens. “On Saturday, December 19, an unauthorized party gained access to Yodeck’s cloud infrastructure. As a result, additional code was sent to Yodeck Players, which is why screens may show a blank display or behave unexpectedly. Content and data inside Yodeck accounts may also have been accessed,” the company wrote on its status … More → The post Attackers breach Yodeck cloud, push malware to devices running customers’ screens appeared first on Help…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "ed76901c7f92ecd3"
+  },
+  {
+   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+   "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T13:47:29+00:00",
+   "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "31d8be9ba9563bff"
+  },
+  {
+   "title": "Airia expands AI control plane with agent identity and delegation controls",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T13:33:50+00:00",
+   "summary": "Airia announced an expansion of its enterprise AI control plane with built-in agent identity and granular controls over how agents exercise and delegate authority. Each model and tool call made through Airia is bound to a verified agent identity. The capabilities support agents built on LangChain, Microsoft Copilot Studio, Microsoft Foundry, Claude Code, Cursor and other supported platforms. Identity has never been more complicated Enterprise identity was built to answer one question: which person is … More → The post Airia expands AI control plane with agent identity and delegation controls…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "8f415bf082bbe0c0"
+  },
+  {
+   "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+   "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T13:33:46+00:00",
+   "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "d9ba1ab2b77002c0"
+  },
+  {
+   "title": "Säkerställ beredskap för cyberhot inför jul- och nyårshelgerna",
+   "url": "https://www.cert.se/2026/12/sakerstall-beredskap-for-cyberhot-infor-jul-och-nyarshelgerna.html",
+   "source": "CERT-SE",
+   "kind": "news",
+   "published": "2026-12-22T13:05:00+00:00",
+   "summary": "Hösten har präglats av ett stort antal cyberhot och användandet av avancerade AI-modeller för att hitta och utnyttja sårbarheter. Det har medfört en hög belastning på många verksamheter. Samtidigt som cyberangreppen ökat kraftigt minskar nu organisationer sin bemanning under jul och nyår.",
+   "region": "nordic",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "nordic"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "12c33344c2a58d27"
+  },
+  {
+   "title": "Brava Voyage brings real-world SecOps to the CTF arena",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T13:00:15+00:00",
+   "summary": "Security operations teams no longer work alone with a keyboard and a manual. The people who monitor networks, investigate alerts and respond to threats now rely on AI assistants, scripts and a growing set of automated tools to keep up with the volume of their work. Security operations (SecOps) has become a blend of human judgment and machine speed, and any test of practitioner skill that ignores that reality is measuring something other than the … More → The post Brava Voyage brings real-world SecOps to the CTF arena appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "775e77cdadbf6e24"
+  },
+  {
+   "title": "Microsoft CEO warns AI could drive up the price of staying safe",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-22T12:27:55+00:00",
+   "summary": "AI is giving attackers an edge over defenders, and companies that once had a week to test an important patch may have only minutes to install it, Microsoft’s CEO warned in a LinkedIn post. “As AI advances, are we breaking more things than we’re building?” Satya Nadella asked, calling it one of his biggest concerns. He compared the situation to fire. It took centuries to develop the fire codes, fire departments and insurance that keep … More → The post Microsoft CEO warns AI could drive up the price of staying safe appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "b09f43da94291293"
+  },
+  {
+   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+   "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T12:26:58+00:00",
+   "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "fa2ba818e09e515b"
+  },
+  {
+   "title": "AI agents used in hacking campaign targeting US, European defense industries",
+   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-22T12:19:00+00:00",
+   "summary": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of attacks and determine their next steps, often without human intervention.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "c13c539a86230e3a"
+  },
+  {
+   "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+   "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T12:18:55+00:00",
+   "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "83ae15a09ba91b51"
+  },
+  {
+   "title": "Archetyp dark web marketplace admin gets nine years in prison",
+   "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T12:17:34+00:00",
+   "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "34a0837d72dfcff9"
+  },
+  {
+   "title": "Trend Micro Incorporated Market Cap – TSE:4704",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5adGVpNTY4TWxCLXBZbW40clgxMjlyNUdtOG1xNE1xc3F5WFppNEtrNkMwUEp1eVM1ZlJoV1BJV3JZZWRQX292SFQwM3ZqaF9tNVZkV0tBdVNJODVwR3d2QnpJNHBCYTZFeUwxVlhJT3BBUlBQVlE?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-22T12:17:07+00:00",
+   "summary": "Trend Micro Incorporated Market Cap – TSE:4704 TradingView",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "a554cbd392577b7f"
+  },
+  {
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T12:01:04+00:00",
+   "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Like previous models, Opus 5.6 and Sonnet 5.6",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "8823f98bd34d121b"
+  },
+  {
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T12:00:00+00:00",
+   "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "1d74cd32766aafa2"
+  },
+  {
+   "title": "Former Darktrace CEO joins InsurTech CFC",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBucWlyZ2JocEttLV9YNVhWX1ItNDlsQVlxU0g3aC1ETUlDUUowZjNSVTVIQl9NLW0zODE3bWt4Q1o5NW94RlZjWEZlQ29saF9NYnExOWJIQmt2bVhDUHFsbWItQXFRZlNmcHdXRTNKY3lPUzlzUW50VE5KMGVSUkE?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-12-22T11:55:38+00:00",
+   "summary": "Former Darktrace CEO joins InsurTech CFC businesscloud.co.uk",
+   "region": "",
+   "vendors": [
+    "darktrace"
+   ],
+   "title_vendors": [
+    "darktrace"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "6b494a4ff69073a0"
+  },
+  {
+   "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
+   "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-22T11:55:00+00:00",
+   "summary": "British lawmakers from three parties are criticizing the country’s tax agency, HM Revenue & Customs, over a 2023 hack that exposed 8.5 million people’s data and the agency’s subsequent decision not to tell them about the breach.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "cfa918e76a2e362c"
+  },
+  {
+   "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+   "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-22T11:52:33+00:00",
+   "summary": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "6cbf07ebfed7063f"
+  },
+  {
+   "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+   "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-22T11:47:55+00:00",
+   "summary": "Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, Anthropic's most expensive model, Claude Fable 5.2, remains the top pick. The article How to prompt Claude Opus 5.6 according to Anthropic's new guide appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "1d6c35620ade20f2"
+  },
+  {
    "title": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
    "url": "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/",
    "source": "Help Net Security",
@@ -216,7 +806,7 @@
    "id": "80ce254f14756153"
   },
   {
-   "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
    "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
    "source": "BleepingComputer",
    "kind": "news",
@@ -501,6 +1091,42 @@
    "own_vendor": "",
    "first_seen": "2026-12-22T03:54:50.512066+00:00",
    "id": "42169fa881ffab7e"
+  },
+  {
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-22T00:00:00+00:00",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "28d968d7b7b008c0"
+  },
+  {
+   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-21T23:18:38+00:00",
+   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T17:00:30.444749+00:00",
+   "id": "cf3c713a18ac3a2c"
   },
   {
    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -3253,7 +3879,7 @@
    "source": "CISA KEV",
    "kind": "kev",
    "published": "2026-12-18T12:00:00+00:00",
-   "summary": "CVE-2026-152070 added to CISA's Known Exploited Vulnerabilities catalog on 2026-12-18. Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (federal due date 2027-01-01).",
+   "summary": "CVE-2026-152070 added to CISA's Known Exploited Vulnerabilities catalog on 2026-12-18. Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (federal due date 2027-01-01).",
    "region": "",
    "vendors": [],
    "title_vendors": [],
@@ -8152,7 +8778,7 @@
    "source": "CISA KEV",
    "kind": "kev",
    "published": "2026-12-16T12:00:00+00:00",
-   "summary": "CVE-2025-29927 added to CISA's Known Exploited Vulnerabilities catalog on 2026-12-16. \"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable. (federal due date 2026-12-19).",
+   "summary": "CVE-2025-29927 added to CISA's Known Exploited Vulnerabilities catalog on 2026-12-16. \"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (federal due date 2026-12-19).",
    "region": "",
    "vendors": [],
    "title_vendors": [],
