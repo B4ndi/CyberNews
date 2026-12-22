@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-22T22:32:06+00:00",
+   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T23:51:16.229097+00:00",
+   "id": "51f151ad4a65d35d"
+  },
+  {
+   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-22T22:27:55+00:00",
+   "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-22T23:51:16.229097+00:00",
+   "id": "27073030255c6fe8"
+  },
+  {
    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
    "source": "BleepingComputer",
