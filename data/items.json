@@ -18,6 +18,25 @@
    "id": "59c0cccf8051e534"
   },
   {
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-23T18:33:14+00:00",
+   "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T19:56:48.702232+00:00",
+   "id": "c14f20ea4642d6a0"
+  },
+  {
    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
    "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
    "source": "BleepingComputer",
@@ -35,6 +54,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-23T17:59:54.880131+00:00",
    "id": "eddce57f8f85b865"
+  },
+  {
+   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-23T17:05:31+00:00",
+   "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T19:56:48.702232+00:00",
+   "id": "e6213f203961e8da"
   },
   {
    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -373,6 +409,131 @@
    "own_vendor": "",
    "first_seen": "2026-12-23T13:40:50.850151+00:00",
    "id": "f8548b41fbc0b125"
+  },
+  {
+   "title": "Taiwan's Medical Care Robot Maker Changlian Technology Debuts on the Emerging Market Board at NT$46 per Share, Aims for Break-Even in 2028",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aQTh4TDI0S0l1cDgyS3JHUEFDYVU4dFE0cE04RUlmYjF0bkJiN24zaHFwSXNBcWxYSXYyR0ZON1RBcEJMN0tYTHhaNFdiSG5MSkhmdEdPNHJTQW0xOU90NDRBZk10a1Q1aENOcTc2aC1tQ2lxclE?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-23T12:05:00+00:00",
+   "summary": "Taiwan's Medical Care Robot Maker Changlian Technology Debuts on the Emerging Market Board at NT$46 per Share, Aims for Break-Even in 2028 BigGo Finance",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T19:56:48.702232+00:00",
+   "id": "06b686987e6dc9bc"
+  },
+  {
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "kind": "advisory",
+   "published": "2026-12-23T12:00:00+00:00",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-125615",
+    "CVE-2026-144980",
+    "CVE-2026-156441",
+    "CVE-2026-156442"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T19:56:48.702232+00:00",
+   "id": "f4d5056330572427"
+  },
+  {
+   "title": "KEV: Quantum CatDV — Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+   "source": "CISA KEV",
+   "kind": "kev",
+   "published": "2026-12-23T12:00:00+00:00",
+   "summary": "CVE-2026-156442 added to CISA's Known Exploited Vulnerabilities catalog on 2026-12-23. Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (federal due date 2026-12-26).",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-156442"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T19:56:48.702232+00:00",
+   "id": "4cb3b36621e747a4"
+  },
+  {
+   "title": "KEV: Quantum CatDV — Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+   "source": "CISA KEV",
+   "kind": "kev",
+   "published": "2026-12-23T12:00:00+00:00",
+   "summary": "CVE-2026-156441 added to CISA's Known Exploited Vulnerabilities catalog on 2026-12-23. Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (federal due date 2026-12-26).",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-156441"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T19:56:48.702232+00:00",
+   "id": "5cbba082294e43a7"
+  },
+  {
+   "title": "KEV: Six Apart Movable Type — Six Apart Movable Type OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+   "source": "CISA KEV",
+   "kind": "kev",
+   "published": "2026-12-23T12:00:00+00:00",
+   "summary": "CVE-2026-125615 added to CISA's Known Exploited Vulnerabilities catalog on 2026-12-23. Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (federal due date 2026-12-26).",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-125615"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T19:56:48.702232+00:00",
+   "id": "2a20004da432d0b1"
+  },
+  {
+   "title": "KEV: Six Apart Movable Type — Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+   "source": "CISA KEV",
+   "kind": "kev",
+   "published": "2026-12-23T12:00:00+00:00",
+   "summary": "CVE-2026-144980 added to CISA's Known Exploited Vulnerabilities catalog on 2026-12-23. Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (federal due date 2026-12-26).",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-144980"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T19:56:48.702232+00:00",
+   "id": "8ff3fb6a326834d8"
   },
   {
    "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
