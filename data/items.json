@@ -1,6 +1,307 @@
 {
  "items": [
   {
+   "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+   "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2027-02-09T16:00:00+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "59c0cccf8051e534"
+  },
+  {
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-23T17:40:49+00:00",
+   "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "eddce57f8f85b865"
+  },
+  {
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-23T16:50:51+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "8c199f247f37ffec"
+  },
+  {
+   "title": "Fidelity becomes latest UK investment platform to report data breach",
+   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-23T16:30:00+00:00",
+   "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "e893e1ee6018eb1c"
+  },
+  {
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-23T16:09:00+00:00",
+   "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-155101"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "280c9be8135b12c9"
+  },
+  {
+   "title": "Microsoft Moves to Pull Antivirus Code Out of the Windows Kernel",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LNzhxRHVXNTJNcmN5bThKM0tjakZhUDJOeHI5TE1oeElpcmVKMjBSUmhUaG4yU21SS0ZUR3BKdFRqUWtJeXlWa2xlVWJXZWFlQW1xbDV2TTdJS01GMDJ3akRkbm9GUFdZLXFXeW5iMkdWMVNValE?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-23T15:55:00+00:00",
+   "summary": "Microsoft Moves to Pull Antivirus Code Out of the Windows Kernel BigGo Finance",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "db06fd220229ee2e"
+  },
+  {
+   "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+   "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-23T15:45:06+00:00",
+   "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps like a digital music teacher or an interactive jazz trio. GemJam isn't an official Google product. The article Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "ce5bea9ab48e9cf5"
+  },
+  {
+   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-23T15:43:25+00:00",
+   "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "def381b684154088"
+  },
+  {
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-23T15:29:06+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "f53af1ab990dfbd1"
+  },
+  {
+   "title": "Suspected scam compound boss extradited to US from Japan",
+   "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-23T15:20:00+00:00",
+   "summary": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "924d711ef7d7810e"
+  },
+  {
+   "title": "Coding agents can pause their own work to rewrite the software that runs them",
+   "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-23T15:06:09+00:00",
+   "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The article Coding agents can pause their own work to rewrite the software that runs them appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "72ca9e46c8cfe395"
+  },
+  {
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-23T15:00:10+00:00",
+   "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+   "region": "",
+   "vendors": [
+    "f5"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "df3144809d9f3b8d"
+  },
+  {
+   "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+   "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-23T14:33:00+00:00",
+   "summary": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "8601db45fcdacc66"
+  },
+  {
+   "title": "Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway",
+   "url": "https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway",
+   "source": "Tenable Blog",
+   "kind": "research",
+   "published": "2026-12-23T14:00:00+00:00",
+   "summary": "Tenable Research uncovered a chain of vulnerabilities in GCP’s API management platform, Apigee, that could have allowed an attacker with routine API proxy-deployment permissions to escape the runtime sandbox, take over a victim’s entire Apigee organization, and ultimately read sensitive data belonging to other GCP customers through shared Google production infrastructure. Key takeaways Toxic combinations can create critical exposures. Tenable Research uncovered multiple vulnerabilities in GCP’s Apigee, each stemming from a seemingly minor issue. The critical impact only emerged when they…",
+   "region": "",
+   "vendors": [
+    "tenable"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "tenable",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "185f18018ae7881e"
+  },
+  {
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-23T13:54:39+00:00",
+   "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "b818d4dd1419e292"
+  },
+  {
+   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+   "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-23T13:49:52+00:00",
+   "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "3d71f1d33809b449"
+  },
+  {
    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
    "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
    "source": "The Hacker News",
@@ -526,6 +827,25 @@
    "id": "743a3d8eeba3e41d"
   },
   {
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-23T00:00:00+00:00",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "47c8b3394061b9a3"
+  },
+  {
    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
    "source": "BleepingComputer",
@@ -563,6 +883,25 @@
    "own_vendor": "",
    "first_seen": "2026-12-22T23:51:16.229097+00:00",
    "id": "27073030255c6fe8"
+  },
+  {
+   "title": "Identity Security 2027: Four Predictions and Recommendations",
+   "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-22T21:30:16+00:00",
+   "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "ffa48b80d66d9f9a"
   },
   {
    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -1695,6 +2034,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-22T11:29:52.520993+00:00",
    "id": "6247a9775d221751"
+  },
+  {
+   "title": "Taiwan's Brand Values Hit Record High: Top 25 Worth $17.029 Billion, ASUS Retains Crown, Delta Electronics Posts Fastest Growth",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FcHdRZVQxSWpGcGwtWFdwMTd3LUVtdXRrQjc0andhSmpiYzJxRzdjZFFfclZCRUYtVmRVcmlpaEZIYm5Yb0dfRTdjbFNheU9ZSURrVUZISlo2U1pHWU15UXhkU0ZlYzVrR2owTjJpZ0ktOV9SVGc?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-22T09:36:00+00:00",
+   "summary": "Taiwan's Brand Values Hit Record High: Top 25 Worth $17.029 Billion, ASUS Retains Crown, Delta Electronics Posts Fastest Growth BigGo Finance",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "50dd3da585c4b5bf"
   },
   {
    "title": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
@@ -2920,6 +3276,23 @@
    "id": "448dec40e6428622"
   },
   {
+   "title": "AI Could Multiply Cyberattacks by 2027 as Spain Records More Than 379,000 Offenses",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YX29Vd3pkVXJwRWhSVUtNYXhMdlZIOXJFRS1oX1E5bDJDYWNIamlOcEJMTGs1Q3h1eDZlRlZVSGdKeDVYOUNGVXhZLTdnTDJWZm5ORGJEN09TS19lbUFRcUcxZlc?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-21T11:58:48+00:00",
+   "summary": "AI Could Multiply Cyberattacks by 2027 as Spain Records More Than 379,000 Offenses International Business Times",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "78cb2143042ddc68"
+  },
+  {
    "title": "European railway operator Eurostar discloses data breach",
    "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
    "source": "BleepingComputer",
@@ -3197,6 +3570,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-21T09:20:09.896353+00:00",
    "id": "6943de7bd0b9cf12"
+  },
+  {
+   "title": "7 Best Email Security Software Solutions for MSPs in 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xNUp4MFNCTWp5Yk9tLUZDOGRKV1k5NFFxTGdUUUVKRkdsY3lsQ0tsVTFRc0pjQVJ0c1J2V0NyaEpPNk5qTE0zVXFkMFlRSENXNmpoTGg2Rjlfdi1tYy1RUnF1d1h2ekwxYlRrUXJyZTJ2eDA?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-21T08:00:00+00:00",
+   "summary": "7 Best Email Security Software Solutions for MSPs in 2026 Channel Insider",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "9f8cce0911dfb12f"
   },
   {
    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
@@ -5856,6 +6246,23 @@
    "id": "e86c773126ef292a"
   },
   {
+   "title": "Channel Standouts: The 2026 CRN Tech Elite 250",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTVJ5TFIwaTBpNG1STzNUblV3SjhDM2dibjRqd3N2ckFHdk5nMzBkTjhMeFJERmhQY1dqeXdTeGtzNk5rdGpUUVlVaGFEZV9rVk9Mc0lWay1GYkxhVndiZTh6VU85NUwyUm9rZGxsSGlTa2RrOUt4Mmx4dUU1ZGtKb3YwN3BOV1NWTzJzZ0JuTmw2OXVSRjdzRXd3dw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-18T00:23:32+00:00",
+   "summary": "Channel Standouts: The 2026 CRN Tech Elite 250 www.crn.com",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "a5d97d70bbf41d1b"
+  },
+  {
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
    "source": "Hugging Face Blog",
@@ -7914,6 +8321,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-17T09:16:50.075499+00:00",
    "id": "facee0595ad55a61"
+  },
+  {
+   "title": "AI-Driven Cyberattacks Shrink Response Time From Weeks To Hours",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZFRKUjlhU1JNQi1OUENXVVFPeXhNcFBvenZncldlRERLVFdlZ1VrSTBibzV2VnYteVE3OWs4eFZaWDFtMlVNVUN6Vld6b3hRNjFDQjFhNjRRazRXU2pnYjRPdXJ2WUNzWS1DeVRiUG5nREJrS1NiUWsyc3F2Z1NyYS1RU0NpT2ktNDdIS25WVEVUaFJUQWp3WA?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-17T07:27:17+00:00",
+   "summary": "AI-Driven Cyberattacks Shrink Response Time From Weeks To Hours Mena FN",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T17:59:54.880131+00:00",
+   "id": "dc5c67c6e1e8015f"
   },
   {
    "title": "Credeq Syndicate 1998 wins Lloyd’s permission to underwrite credit risk",
