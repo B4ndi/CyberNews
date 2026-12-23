@@ -2,6 +2,21 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "Gala Price Prediction: Oversold, but Binance futures still show fragile positioning after a $5.8 million bridge exploit",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQWlwSWZZUk9KUlRIazRnTC1scFd4Z0FndFNZZUdnOTBobjl3MUJfSzFHbDNhZWphX21tdUxCN1hmQ19pTlo5dUV5V1U4YmVmcnlzb2NzWnlRcnluZVQtdHZmVXBDTXZhQnhzUVhHekRqbl9BRHJxUkdGLWkxMk5qSy1KMzB3eFJPSEhGWjJuMmxjMXRMR3BwZEMyS3dEdXRZ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-23T08:04:00+00:00",
+   "reason": "Binance: exploit",
+   "id": "133d8554516fcbb8",
+   "first_seen": "2026-12-23T13:40:22.792597+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "The Binance Hack Is a National Security Alarm",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQczFFMURpQWl0cVlNcUdWY0tpZmJqV25sYThIZ3dTU1g2VExUSEFSLXhVb1FNVmNfWDZDQlRRZjZnd1JGZHQxRVN6RFdjS3BGSlhYU3NSMWx4elFvVE9WQmwwelJqaU16NEdRa25tODFFdUY4WVR5bzVTQTJzaWkydGdzRDk0SlhR?oc=5",
    "source": "Google News: Binance risk",
@@ -48,6 +63,21 @@
   },
   {
    "level": "critical",
+   "title": "A $6.36 billion Binance hack drove North Korea's record year of crypto theft, researchers say",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONldibUJQaTJJcmVETWFQcU9OcV9ITlU1S0ZOb3N0c2E1UjlUc2ZNYl9sR3VvUU5rOGRhSkhka285bVpGaTMwTzYzTmtGSEJZLTl5R3Y2Q0o5eFlkci1fRm5EdWZQcUx5RUd2aC1Rb0VXX1RQVGthaWVYWTI2Wmw2ZmR1aUQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-22T12:43:00+00:00",
+   "reason": "Binance: hack",
+   "id": "633cd81a83fad1bb",
+   "first_seen": "2026-12-23T13:40:22.792597+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "Key facts: Arbitrum returned hack funds; Binance will cover claims; holders approved return",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVGpYNFdYLVhSWU5FTjVOTXpwTXF6QVdFb3B3clhzbi1kcGRCWVdGTXc3aVFNVnF2RnBPbThEejI0TFdNX3NrcDZpTC1Va1pFR0VRNGJ6ODFfSW80NkVYVEUxV3Q4ZE5oOTdVdHpRQjNHTHBrZ3Zla085MmJiS3FmTHNraEg1RTdvS09QWmhnM1NPTW9sV2hMVTllOWdQSXhQTExuVXk0UTVtZWZDNTNEY1V6dktTQ3FGX0k0Y045azR5aExicVFFRTgtM1ozTmlLZWhoenIza29IWEVGTExjMWx2a2k?oc=5",
    "source": "Google News: Binance risk",
@@ -75,6 +105,21 @@
     "Google News: Binance risk"
    ],
    "incident": "binance:outage"
+  },
+  {
+   "level": "critical",
+   "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBleDJTc3E0T0JXUlh1Nndqd0dLU3hBTE9JYjM3UkRvOXFtc0dNOU8xNEZ3aVktRnV4bGN6Y2dDUGMxVXJIVTROdDB0TlVTY3pCN0ZHYVdTemxreVJoMGlLYnFNR3Z6NWZxQ0VxSTJ3Q2JpSFE?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-22T06:00:26+00:00",
+   "reason": "Binance: Heist",
+   "id": "369eab32623c73a9",
+   "first_seen": "2026-12-23T13:40:22.792597+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
   },
   {
    "level": "critical",
@@ -238,6 +283,21 @@
    "reason": "other exchange: breach",
    "id": "315b4039ff2cb3f2",
    "first_seen": "2026-12-21T22:36:17.006148+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeW9wREs0UWNralZ0bmtLNllsTEoyeC01OXRDM2kyWnBkamIyYWFHX2NNZkVxN0xaVWNJN0lmMmpLWFNoVHFOOVV5a05WMm5lWG5GdnNhOGxPczVBeGJIejdIcW5lOHE0N1lsVTN1VG5KTGxxb25sN3FMeGtFVU5TVDJjVWREYkVncF9pU2t0cXZvQnhWY2twdzFhaU5IRkRVOUtzdmVNVkJhcTVKSTVXTkVqb2piLW_SAbwBQVVfeXFMTjN2MjV1UTNRMkZGWXAwQi1nMFI3dTN3T1dzbE5VNkw4b1pCTlVaTFBNdFc0RWZLNUxVT01VdkdEaE02U003WU5yaWV1aS1YRVR4RFQzc3FsbWRJQ0Q0bVo5bHBRSUNRX1NwVnB2VWFZaEN5YVhseGwtVFhENkp1SGE1REFORXVqbkNvTEJjQW11RmFMa0R0aWNnSXMycWpHWWlfeXRmZHBacW9Ib09wRjNBMFBGSXZEQkh6SlY?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-21T15:26:55+00:00",
+   "reason": "other exchange: breach",
+   "id": "a5fb3558f8d759ad",
+   "first_seen": "2026-12-23T13:40:22.792597+00:00",
    "sent": false,
    "sources": [
     "Google News: exchange hacks"
