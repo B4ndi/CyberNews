@@ -18,6 +18,136 @@
    "id": "59c0cccf8051e534"
   },
   {
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-23T21:25:00+00:00",
+   "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T23:18:02.061978+00:00",
+   "id": "bbafc4e6bd923696"
+  },
+  {
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-23T20:56:29+00:00",
+   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T23:18:02.061978+00:00",
+   "id": "213f4ab6d70fa2ca"
+  },
+  {
+   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-23T20:23:10+00:00",
+   "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. Even Anthropic struggles to keep tabs on its own \"shadow company.\" The article Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T23:18:02.061978+00:00",
+   "id": "887eb3050ac993b8"
+  },
+  {
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-23T20:19:22+00:00",
+   "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T23:18:02.061978+00:00",
+   "id": "32a326985973d245"
+  },
+  {
+   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-23T20:00:16+00:00",
+   "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T23:18:02.061978+00:00",
+   "id": "5e71ec480592766d"
+  },
+  {
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-23T20:00:00+00:00",
+   "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T23:18:02.061978+00:00",
+   "id": "0754c253199f9fae"
+  },
+  {
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-23T19:36:16+00:00",
+   "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T23:18:02.061978+00:00",
+   "id": "81ab2af2103da570"
+  },
+  {
    "title": "W3C resets all account passwords after hackers breach its systems",
    "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
    "source": "BleepingComputer",
@@ -6813,6 +6943,25 @@
    "id": "2dd4c3192c332eab"
   },
   {
+   "title": "The Range Wilko and Homebase Confirm Customer Data Breach",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKTFIwVGtabW94MW92MEY1Sk5zOFoyZHpNZTBZMHBTQ0JrWV8yY19GMDU2OTBrbDRsbFVTT085d1ptYThIRVRWM1FKNHdDdmVCYUxBVVVCaExxd0VMYkRuMXZnRQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-17T19:20:00+00:00",
+   "summary": "The Range Wilko and Homebase Confirm Customer Data Breach cwibc.co.id",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T23:18:02.061978+00:00",
+   "id": "bc3f33128690edc2"
+  },
+  {
    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
    "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
    "source": "The Hacker News",
@@ -8788,6 +8937,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-17T07:14:18.672132+00:00",
    "id": "f6ffec9741ff6b78"
+  },
+  {
+   "title": "Is your personal data at risk: What Australians need to know after the latest cyberattacks.",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYjhIbmZVUVBuNG1mSWNyNW1ndThpakdGMExGR1JHSjFrdXlrTzYwQVRvR3pEQ0xYUXFhd29RV0FWcHp0QTkyVHRoaElVOEJBS1lyRk5qckg0SXRBYXJTeGVSeTkwMkNLWG9lbHJEMFY1Q2hSRWpwOWlBZmw0VmN2X0dsS2lJMXRDeDdfSkZCQkZsMFJaNVNGc2owZzFQS1FhTnZkVFF4bThZQVdBTnl2V010aXk2MEh3dDVIeTV1bw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-17T04:12:57+00:00",
+   "summary": "Is your personal data at risk: What Australians need to know after the latest cyberattacks. TrendLife",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T23:18:02.061978+00:00",
+   "id": "6fa77c0cf138d2a9"
   },
   {
    "title": "Mission Signal | CISA flags two exploited flaws | Dec 16",
