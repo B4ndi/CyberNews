@@ -1,6 +1,21 @@
 {
  "alerts": [
   {
+   "level": "warning",
+   "title": "Binance P2P Service Partially Down; Cause and Recovery Timeline Undisclosed",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QamVGNU5WZm9ySDZaQUp2cHlhMldjdUdTV212d2ZTTE5jbDdzWEF3R09waVFjSXNIbjEyZXM0UGtENVBrOHlkNjRhY2dhbGxlZ1VzNFYzbDhuaV9ibERuZko0SEhXNFIzTTd3T3U4cHFLekF2X2c?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-23T16:25:00+00:00",
+   "reason": "Binance: Down",
+   "id": "161b68233ccef20b",
+   "first_seen": "2026-12-23T19:56:26.766258+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:outage"
+  },
+  {
    "level": "critical",
    "title": "Gala Price Prediction: Oversold, but Binance futures still show fragile positioning after a $5.8 million bridge exploit",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQWlwSWZZUk9KUlRIazRnTC1scFd4Z0FndFNZZUdnOTBobjl3MUJfSzFHbDNhZWphX21tdUxCN1hmQ19pTlo5dUV5V1U4YmVmcnlzb2NzWnlRcnluZVQtdHZmVXBDTXZhQnhzUVhHekRqbl9BRHJxUkdGLWkxMk5qSy1KMzB3eFJPSEhGWjJuMmxjMXRMR3BwZEMyS3dEdXRZ?oc=5",
@@ -148,7 +163,8 @@
    "first_seen": "2026-12-23T05:54:59.046870+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
