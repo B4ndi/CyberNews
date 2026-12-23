@@ -1,6 +1,191 @@
 {
  "items": [
   {
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-23T12:56:04+00:00",
+   "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T13:40:50.850151+00:00",
+   "id": "09d44830e4662a34"
+  },
+  {
+   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-23T12:16:48+00:00",
+   "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T13:40:50.850151+00:00",
+   "id": "56c3806de4bc408e"
+  },
+  {
+   "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+   "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-23T12:10:16+00:00",
+   "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use products from subsidized businesses. The article Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T13:40:50.850151+00:00",
+   "id": "36a7dc4a7a384e12"
+  },
+  {
+   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-23T12:09:21+00:00",
+   "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T13:40:50.850151+00:00",
+   "id": "f8548b41fbc0b125"
+  },
+  {
+   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+   "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-23T11:49:58+00:00",
+   "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T13:40:50.850151+00:00",
+   "id": "9b0c765aee62dbf3"
+  },
+  {
+   "title": "Why Helpdesk Verification Has to Work Both Ways",
+   "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-23T11:43:04+00:00",
+   "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T13:40:50.850151+00:00",
+   "id": "08dce0da6b43158e"
+  },
+  {
+   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-23T11:41:17+00:00",
+   "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "crypto",
+    "supply_chain"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T13:40:50.850151+00:00",
+   "id": "519f96845a143a8e"
+  },
+  {
+   "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+   "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-23T11:25:58+00:00",
+   "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder to monitor, METR says serious risks remain for future systems. The article Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T13:40:50.850151+00:00",
+   "id": "f51b76fb26aa0018"
+  },
+  {
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-23T10:40:05+00:00",
+   "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T13:40:50.850151+00:00",
+   "id": "6a2f2ad436db6b45"
+  },
+  {
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-23T10:00:46+00:00",
+   "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T13:40:50.850151+00:00",
+   "id": "a6a7ee3ff325e2cd"
+  },
+  {
    "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
    "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
    "source": "Help Net Security",
@@ -18,6 +203,25 @@
    "own_vendor": "",
    "first_seen": "2026-12-23T10:31:40.444365+00:00",
    "id": "2deba116ac0e37fd"
+  },
+  {
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-23T09:34:17+00:00",
+   "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T13:40:50.850151+00:00",
+   "id": "d4b7e7c996affb42"
   },
   {
    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
@@ -3622,6 +3826,29 @@
    "id": "f595eb2636fcbbf5"
   },
   {
+   "title": "Trend Micro Announces Final Terms for 3,950 Stock Acquisition Rights",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNk1nSzZnNUxHOFAtREtOYzQ4M1lhQXVmNnF2OTRYRmE3aWZkaTVtSElneWw5YmRJQkFvUlRkYmtNZUU1eno1TzU4M3VCQk8xcTJTMFZzT2tBR2ppekJ1Ulp6NzB5TEpwbEMwZHcxQTRYZ3F1a3Z5bHQ4QWtfbkxJMU50YlNsMHJCRFNwbGpOaWN3SDRCekJiQm1iWGFvTHhEWFExRTJsT21ISTBLamdiQjVpWDVwOGNFUzUzNmlCdTNqdk04YzNJUS1UbGtYYWtFcldZTDZEWGFpeHh6SXFCR0Q1aw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-19T15:20:25+00:00",
+   "summary": "Trend Micro Announces Final Terms for 3,950 Stock Acquisition Rights The Globe and Mail",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "deal"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T16:58:59.237515+00:00",
+   "id": "a0322438cd35b8b0"
+  },
+  {
    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
    "source": "BleepingComputer",
@@ -3639,29 +3866,6 @@
    "own_vendor": "",
    "first_seen": "2026-12-19T16:58:59.237515+00:00",
    "id": "dd53c142f6d7bf42"
-  },
-  {
-   "title": "Trend Micro Announces Final Terms for 3,950 Stock Acquisition Rights",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNk1nSzZnNUxHOFAtREtOYzQ4M1lhQXVmNnF2OTRYRmE3aWZkaTVtSElneWw5YmRJQkFvUlRkYmtNZUU1eno1TzU4M3VCQk8xcTJTMFZzT2tBR2ppekJ1Ulp6NzB5TEpwbEMwZHcxQTRYZ3F1a3Z5bHQ4QWtfbkxJMU50YlNsMHJCRFNwbGpOaWN3SDRCekJiQm1iWGFvTHhEWFExRTJsT21ISTBLamdiQjVpWDVwOGNFUzUzNmlCdTNqdk04YzNJUS1UbGtYYWtFcldZTDZEWGFpeHh6SXFCR0Q1aw?oc=5",
-   "source": "Google News: TrendAI",
-   "kind": "news",
-   "published": "2026-12-19T15:04:42+00:00",
-   "summary": "Trend Micro Announces Final Terms for 3,950 Stock Acquisition Rights The Globe and Mail",
-   "region": "",
-   "vendors": [
-    "trendai"
-   ],
-   "title_vendors": [
-    "trendai"
-   ],
-   "cves": [],
-   "tags": [
-    "deal"
-   ],
-   "cvss": null,
-   "own_vendor": "",
-   "first_seen": "2026-12-19T16:58:59.237515+00:00",
-   "id": "a0322438cd35b8b0"
   },
   {
    "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
@@ -7825,6 +8029,25 @@
    "own_vendor": "",
    "first_seen": "2026-12-17T07:14:18.672132+00:00",
    "id": "b83d745e274a024d"
+  },
+  {
+   "title": "Cyberattack Exposes Data of 63126 Illinois Residents",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MZDFEQWRnUkNwUEd2dkpUOTdyRjhfallnZHZTQWtZQTFuY0RnaE9ja0w0UXA1MzFUNENXRXBMczNPODdUZnZpWDRsNXhBREQ0NFJENVF0UlJndW1jcy11SnJPTlBWM0xzeGFqajB4SWprdw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-17T06:30:46+00:00",
+   "summary": "Cyberattack Exposes Data of 63126 Illinois Residents BeritaJejaring.co.id",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T13:40:50.850151+00:00",
+   "id": "82616ed44b59d0a9"
   },
   {
    "title": "The real challenge isn’t the deadline, it’s knowing your exposure",
