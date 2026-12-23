@@ -93,6 +93,21 @@
    "incident": "binance:hack"
   },
   {
+   "level": "critical",
+   "title": "This Altcoin, Listed on Binance Yesterday, Was Hacked! 5 Billion Tokens Printed, Price Dropped Huge!",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWk00UERubHdsVXZnVVpoN290WTN3cElvRUNldXdVZHAzdU1FZGhFT3pvdzVMM0x1TldwaW5aWm95djNnMHdYMG1kalhZVlBnYnB5ckV3a29JWkNGeDFMNWhwckNxa0o2QTdXQWZOZl81SHlGVjV3bXpVSXJ4X0NlV1BPYVo1N2poZGN6X1lxTFpKeDl0eGpJb1c0N1RnWUdGOXpsZ2wzZXFsVERQbkxWTndfbUh6Qm9LN1Y2TGFDTHpFdFRZYXAzUlVXTnRRSFN1R1Vobkt3b1REU0tVYXNzM09Zc3lxLUkzaC10WWFPWjlUd2VNbGc?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-21T21:20:15+00:00",
+   "reason": "Binance: Hacked",
+   "id": "09114406c538fba0",
+   "first_seen": "2026-12-23T05:54:59.046870+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "warning",
    "title": "Binance Recovers $20.51 Million Assets Frozen After October Hack",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOGM1RndRa0VKN21QS1J1RXdONFdZVGwyUVJPY3RYWmRKQmU0a2t3YU00dDRPVXl0SkhBdG5VZlB6S3N6VGh0WGJrRmJIdHVSMnNNaE9KMkRDbjNBTnR6U29lRTBTSVNGTmIzYjc5VkhtbWYyZzZGZGkycE9hcFZISFVHVlY3VVJGVGJ3VXdVZ3lSVlFj?oc=5",
