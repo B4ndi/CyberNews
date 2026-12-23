@@ -1,6 +1,288 @@
 {
  "items": [
   {
+   "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T09:58:27+00:00",
+   "summary": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday. Prosecutors say El Mainy collected more than $6.9 million in ransoms and did not always destroy the stolen data after victims paid. Victims paid to have their … More → The post Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "2deba116ac0e37fd"
+  },
+  {
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-23T09:22:29+00:00",
+   "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "38749b4077a4542e"
+  },
+  {
+   "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T09:18:19+00:00",
+   "summary": "Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials. Companies use the platform to run help desks and handle support tickets, and they connect it to their email, login systems and business applications. The database stored credentials for those connections. Hundreds of customers have reported attempts to exploit them, Ivanti said in its security advisory. “This … More → The post AI-driven attack forces Ivanti to shut down its cloud ITSM platform appeared first…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "56b179f4e26ec60e"
+  },
+  {
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-23T09:15:10+00:00",
+   "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "00e330a8dc9f0b0e"
+  },
+  {
+   "title": "Google DeepMind adds security checks between AI agents and their actions",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T09:06:57+00:00",
+   "summary": "Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauthorized operations. An initial rollout is underway in Antigravity’s Auto mode and for code execution in the Gemini app. “The key advance behind our security oversight agent is to invoke AI selectively,” Pushmeet Kohli, Chief Scientist, Google … More → The post Google DeepMind adds security checks between AI agents and…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "4665d610569da83d"
+  },
+  {
+   "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+   "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-23T08:35:56+00:00",
+   "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: Can researchers actually disprove the hypotheses? The article How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "23a17f09ac8edde1"
+  },
+  {
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-23T08:30:49+00:00",
+   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "crypto"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "3645aa37409d9f14"
+  },
+  {
+   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-23T08:21:46+00:00",
+   "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "e5428efaa32ff5ab"
+  },
+  {
+   "title": "Defending against agentic attacks without replacing your security stack",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T08:08:56+00:00",
+   "summary": "As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional security operations can respond. Agentic attackers can reason, adjust their strategies, and exploit weaknesses autonomously, putting pressure on detection systems and incident response processes built around human-speed decisions. For Ron Peled, Co-Founder and COO of Sola Security, organizations do not necessarily need to replace their existing security … More → The post Defending against agentic…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "d40165a8ddd60a3c"
+  },
+  {
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-23T08:06:55+00:00",
+   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "d99de70972303389"
+  },
+  {
+   "title": "Someone pasted confidential data into a chatbot? Here’s what to ask first",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T07:00:10+00:00",
+   "summary": "In this interview with Help Net Security, Chris Newton-Smith, CEO of IO, explains how security teams can deal with unapproved AI tools at work. He says companies should start with their own records when tracing what data an AI connection touched, since vendors often share little. Newton-Smith sets out the questions to ask an employee who pasted confidential material into a chatbot, and the words to avoid. He also covers controls that reduce unapproved use … More → The post Someone pasted confidential data into a chatbot? Here’s what to ask first appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "b0bb7cf042ecf869"
+  },
+  {
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-23T06:47:22+00:00",
+   "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "8e0376cbfef9a8d0"
+  },
+  {
+   "title": "GHOSTS: Free user simulation framework for cyber training and exercise",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T06:30:17+00:00",
+   "summary": "GHOSTS (General Human-Oriented Synthetic Teammates and Systems) is a free, open-source framework that fills a computer network with simulated people. Carnegie Mellon University’s Software Engineering Institute built it for cyber training, exercises, and research. Its fake users work in Office applications, browse the web, and connect to remote machines, much like staff in a real office. A cyber range is a closed network where security staff practice against attacks. Without employees on it, the range … More → The post GHOSTS: Free user simulation framework for cyber training and exercise…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "b11aed234687a6e2"
+  },
+  {
+   "title": "A 90-day plan for securing enterprise AI",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T06:00:30+00:00",
+   "summary": "In this Help Net Security video, Ben Pietrabella, President of AI-Z Group, talks about securing enterprise AI already in use. Employees use chat assistants, developers use coding assistants, and teams connect agents to company systems, often before anyone asks security. Pietrabella covers four parts of the attack surface: shadow AI, data leakage, prompt injection, and AI agents. He explains why blocking public tools moves usage to personal accounts, why a zero data retention promise does … More → The post A 90-day plan for securing enterprise AI appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "27a15028cc56d00a"
+  },
+  {
+   "title": "TrendAI has a vision for the cyberthreat landscape",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmRWNjl2aU5BWm1EdjZ4MGY5QkpVYlNhaVlqNl9YODk0RGN3VGgzbGJBRW5jc0JRQzhJeF9XTUFYTUFVVFNmS2xqRmI1WlhTZ01qT2s4akRQc3d6eG9wNURRMTZnV2ZhUHI2MUxsUnl2WDRid0ZocXZHRHF0Q2VxWDFRajlVcEhPSXRwR3MwMlRqUQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-23T06:00:14+00:00",
+   "summary": "TrendAI has a vision for the cyberthreat landscape TahawulTech.com",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "d297e5df6533257d"
+  },
+  {
    "title": "Blame for AI agent misbehavior falls on vendors and staff almost equally",
    "url": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
    "source": "Help Net Security",
@@ -425,7 +707,7 @@
    "source": "The Hacker News",
    "kind": "news",
    "published": "2026-12-22T14:53:38+00:00",
-   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
    "region": "",
    "vendors": [],
    "title_vendors": [],
@@ -570,6 +852,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-22T17:00:30.444749+00:00",
    "id": "a3846e2543d71828"
+  },
+  {
+   "title": "EDR Software Compared: 5 Vendors, $3 to $184.99",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15RXlXY3Yxc0liaTBLU1p3S1RiTUtQMEl3UUZ3Z2ZmdVNPMEs2LWlabDJxMWRWeDVqOVJ6V3RtOHF1VEQ3MGp6WU9jYldpb2RDX0ZTZ05sX1NIS0dKTXJ3Z3lLNDhyWFBlSjhyQUpXay12aTBxSGRMaWtrSGQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-22T13:48:25+00:00",
+   "summary": "EDR Software Compared: 5 Vendors, $3 to $184.99 shattered.io",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "5a2148c8e7afcb92"
   },
   {
    "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
@@ -795,6 +1094,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-22T17:00:30.444749+00:00",
    "id": "a554cbd392577b7f"
+  },
+  {
+   "title": "Jacky Polak succeeds Dave Maasland at ESET Nederland",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQakdXZTA3X003cG9vcnZkclB5UlVOY2YyVVBSUldLb0FqR3BVWFNiUkVMV2gwOG9IbVVaWEJSZFpDU1A2cUJ1Q1NnSjhXaE9CZDBhRDRXaGc3SnRkVl9uc1Jpa2IwRjYxVHliYzRDZEszT1NDd2c1OFYtbGpBQzZjV2FNblNzbkxydXV1clZ6NW9zQQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-22T12:01:55+00:00",
+   "summary": "Jacky Polak succeeds Dave Maasland at ESET Nederland mspbusiness.com",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "439e127b46b55c25"
   },
   {
    "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
@@ -7760,6 +8076,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-17T00:55:10.824996+00:00",
    "id": "17fd60b7394b3195"
+  },
+  {
+   "title": "Autonomous AI attack tools accelerate enterprise and government security breaches",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWTBQaDhsVE5LZVh5a2huQXhpNEJFT24zMTBWX1pLM1lmVkpYVGQ5bi1FY0x2SDZFZVRScU05cnludGUzQVVmVDAxanl5LU91TUU4ZjFYM1FIQVBtTFJfaUFxQTJoUVF3R3FLMkhsamRMZkdPdmtXN2pmVUJ4V2dyZk1OQmRZcG1uZzhFWWdRN3RsVEF2Yy1GNFU5UG5fcGxRTkhjSmp0amR1T243eUhwMDhjb0RVV3ZLNWVZWXZsM1l3QWV5VUZaajJkOW9XNU5YX3psMzg4dDI5QWF2blhabjN3RUdhaDdaRVlydnVjdHJvYV90LVd5SXlyZXJRcmZUbWF0UlJR0gHPAUFVX3lxTFBRZE9RZDZvWUFKaW9YckJzQzJQTmhKRW5WX1lfQ0FrN1VRNnNGb3BrZGdZYWVHbzFMQ09sV2luS1pROHd5VUdUTFN1a1Bmd0hDanZlZFBhYVZoNXp6V1EzZ2xjZk1mOGszaXNiVFgzN2lXSFZNXzVBcjFCUlBBRGZWZ25ScXBWTUdlZUIwb0Iwd0pVdVpwWXltdUFWNmhyVlBGSmpOOUtxajY0RTM0Rzd3YW1UeHZzU3hKZGZFb2dqQkgtOGZaLUdHQkRGZU5Uaw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-17T00:11:25+00:00",
+   "summary": "Autonomous AI attack tools accelerate enterprise and government security breaches TechGig",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T10:31:40.444365+00:00",
+   "id": "aed211b26f8cb85f"
   },
   {
    "title": "Trend Micro hit by NemesIIS attacks affecting Japanese resource server",
