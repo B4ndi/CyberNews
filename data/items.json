@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "title": "Blame for AI agent misbehavior falls on vendors and staff almost equally",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T05:30:12+00:00",
+   "summary": "More than half of organizations running AI agents dealt with a confirmed or suspected security or privacy incident involving one of them in the past year, and only about a quarter of those went on to hold a named person formally responsible, according to a Gravitee survey. The company polled 900 technology leaders at organizations with 250 or more employees in the UK and US. Source: Gravitee Blame goes elsewhere After an incident, organizations held … More → The post Blame for AI agent misbehavior falls on vendors and staff almost equally appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T05:55:23.111329+00:00",
+   "id": "9bbc0a38a181cd02"
+  },
+  {
+   "title": "They had backups, but 54% got only part of their data back",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-23T05:00:01+00:00",
+   "summary": "Backups let down 60% of the U.S. organizations Apricorn surveyed this year. When they went to restore their data, some or all of it didn’t come back. Last year, that figure was 21%. Apricorn, which sells encrypted external drives, questioned 400 IT security decision makers across the U.S. and UK. Among the Americans, 41% had recovered everything, down from 73% in 2025. Another 54% got only some of their data back, and 6% came up … More → The post They had backups, but 54% got only part of their data back appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "eu"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T05:55:23.111329+00:00",
+   "id": "743a3d8eeba3e41d"
+  },
+  {
    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
    "source": "BleepingComputer",
@@ -57,6 +96,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-22T22:13:40.313174+00:00",
    "id": "084bd074643d6dae"
+  },
+  {
+   "title": "Beyond Artex: AI attack tools are fast, but not always stealthy",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVlQNkRteFBlNGNobnFyUGM5Smp1NWZRc0lXa1kyOXVJRU9rRHYtQVhsODU2UHRKLWJUNHdMdVctUllxUmJ0NE5kNEN2OG5tTVJmTXFrcDI5Y19UX3JXTVhWZUFWdFM5TEVVbzMtYkl2QzZ4OEZFV0EtSmlxODMxZU9Eci1zaW9aN2poNFJrQ3pibW5XMGd5T3F0MHlfZF9yRkt3?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-22T21:20:43+00:00",
+   "summary": "Beyond Artex: AI attack tools are fast, but not always stealthy TechTarget",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T05:55:23.111329+00:00",
+   "id": "c141cedc4030b7cc"
   },
   {
    "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
@@ -2547,6 +2603,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-21T15:03:44.844981+00:00",
    "id": "87a8c49ee22c5219"
+  },
+  {
+   "title": "AI Chatbots Are Directing Shoppers to Fake Online Stores as Researchers Detect Nearly 7,000 Risky Referrals",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdmp5WE5UMk1JT0dGUW1HWG5Gd0ZxSDJEVk0wZFB2V2ZzNVdaY05Zb3kwczNoNjU1OTFIV2w3YzZoV3FUZF9sY1JuSlNadFRhX3hjZ2psRDBCWERTbFdMVjBEMVh5eFBTRUZiU21tWDA5amdIT3BmQ05HYlZUVDc0UmJyaHV5VzQwYkE?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-21T09:35:17+00:00",
+   "summary": "AI Chatbots Are Directing Shoppers to Fake Online Stores as Researchers Detect Nearly 7,000 Risky Referrals www.techtimes.co.uk",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T05:55:23.111329+00:00",
+   "id": "598e657c57410cfe"
   },
   {
    "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
@@ -7593,6 +7666,23 @@
    "id": "f6ffec9741ff6b78"
   },
   {
+   "title": "Mission Signal | CISA flags two exploited flaws | Dec 16",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uM2c4U2ZaeEYzeGI4UUdOUUQtbGpkTXhLbGh4cHBIVi1PQkZZZEdrc0I4dHM2ajR3RUNiQmpYYmlBajBCbF9aTjRMZGVhYTBZeUlxeGZqakFhQV9lazdISkFuR3NBdWVXN3EzV3RVajFHakhsZ2xickY1WQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-17T03:57:35+00:00",
+   "summary": "Mission Signal | CISA flags two exploited flaws | Dec 16 Buttondown",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T05:55:23.111329+00:00",
+   "id": "414116aa401257ac"
+  },
+  {
    "title": "Trend Micro hit by NemesIIS attacks affecting Japanese resource server",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUkg1b3VEWDFFaU5XbHQ1YzhtZXRDRHpVbGdNcGlYcWhlWm5yWXZGY1p1TXY0UUpCY1pXU0JrWFltWFJOd0VPUXloTEdaeGdIdzVrTFhvbHVxbnNsd1N6bkd5US1pT2VndEhqdWpqdDhZcjdaRVlKS2JqakpFTklIc1YwTGxkWDRPUTZYa3RtQVVjNUxwbFRmSWJnTEhlRzNBLWp3UVZXcUZ1ekNsa3o4VUNJRjVPMXRhRE1R0gHAAUFVX3lxTE1uaEdGd19ZbTE2X0tTNWMyWGxfYkVvYzhHUVdIX2lzb2lRbXBobUdwMUlRejBnLUdqNHNPcHI2cEt2RU5lNExfWEhQOFZsd1ZWcHZaVHpOZ3lpN0F2LWs3UDEyaDVjU0c0QmRRMFVHU1lfeGVLOVVnZFJhcEJnRFhTNkFMUUhKN1VVLW1pbk9LaWg4a3pSeEpPZmV1QnpveWtaODY2azNQandQOUNUc256VzQ4a195UFVuYmg3T0xRNw?oc=5",
    "source": "Google News: TrendAI",
@@ -8369,6 +8459,25 @@
    "id": "6d181fbae6884077"
   },
   {
+   "title": "The Year Ahead: AI Cybersecurity Trends to Watch in 2027",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdkxvblZwMGl3ajg5alFVVWFOVTZ3MHVYUW44UGxRRVJpeUgySXBMbVB5VmNUdjh3cmtBMFQ2MmNPRG1mZEhyUURzZ3RBM0NHcGd6X0x2WkZIMDc0LVFqRUNQT0dfQ1R6VDV3NkNkZXJSSHdkbTdIY3hWUi03WUhNZHdXTGliakdXNWNFaU1obkpVaTQ?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-12-16T16:54:50+00:00",
+   "summary": "The Year Ahead: AI Cybersecurity Trends to Watch in 2027 Darktrace",
+   "region": "",
+   "vendors": [
+    "darktrace"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T05:55:23.111329+00:00",
+   "id": "96de97a6368f0079"
+  },
+  {
    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
    "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
    "source": "BleepingComputer",
@@ -8424,6 +8533,26 @@
    "own_vendor": "",
    "first_seen": "2026-12-16T18:54:56.045165+00:00",
    "id": "0d974d8fbf550481"
+  },
+  {
+   "title": "Gemini Titanium, Google launches its cyber defense model at $6 per million tokens",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWXpIVXJiejZ6cDRrMThzVUx4UncxTndHeGItYzYyM3pvaERGYjBtZGpfdHhpYXVCT290QXpCWXJqLWZwdWR5dTd4YTc1OFA4Rl91UEl4SEZOMHZWZ1BxMWNEcmxhZ2dwS2FUWjRyM3Roc2xRRkVDQ1N2UWRxdDFSbHZuazZUdGY3akd1eWV2OGhySlhOVFZwSVpYUHdfblg5NGVwcDZCMkZFOTFRd1BpbQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-16T16:13:11+00:00",
+   "summary": "Gemini Titanium, Google launches its cyber defense model at $6 per million tokens Meteora Web",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-23T05:55:23.111329+00:00",
+   "id": "16d5211b34b1fd43"
   },
   {
    "title": "Advancing frontier cyber defense with Gemini Titanium",
