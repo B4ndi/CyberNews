@@ -18,6 +18,23 @@
    "id": "59c0cccf8051e534"
   },
   {
+   "title": "IT Industry News & Trends",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OU05oMUs4bVJHend0dFMxTzhjdFNFYmh0engzX0JTczlVUUZEUXZuNTZONkhpanJ5LVR1c3pWanJoZGJRb3hEeDh4RXBNR05uYnVyUU1rU3ZEZUNoTUNn?oc=5",
+   "source": "Google News: Darktrace",
+   "kind": "news",
+   "published": "2026-12-23T21:25:55+00:00",
+   "summary": "IT Industry News & Trends IT Brew",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T00:18:10.442325+00:00",
+   "id": "76a689ba62d7773e"
+  },
+  {
    "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
    "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
    "source": "The Record",
@@ -4783,6 +4800,23 @@
    "id": "a66c2eff5397066d"
   },
   {
+   "title": "Coinbase Ends Au10tix Partnership as Guernsey Reports More Breaches",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CcXJQSkNzaHc3R3A2VldQVlRjRWxDZDMwSWdmdUs5dGR2WU9BSDNNTzFhaUF3aEl3SUxtUVgyUEppY1B2LXlWWS1yTnluMkp1Mks0Z1ZsaklIckxkNWxxUEJWaldkOXQ2MjVuZXc3Z2t5dV9K?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-19T07:32:45+00:00",
+   "summary": "Coinbase Ends Au10tix Partnership as Guernsey Reports More Breaches BeritaJejaring.co.id",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T00:18:10.442325+00:00",
+   "id": "22ca3af2d697184a"
+  },
+  {
    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
    "source": "The Hacker News",
@@ -7251,6 +7285,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-17T16:45:00.931699+00:00",
    "id": "9620e9e43540e5d5"
+  },
+  {
+   "title": "AI-driven cyberattacks shrink response time from weeks to hours",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPemNyWlkxNFlFSl92NlZTcFNPQm1YZU1RaDZqVVNBdmlwLWlhNE1BMHlMOWk4M0FOYks5VVRlVEdZdy1rQ2hWLVMyeXU3d0VlRm56eXF2SE52cVVRNmx2N3JQaUNhRi1DRjFWd3FCS1lPNVFfZEFhWnZSV0VWc0ltaGVYTEN0c1pyNlhqTDZmcUY3UlN1YmwtcFY5aE5MZlg1SUtV0gGrAUFVX3lxTE5MRnFwcEtkemhkWlViM2R2MDhqemFBWmEwa0tONmk1MFdfbVRlaExJYW84bU1nREVHMi1PSF84WlRGMzZoajJ3ZEMxbTM1M3pWYjlPb21DUUNSalRIcm1SMk80MVhSTksxajItWXIwc1A4ZzBNQlRieEJUS25LM1pEdFlUZlRjUE9KOFowUk1lck9RUWtDMGtaWWhpR200MGRidGxnbXk2cG5fWQ?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-17T15:22:58+00:00",
+   "summary": "AI-driven cyberattacks shrink response time from weeks to hours Khaleej Times",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T00:18:10.442325+00:00",
+   "id": "55f3a97ca089168b"
   },
   {
    "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
