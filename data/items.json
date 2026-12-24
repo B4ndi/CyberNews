@@ -18,6 +18,25 @@
    "id": "59c0cccf8051e534"
   },
   {
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-24T20:35:45+00:00",
+   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T23:38:10.413378+00:00",
+   "id": "ffab61f442dd4d1c"
+  },
+  {
    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
    "source": "The Hacker News",
