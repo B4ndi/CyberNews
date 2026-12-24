@@ -2,6 +2,36 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "The $6.3 Billion Binance Hack and Three Major Shifts That Defined Crypto in 2026",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR2pWM3JpbWxZbGdyTWE4ZXBlSmp6QTdBak5fMDRPRWpJc216ZURadWVWaU40ZnJUdkM4TzAyczVULXp1UXpyazRzOFFCYzZPbzlKU2lobmxyenVIOUtENmNlbkgyZlppQWxMdlhBUmxjdFJSTVJ1ZVo0d09PZ2FZbjZYM2FObUx6WUIxV1VKZ09zZXEtRkFncjA3VXdYVUhuQUVRV1ZMM090NHlIaWI5TnAtSmM1b2VPR0hzbA?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-24T18:22:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "02f5dbab04c2ddf2",
+   "first_seen": "2026-12-24T19:57:36.651071+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Wallet issues warning over Butter Network hack",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdk5TRFpid0FueUxsd21mX3J5cy1kNGo3cXBTaHlmeENCR2NUSVc1aGVZN0NpaXRoS1BZZ1VhMk9kSmE0MnhiOTJnaVJ0WGsta1VxLWlqUDFBZEtFZVVqemFUckVyT1Q2aWpYOE00UEpxMUhtNWFPMkJtUEFfMlhnN2hJZXRkdnZvbjR2ZF9ZYlhVSjJhTk1ldjJoSlhMYjIt?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-24T16:01:00+00:00",
+   "reason": "Binance: hack",
+   "id": "1b021a8c5ad2a596",
+   "first_seen": "2026-12-24T19:57:36.651071+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "Aave Caps Borrowing Bursts at $15 Million per Asset After Binance Hackers’ Rapid Draw",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFFrSUJYMzVpanZaOTAyaDFiQ1hMVy1TaFNJY1hWZ3dzN0xobWdjUlpVRWdrZU9Yck83dmhMWFVqVzZnSTBKYk5NVXVyTGlYMkxMb0FLSEtQb05jSUM1MDJJSV9ONERLeDFDQWkyM0tWZWdRbzc3T3BRXzBoRU9TNHE3Z3JZbmFqSDdPR3hsUWRuVjZmM2dPV2NUTldXTzFnQ3pQcno2UEFZa2lSSjl4YXZ3?oc=5",
    "source": "Google News: Binance risk",
