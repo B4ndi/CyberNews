@@ -18,6 +18,101 @@
    "id": "59c0cccf8051e534"
   },
   {
+   "title": "ARTEX Has Called In Your Access Debt",
+   "url": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
+   "source": "CrowdStrike Blog",
+   "kind": "research",
+   "published": "2026-12-24T06:12:02.127372+00:00",
+   "summary": "",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "crowdstrike",
+   "first_seen": "2026-12-24T06:12:02.127372+00:00",
+   "id": "19e1d2c0c17a5528"
+  },
+  {
+   "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+   "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-24T06:00:09+00:00",
+   "summary": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infrastructure between September 2025 and August 2026. From fixed instructions to AI-driven actions PromptSpy, an Android malware family previously documented by ESET researchers, uses generative AI to determine how to interact with an infected device. … More → The post Cybercriminals find new ways to…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T06:12:02.127372+00:00",
+   "id": "e4429cae45306dab"
+  },
+  {
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-24T05:48:28+00:00",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-156441"
+   ],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T06:12:02.127372+00:00",
+   "id": "c3b19866b4e38964"
+  },
+  {
+   "title": "Healthcare has the worst record on identity recovery testing",
+   "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-24T05:30:29+00:00",
+   "summary": "Non-human identities are the most difficult part of identity infrastructure to monitor or secure for 65% of organizations, up from 51% a year ago, according to Quest’s The State of ITDR 2027 report. Service accounts complicate identity management Service accounts, application identities, API keys and AI agents fall under the category of non-human identities. These accounts and credentials allow applications and automated processes to access services, exchange information and perform tasks across corporate networks. Around … More → The post Healthcare has the worst record on identity recovery…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T06:12:02.127372+00:00",
+   "id": "efe381eb72338ba6"
+  },
+  {
+   "title": "Mobile phishing on employee devices is up 380%",
+   "url": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
+   "source": "Help Net Security",
+   "kind": "news",
+   "published": "2026-12-24T05:00:27+00:00",
+   "summary": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company’s 2026 Global Mobile Threat Report puts the rise in phishing events detected on employee devices at 380% since January 2025, and the number of devices on which employees clicked malicious links grew 110% in … More → The post Mobile phishing on employee devices is up 380% appeared first on Help Net Security .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T06:12:02.127372+00:00",
+   "id": "59fa7eedcad974c1"
+  },
+  {
    "title": "Securing agentic enterprises through proactive cyber defence",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQREVLWEE3Z0lvQVppLVdxUEZkVGtJaDhSaDdNY2ZYN09uNVZlaDRNaWZiSTNDMzdEXzBEalBfZkh2dlVXamhKaEpadnVVR2VqQjVqS2hLU3Jxd0RwOGU2VlNfVGc5ZHBic1VHOFYyUkJlclQzbURGeGVZME9GbGhXcW83V0dyNlUzVkJTaFU0WklFekVnSUFlUTNaZ2ZRSFdpMHc?oc=5",
    "source": "Google News: TrendAI",
