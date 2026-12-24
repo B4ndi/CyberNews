@@ -18,6 +18,25 @@
    "id": "59c0cccf8051e534"
   },
   {
+   "title": "Securing agentic enterprises through proactive cyber defence",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQREVLWEE3Z0lvQVppLVdxUEZkVGtJaDhSaDdNY2ZYN09uNVZlaDRNaWZiSTNDMzdEXzBEalBfZkh2dlVXamhKaEpadnVVR2VqQjVqS2hLU3Jxd0RwOGU2VlNfVGc5ZHBic1VHOFYyUkJlclQzbURGeGVZME9GbGhXcW83V0dyNlUzVkJTaFU0WklFekVnSUFlUTNaZ2ZRSFdpMHc?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-24T00:39:48+00:00",
+   "summary": "Securing agentic enterprises through proactive cyber defence TahawulTech.com",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T03:30:39.775985+00:00",
+   "id": "207d4025336cf4ef"
+  },
+  {
    "title": "IT Industry News & Trends",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OU05oMUs4bVJHend0dFMxTzhjdFNFYmh0engzX0JTczlVUUZEUXZuNTZONkhpanJ5LVR1c3pWanJoZGJRb3hEeDh4RXBNR05uYnVyUU1rU3ZEZUNoTUNn?oc=5",
    "source": "Google News: Darktrace",
@@ -1152,6 +1171,26 @@
    "own_vendor": "",
    "first_seen": "2026-12-23T17:59:54.880131+00:00",
    "id": "47c8b3394061b9a3"
+  },
+  {
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "source": "OpenAI News",
+   "kind": "ai",
+   "published": "2026-12-23T00:00:00+00:00",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T03:30:39.775985+00:00",
+   "id": "11af01232ac10b2f"
   },
   {
    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
@@ -2836,6 +2875,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-21T22:36:41.630461+00:00",
    "id": "4280acacd89b4f79"
+  },
+  {
+   "title": "Best Antivirus 2026: A Tight Race, but Two Providers Lead the Pack",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DcWtiRExNaGVlNjdDbmE5T2V6Q09yaE1QRXdTeDF5T0NGQVdDelR4ZEMyU3FmaTZWQVJLN0dENEVpcmxXUU5tVUZCcXRYUXlnYnV6a0tLcU5FdFpqN19JXy1FMXZZRTNZUU8xbER1c1Q?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-21T20:11:00+00:00",
+   "summary": "Best Antivirus 2026: A Tight Race, but Two Providers Lead the Pack CNET",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T03:30:39.775985+00:00",
+   "id": "793a016e4c9f7ac2"
   },
   {
    "title": "Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic's Claude Opus 5.6",
@@ -4524,29 +4580,6 @@
    "id": "f595eb2636fcbbf5"
   },
   {
-   "title": "Trend Micro Announces Final Terms for 3,950 Stock Acquisition Rights",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNk1nSzZnNUxHOFAtREtOYzQ4M1lhQXVmNnF2OTRYRmE3aWZkaTVtSElneWw5YmRJQkFvUlRkYmtNZUU1eno1TzU4M3VCQk8xcTJTMFZzT2tBR2ppekJ1Ulp6NzB5TEpwbEMwZHcxQTRYZ3F1a3Z5bHQ4QWtfbkxJMU50YlNsMHJCRFNwbGpOaWN3SDRCekJiQm1iWGFvTHhEWFExRTJsT21ISTBLamdiQjVpWDVwOGNFUzUzNmlCdTNqdk04YzNJUS1UbGtYYWtFcldZTDZEWGFpeHh6SXFCR0Q1aw?oc=5",
-   "source": "Google News: TrendAI",
-   "kind": "news",
-   "published": "2026-12-19T15:20:25+00:00",
-   "summary": "Trend Micro Announces Final Terms for 3,950 Stock Acquisition Rights The Globe and Mail",
-   "region": "",
-   "vendors": [
-    "trendai"
-   ],
-   "title_vendors": [
-    "trendai"
-   ],
-   "cves": [],
-   "tags": [
-    "deal"
-   ],
-   "cvss": null,
-   "own_vendor": "",
-   "first_seen": "2026-12-19T16:58:59.237515+00:00",
-   "id": "a0322438cd35b8b0"
-  },
-  {
    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
    "source": "BleepingComputer",
@@ -4564,6 +4597,29 @@
    "own_vendor": "",
    "first_seen": "2026-12-19T16:58:59.237515+00:00",
    "id": "dd53c142f6d7bf42"
+  },
+  {
+   "title": "Trend Micro Announces Final Terms for 3,950 Stock Acquisition Rights",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNk1nSzZnNUxHOFAtREtOYzQ4M1lhQXVmNnF2OTRYRmE3aWZkaTVtSElneWw5YmRJQkFvUlRkYmtNZUU1eno1TzU4M3VCQk8xcTJTMFZzT2tBR2ppekJ1Ulp6NzB5TEpwbEMwZHcxQTRYZ3F1a3Z5bHQ4QWtfbkxJMU50YlNsMHJCRFNwbGpOaWN3SDRCekJiQm1iWGFvTHhEWFExRTJsT21ISTBLamdiQjVpWDVwOGNFUzUzNmlCdTNqdk04YzNJUS1UbGtYYWtFcldZTDZEWGFpeHh6SXFCR0Q1aw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-19T15:04:42+00:00",
+   "summary": "Trend Micro Announces Final Terms for 3,950 Stock Acquisition Rights The Globe and Mail",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "deal"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T16:58:59.237515+00:00",
+   "id": "a0322438cd35b8b0"
   },
   {
    "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
