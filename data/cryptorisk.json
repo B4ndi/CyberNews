@@ -32,6 +32,21 @@
   },
   {
    "level": "critical",
+   "title": "The job interview that led to Binance's $6.3 billion crypto heist",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObWtvdENBUUY2WlBPd2VYYVhxRzlqcmJXMUh3aDZId0s4SFNjV2l2bUNzUFN1dnlWSWoyLThWWDU5VGJIdEVFaHdLVXVabV9xeVBTT2dadEZWQjZ2TUtLa3NKOERGcWJ2R255endMdzV5RWxDUkhORlhjR0R6Ti1IUjAxNXZacUhERXpzeXhacDNwQ3E3Y2NIMGZfVGl4TERSbFcw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-23T13:17:29+00:00",
+   "reason": "Binance: heist",
+   "id": "70cf7041f5f64650",
+   "first_seen": "2026-12-24T06:11:37.723786+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "Gala Price Prediction: Oversold, but Binance futures still show fragile positioning after a $5.8 million bridge exploit",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQWlwSWZZUk9KUlRIazRnTC1scFd4Z0FndFNZZUdnOTBobjl3MUJfSzFHbDNhZWphX21tdUxCN1hmQ19pTlo5dUV5V1U4YmVmcnlzb2NzWnlRcnluZVQtdHZmVXBDTXZhQnhzUVhHekRqbl9BRHJxUkdGLWkxMk5qSy1KMzB3eFJPSEhGWjJuMmxjMXRMR3BwZEMyS3dEdXRZ?oc=5",
    "source": "Google News: Binance risk",
