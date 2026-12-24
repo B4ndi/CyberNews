@@ -18,6 +18,153 @@
    "id": "59c0cccf8051e534"
   },
   {
+   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-24T16:02:30+00:00",
+   "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T19:00:11.366921+00:00",
+   "id": "c56c5ab286a00876"
+  },
+  {
+   "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+   "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-24T15:01:33+00:00",
+   "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code's creator Boris Cherny changed the way he works with his own tool appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T19:00:11.366921+00:00",
+   "id": "c2359775136eac98"
+  },
+  {
+   "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+   "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-24T15:00:00+00:00",
+   "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T19:00:11.366921+00:00",
+   "id": "ebb75d44fa760a2f"
+  },
+  {
+   "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+   "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-24T14:30:00+00:00",
+   "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T19:00:11.366921+00:00",
+   "id": "fa02de0bf3ed1d57"
+  },
+  {
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-24T14:09:37+00:00",
+   "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T19:00:11.366921+00:00",
+   "id": "36b882b9de62b4d6"
+  },
+  {
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-24T14:06:20+00:00",
+   "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T19:00:11.366921+00:00",
+   "id": "85146fb91c0115b9"
+  },
+  {
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-24T14:00:43+00:00",
+   "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T19:00:11.366921+00:00",
+   "id": "0bdc250ceaea2aed"
+  },
+  {
+   "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+   "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-24T14:00:33+00:00",
+   "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T19:00:11.366921+00:00",
+   "id": "bd6b6eeac87266d8"
+  },
+  {
    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
    "source": "BleepingComputer",
@@ -35,6 +182,27 @@
    "own_vendor": "",
    "first_seen": "2026-12-24T13:46:29.099522+00:00",
    "id": "a6c398fd22381bf2"
+  },
+  {
+   "title": "Ransomware as a Business Model: Inside the Cybercrime Economy",
+   "url": "https://blog.checkpoint.com/security/ransomware-as-a-business-model-inside-the-cybercrime-economy/",
+   "source": "Check Point Blog",
+   "kind": "research",
+   "published": "2026-12-24T13:00:51+00:00",
+   "summary": "A ransomware demand carries a name, a deadline, and a price. It rarely reveals everyone expecting to profit from the intrusion. The group demanding payment may have supplied the software and extortion infrastructure. Another participant may have compromised the network, while someone else sold the access that made the attack possible. Each can earn money without managing the entire operation. This division of labor helps ransomware businesses scale. It also explains why preventing an attack requires attention well before encryption begins. The business depends on turning access into…",
+   "region": "",
+   "vendors": [
+    "checkpoint"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "checkpoint",
+   "first_seen": "2026-12-24T19:00:11.366921+00:00",
+   "id": "548331d97e776161"
   },
   {
    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
@@ -495,6 +663,29 @@
    "id": "207d4025336cf4ef"
   },
   {
+   "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+   "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-23T22:51:14+00:00",
+   "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+   "region": "",
+   "vendors": [
+    "f5"
+   ],
+   "title_vendors": [
+    "f5"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T19:00:11.366921+00:00",
+   "id": "330d95eb94a7d084"
+  },
+  {
    "title": "Windows 11 Adds WESP to Move Security Features Outside the Kernel, Following the CrowdStrike Outage That Hit 8.5 Million Devices",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55WmtxdzFrR3E0Z1BIdDhORFF3NTJSNUFQaW1URFNZLU1HSzFLR3NtUFB6cE9TWHNZZDEwTUp5a3M4WlJCRUtNMURuSWdpa0pOanYwX2gxYUh1V1NPa0k5aHI4ZDdvNVBBOUVmQ3VB?oc=5",
    "source": "Google News: TrendAI",
@@ -663,6 +854,23 @@
    "own_vendor": "",
    "first_seen": "2026-12-23T23:18:02.061978+00:00",
    "id": "81ab2af2103da570"
+  },
+  {
+   "title": "Healthcare Gets New AI-Focused Playbooks",
+   "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+   "source": "Dark Reading",
+   "kind": "news",
+   "published": "2026-12-23T18:49:38+00:00",
+   "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T19:00:11.366921+00:00",
+   "id": "b2ee2c5edb0a4f82"
   },
   {
    "title": "W3C resets all account passwords after hackers breach its systems",
