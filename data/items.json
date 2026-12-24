@@ -18,6 +18,99 @@
    "id": "59c0cccf8051e534"
   },
   {
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-24T13:02:50+00:00",
+   "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T13:46:29.099522+00:00",
+   "id": "a6c398fd22381bf2"
+  },
+  {
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-24T12:34:14+00:00",
+   "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T13:46:29.099522+00:00",
+   "id": "b43b7dbabbc0b224"
+  },
+  {
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-24T12:25:47+00:00",
+   "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T13:46:29.099522+00:00",
+   "id": "d701f336a61ad901"
+  },
+  {
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-24T12:19:04+00:00",
+   "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach",
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T13:46:29.099522+00:00",
+   "id": "4586c4d4f4e2d9c7"
+  },
+  {
+   "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+   "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-24T11:46:27+00:00",
+   "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The article Gemini Helium for cyber is Google's latest AI model for cyber defense appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T13:46:29.099522+00:00",
+   "id": "3b815b00820d06cc"
+  },
+  {
    "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
    "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
    "source": "The Decoder",
@@ -112,6 +205,46 @@
    "id": "bc93a35380d49834"
   },
   {
+   "title": "TrendAI outlines UAE priorities, showcases sovereign cloud and AI security at GITEX 2026",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMk5TZ2tHTGhWMjFMV2dOVWRuXzhyU0xpN2pxejhtN0sxSkNreHZ6Q1FmX19qaXhCR1dBVVNPM3VtaFV2THRzVEQ5dVpFMmY5dkN3MlNseFl6M3Z0cEtqa3JzQjFyd2NoZnpXWDh1OTFsZjNwYVBnXzN0R2h3SEhwQy1oOGVSb05UX0NGaUJJRnRtTF9vWW5PVkR2YjNUWE9UTFNwU3l5OWdBXzVYUi1TMWpuYWdpZXFVdmdjWWNURXFPby11Yk0xS0syZks?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-24T09:31:55+00:00",
+   "summary": "TrendAI outlines UAE priorities, showcases sovereign cloud and AI security at GITEX 2026 Gulf Today",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "cfc21d51030f5132"
+  },
+  {
+   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+   "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-24T09:30:00+00:00",
+   "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "f9723d4f526d4075"
+  },
+  {
    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
    "source": "The Hacker News",
@@ -151,29 +284,6 @@
    "own_vendor": "",
    "first_seen": "2026-12-24T11:45:20.071417+00:00",
    "id": "d888781c5acce011"
-  },
-  {
-   "title": "TrendAI outlines UAE priorities, showcases sovereign cloud and AI security at GITEX 2026",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMk5TZ2tHTGhWMjFMV2dOVWRuXzhyU0xpN2pxejhtN0sxSkNreHZ6Q1FmX19qaXhCR1dBVVNPM3VtaFV2THRzVEQ5dVpFMmY5dkN3MlNseFl6M3Z0cEtqa3JzQjFyd2NoZnpXWDh1OTFsZjNwYVBnXzN0R2h3SEhwQy1oOGVSb05UX0NGaUJJRnRtTF9vWW5PVkR2YjNUWE9UTFNwU3l5OWdBXzVYUi1TMWpuYWdpZXFVdmdjWWNURXFPby11Yk0xS0syZks?oc=5",
-   "source": "Google News: TrendAI",
-   "kind": "news",
-   "published": "2026-12-24T09:17:10+00:00",
-   "summary": "TrendAI outlines UAE priorities, showcases sovereign cloud and AI security at GITEX 2026 Gulf Today",
-   "region": "",
-   "vendors": [
-    "trendai"
-   ],
-   "title_vendors": [
-    "trendai"
-   ],
-   "cves": [],
-   "tags": [
-    "ai_security"
-   ],
-   "cvss": null,
-   "own_vendor": "",
-   "first_seen": "2026-12-24T11:45:20.071417+00:00",
-   "id": "cfc21d51030f5132"
   },
   {
    "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
@@ -383,23 +493,6 @@
    "own_vendor": "",
    "first_seen": "2026-12-24T03:30:39.775985+00:00",
    "id": "207d4025336cf4ef"
-  },
-  {
-   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-   "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-   "source": "The Record",
-   "kind": "news",
-   "published": "2026-12-24T00:00:00+00:00",
-   "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
-   "region": "",
-   "vendors": [],
-   "title_vendors": [],
-   "cves": [],
-   "tags": [],
-   "cvss": null,
-   "own_vendor": "",
-   "first_seen": "2026-12-24T11:45:20.071417+00:00",
-   "id": "f9723d4f526d4075"
   },
   {
    "title": "Windows 11 Adds WESP to Move Security Features Outside the Kernel, Following the CrowdStrike Outage That Hit 8.5 Million Devices",
