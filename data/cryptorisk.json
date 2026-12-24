@@ -2,6 +2,21 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "Aave Caps Borrowing Bursts at $15 Million per Asset After Binance Hackers’ Rapid Draw",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFFrSUJYMzVpanZaOTAyaDFiQ1hMVy1TaFNJY1hWZ3dzN0xobWdjUlpVRWdrZU9Yck83dmhMWFVqVzZnSTBKYk5NVXVyTGlYMkxMb0FLSEtQb05jSUM1MDJJSV9ONERLeDFDQWkyM0tWZWdRbzc3T3BRXzBoRU9TNHE3Z3JZbmFqSDdPR3hsUWRuVjZmM2dPV2NUTldXTzFnQ3pQcno2UEFZa2lSSjl4YXZ3?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-24T10:00:00+00:00",
+   "reason": "Binance: Hackers",
+   "id": "b2d149ed4bf69eee",
+   "first_seen": "2026-12-24T13:45:48.775880+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "What Would Happen to BNB If Binance Went Bankrupt?",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONE5uVTB4Y2tLX3NHbmczVFIzR2VPd001V0pfaGNlSlpwaDVOSFk3U3MyaDRGamZidThWYUFsTkhVN2VIeFRtT2NHWXoydnJCX2Z2YVB6QzZOLXl3YzNsMWJDWDRydTNkRFRxcjdBRmhpNWc3Z0QzUXY5bE1ncmFIZXlFdw?oc=5",
    "source": "Google News: Binance risk",
@@ -24,6 +39,21 @@
    "reason": "Binance: Down",
    "id": "161b68233ccef20b",
    "first_seen": "2026-12-23T19:56:26.766258+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:outage"
+  },
+  {
+   "level": "warning",
+   "title": "Binance says some P2P functions are down, fix in progress",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56V0VDOWZHQkpFV1ZnRHVvWTgyX0NseVA2WThHeEU5dTA3UFotbmluTHBjQWRwSHBLMW1WOHdNS0tzZjhYTTYyMmpPZllsOVFybnhtSTFORQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-23T15:35:00+00:00",
+   "reason": "Binance: down",
+   "id": "5f7bf32cdbcc3024",
+   "first_seen": "2026-12-24T13:45:48.775880+00:00",
    "sent": false,
    "sources": [
     "Google News: Binance risk"
@@ -59,6 +89,21 @@
     "Google News: Binance risk"
    ],
    "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance Ethereum Inflows Hit Monthly Low as Reserves Rise to 3.89 Million ETH - Hokanews",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBtalJ1ZWlJcEExSUg4aEdvbHRESHpVdm5kbEo3QkxwVlVGczg3Tk51eG9rRlBIX2ZLY09r?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-23T01:05:00+00:00",
+   "reason": "Binance: Reserves",
+   "id": "157cad2756099bcb",
+   "first_seen": "2026-12-24T13:45:48.775880+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:reserves"
   },
   {
    "level": "critical",
