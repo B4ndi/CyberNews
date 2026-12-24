@@ -18,6 +18,259 @@
    "id": "59c0cccf8051e534"
   },
   {
+   "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+   "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-24T11:23:16+00:00",
+   "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that intensified after a recent dispute over an AI-generated proof from OpenAI. The article Anthropic requires Claude grant applicants to waive claims over similar independent research appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "f64d86b78b7555e7"
+  },
+  {
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-24T10:50:25+00:00",
+   "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "d46863fba7acdc6d"
+  },
+  {
+   "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+   "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-24T09:55:58+00:00",
+   "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how smart AI can get relative to humans. The article OpenAI is pushing for a federal agency to oversee the world's most powerful AI appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "7c6f047990724df3"
+  },
+  {
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "source": "BleepingComputer",
+   "kind": "news",
+   "published": "2026-12-24T09:49:51+00:00",
+   "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "880d98c082a89ff7"
+  },
+  {
+   "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+   "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-24T09:45:30+00:00",
+   "summary": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis, and more. The letter calls it \"Leanslop.\" The dispute shows how the race between Anthropic and OpenAI for mathematical breakthroughs is dividing the field. The article Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as…",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "bc93a35380d49834"
+  },
+  {
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-24T09:24:19+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "5d6d007f96a13f71"
+  },
+  {
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-24T09:24:16+00:00",
+   "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [
+    "CVE-2026-107101"
+   ],
+   "tags": [
+    "eu",
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "d888781c5acce011"
+  },
+  {
+   "title": "TrendAI outlines UAE priorities, showcases sovereign cloud and AI security at GITEX 2026",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMk5TZ2tHTGhWMjFMV2dOVWRuXzhyU0xpN2pxejhtN0sxSkNreHZ6Q1FmX19qaXhCR1dBVVNPM3VtaFV2THRzVEQ5dVpFMmY5dkN3MlNseFl6M3Z0cEtqa3JzQjFyd2NoZnpXWDh1OTFsZjNwYVBnXzN0R2h3SEhwQy1oOGVSb05UX0NGaUJJRnRtTF9vWW5PVkR2YjNUWE9UTFNwU3l5OWdBXzVYUi1TMWpuYWdpZXFVdmdjWWNURXFPby11Yk0xS0syZks?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-24T09:17:10+00:00",
+   "summary": "TrendAI outlines UAE priorities, showcases sovereign cloud and AI security at GITEX 2026 Gulf Today",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "cfc21d51030f5132"
+  },
+  {
+   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+   "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-24T08:59:53+00:00",
+   "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_security",
+    "deal"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "96e5a290c4bb9bda"
+  },
+  {
+   "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+   "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+   "source": "The Decoder",
+   "kind": "ai",
+   "published": "2026-12-24T08:50:06+00:00",
+   "summary": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Users can control timing and volume right in the prompt. Songs, singing, and voice cloning are still off-limits. The article ChatGPT and Codex now turn text prompts into layered stereo audio tracks appeared first on The Decoder .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry",
+    "ai_security"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "57130c04831a87df"
+  },
+  {
+   "title": "Japan's Reported Cyberattack Incidents Double to 1,285 in 2026 as AI Abuse Accelerates Attacks",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OOW45SmxoNk95RzE5cHc3WkJNYVFNREQ5dW5NOTFxZlR1MXh1TW9sWkJBYWp2Q2hnbHVFV1VJY19ueUNlTkVQNDhDNDlaMVk3YnhWek84M195U0VUaDh2TC1FV1Uwblc5OWdhUy1ISlQyWWs0MkE?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-24T06:35:00+00:00",
+   "summary": "Japan's Reported Cyberattack Incidents Double to 1,285 in 2026 as AI Abuse Accelerates Attacks BigGo Finance",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "breach"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "7655c702184782e9"
+  },
+  {
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "source": "The Hacker News",
+   "kind": "news",
+   "published": "2026-12-24T06:32:03+00:00",
+   "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "380b317eaf5559ca"
+  },
+  {
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "source": "SecurityWeek",
+   "kind": "news",
+   "published": "2026-12-24T06:29:15+00:00",
+   "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "ai_industry"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "ff47f520d740a750"
+  },
+  {
    "title": "ARTEX Has Called In Your Access Debt",
    "url": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
    "source": "CrowdStrike Blog",
@@ -130,6 +383,46 @@
    "own_vendor": "",
    "first_seen": "2026-12-24T03:30:39.775985+00:00",
    "id": "207d4025336cf4ef"
+  },
+  {
+   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+   "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+   "source": "The Record",
+   "kind": "news",
+   "published": "2026-12-24T00:00:00+00:00",
+   "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
+   "region": "",
+   "vendors": [],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "f9723d4f526d4075"
+  },
+  {
+   "title": "Windows 11 Adds WESP to Move Security Features Outside the Kernel, Following the CrowdStrike Outage That Hit 8.5 Million Devices",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55WmtxdzFrR3E0Z1BIdDhORFF3NTJSNUFQaW1URFNZLU1HSzFLR3NtUFB6cE9TWHNZZDEwTUp5a3M4WlJCRUtNMURuSWdpa0pOanYwX2gxYUh1V1NPa0k5aHI4ZDdvNVBBOUVmQ3VB?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-23T21:51:14+00:00",
+   "summary": "Windows 11 Adds WESP to Move Security Features Outside the Kernel, Following the CrowdStrike Outage That Hit 8.5 Million Devices XenoSpectrum",
+   "region": "",
+   "vendors": [
+    "crowdstrike"
+   ],
+   "title_vendors": [
+    "crowdstrike"
+   ],
+   "cves": [],
+   "tags": [
+    "outage"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-24T11:45:20.071417+00:00",
+   "id": "caa10705c3d2cf40"
   },
   {
    "title": "IT Industry News & Trends",
@@ -4675,6 +4968,29 @@
    "id": "f595eb2636fcbbf5"
   },
   {
+   "title": "Trend Micro Announces Final Terms for 3,950 Stock Acquisition Rights",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNk1nSzZnNUxHOFAtREtOYzQ4M1lhQXVmNnF2OTRYRmE3aWZkaTVtSElneWw5YmRJQkFvUlRkYmtNZUU1eno1TzU4M3VCQk8xcTJTMFZzT2tBR2ppekJ1Ulp6NzB5TEpwbEMwZHcxQTRYZ3F1a3Z5bHQ4QWtfbkxJMU50YlNsMHJCRFNwbGpOaWN3SDRCekJiQm1iWGFvTHhEWFExRTJsT21ISTBLamdiQjVpWDVwOGNFUzUzNmlCdTNqdk04YzNJUS1UbGtYYWtFcldZTDZEWGFpeHh6SXFCR0Q1aw?oc=5",
+   "source": "Google News: TrendAI",
+   "kind": "news",
+   "published": "2026-12-19T15:20:25+00:00",
+   "summary": "Trend Micro Announces Final Terms for 3,950 Stock Acquisition Rights The Globe and Mail",
+   "region": "",
+   "vendors": [
+    "trendai"
+   ],
+   "title_vendors": [
+    "trendai"
+   ],
+   "cves": [],
+   "tags": [
+    "deal"
+   ],
+   "cvss": null,
+   "own_vendor": "",
+   "first_seen": "2026-12-19T16:58:59.237515+00:00",
+   "id": "a0322438cd35b8b0"
+  },
+  {
    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
    "source": "BleepingComputer",
@@ -4692,29 +5008,6 @@
    "own_vendor": "",
    "first_seen": "2026-12-19T16:58:59.237515+00:00",
    "id": "dd53c142f6d7bf42"
-  },
-  {
-   "title": "Trend Micro Announces Final Terms for 3,950 Stock Acquisition Rights",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNk1nSzZnNUxHOFAtREtOYzQ4M1lhQXVmNnF2OTRYRmE3aWZkaTVtSElneWw5YmRJQkFvUlRkYmtNZUU1eno1TzU4M3VCQk8xcTJTMFZzT2tBR2ppekJ1Ulp6NzB5TEpwbEMwZHcxQTRYZ3F1a3Z5bHQ4QWtfbkxJMU50YlNsMHJCRFNwbGpOaWN3SDRCekJiQm1iWGFvTHhEWFExRTJsT21ISTBLamdiQjVpWDVwOGNFUzUzNmlCdTNqdk04YzNJUS1UbGtYYWtFcldZTDZEWGFpeHh6SXFCR0Q1aw?oc=5",
-   "source": "Google News: TrendAI",
-   "kind": "news",
-   "published": "2026-12-19T15:04:42+00:00",
-   "summary": "Trend Micro Announces Final Terms for 3,950 Stock Acquisition Rights The Globe and Mail",
-   "region": "",
-   "vendors": [
-    "trendai"
-   ],
-   "title_vendors": [
-    "trendai"
-   ],
-   "cves": [],
-   "tags": [
-    "deal"
-   ],
-   "cvss": null,
-   "own_vendor": "",
-   "first_seen": "2026-12-19T16:58:59.237515+00:00",
-   "id": "a0322438cd35b8b0"
   },
   {
    "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
