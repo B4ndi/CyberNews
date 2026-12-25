@@ -1,6 +1,81 @@
 {
  "alerts": [
   {
+   "level": "info",
+   "title": "Coinbase $80 million hack claim explained: What the company actually confirmed about its security breach",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTEZ0cGJfY1Bpc2tGT1hxbzN3TmxLUEFUT18zcUIzRkVaQVRfQ3dlYnJwSHRINU1VdDlIVGVfM08tMUJNNHd4ZjVTd1M4bHhQZzRwdmc0QzMxcFhZaXRKUWdZU1JKOVR1cXNkWHJvWmQ1blVwcmFUcjZMT0twLUhEYm53WllEYkhQUFRGZEt5WUc0UEVMakt1WldQQXVDWGVFb0JxNGN1MHJHVFo3RngxcEhfY1JvUG91M2ZtZlRCVEItcWFQTVU4bm01ZTdTbG4yLVZzeDJFalhtODdfYmhfeg?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-25T13:33:00+00:00",
+   "reason": "other exchange: hack",
+   "id": "ad4d8865686d5b68",
+   "first_seen": "2026-12-25T13:38:43.007975+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase Confirms $80M Company Funds Stolen in Platform Exploit",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TY2VyN0lZcDNJcWVhaWM4WWVXcERmbmFqbXRZVEp1RTVaY1NjX2pWdExGWkUwQ0gxdkluRERIb1NfTFFjbURKVE5pT1ItOGFoOWY2OFJHdHBNdThNOE5EZUNaNWMxeHQ1?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-25T13:21:11+00:00",
+   "reason": "other exchange: Exploit",
+   "id": "82bf8a2e91d17adf",
+   "first_seen": "2026-12-25T13:38:43.007975+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "$80 Million Withdrawn From Coinbase Triggers Suspicion of Financial-Institution Hack",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YV29ZUnFKY1dNcXJLYWFfTzJ0WUlXbTlzdUFEczNZSUN6cDJyUUwwakU5dmF0WW5WbEIyNkozNExMdDd5UURIbnFHcWh6N0xLQ2NFVQ?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-25T12:10:19+00:00",
+   "reason": "other exchange: Hack",
+   "id": "c1d98eca3db202f7",
+   "first_seen": "2026-12-25T13:38:43.007975+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance Hack: $4.8M TRX Traced to HitBTC, Investigator Says Exchange Now Works Like a Mixer",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMVRQdlJHTlJBOXdLM3FUOUVEYjZ4bFNDUE1qRElJT18tZkdkUkZqaE8zcGFqWExwYmV2NFI2LWRvN2htU1ZGVzZqbmEtNUZqNFY5ZUFsTUx4NFFkNWlVZTFGTjdOenAyQ3Q1S2tNdkNGMWxySU9nRGFIaE9lcFFtZEdhemJMWFdmdFcxRlJjbjFhdUNTaTlaTHI4RnE0SDBSWGNfMDJyUVZMYUFWQnVXSE1pSW5jV3pBTEpNMURVUElNNGs4Z3c?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-25T08:58:08+00:00",
+   "reason": "Binance: 'Hack' (denial/indirect)",
+   "id": "bb27132952f55aa9",
+   "first_seen": "2026-12-25T13:38:43.007975+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Butter Network Exploit Led to Losses of over $3 Million: Binance Wallet Urged Users to Revoke Old Permissions",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVkxnc2RnSUN6R0RscmtDRFBQd01FRWZGZFh0el9JaGxldzFMYUJzVjVFSzl2MkdHc3hrZDFDZ0JTSGxXVjExU2RDTjNPTk9RZjN3MlRJY091X0lNQWVzREtESk9McUp2ZFluTHFRUm1TTUtjWkFDMFZMeHVFNUFvcjMwNFV1VXBRVVQ0Zks1VVNjeVNoTU1NUEk2VUphbW9iVXdIb0hoVE1oSUI4b01SZHVHU3BtVTAzcHVYdTFDQi1oOGlUZk9CNFQ1ZExTZw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-25T07:40:10+00:00",
+   "reason": "Binance: Exploit",
+   "id": "57eb7896fa5b8242",
+   "first_seen": "2026-12-25T13:38:43.007975+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "warning",
    "title": "CNA938 Rewind - North Korea denies Binance hack allegation: What's the proof pointing to TraderTraitor?",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNS0ZGZTJWWHN3NXZQV2JqYi1mMnBlYndYaWkwb3ZOc2tXSGxFS2UzXzdLTU9FZUhMQ1hlWWF2Nk1BSmxKZEZXVDhnZHg0aUdpYXFpMzZDRFBNVFl3TVUtSVFzS1V1OTctSlgwVFNHZm00dUZyYjZ2c1VvNVpaX28tNWp0QmFEUi05ZjhQY0tKSnktREFrZFR4S09IV3RhaE53UVhuRnpiOE9raldGaWxJcER2cHRjM3A1bEtwUmVULWNKWnBoY29VSmZjMnlIeHo4N3RXcGNTUFNzUm9NRzdEWXp5dGxfNXE0OUYwQml4RFZjV0hucnpYOER0RjZvUUZseUE?oc=5",
@@ -75,6 +150,36 @@
     "Google News: Binance risk"
    ],
    "incident": "binance:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance flags 8 tokens but stops short of cryptocurrency exchange delisting",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nUS1ZU0NsLVBRcm9YSFRGRUhKd1Y3VnluWGVfNU5WYlR0UkJsaXMxQ0F6ZWpFanQybHdDYS1qLTAyZGk3UzNCVjliYVhzZnNSTFM3VFA5MWJoTzdkRzNrTzNvNF9BQ29IZHJSR3NWSmhMeHdLQ0lWSXVSbWQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-24T12:52:49+00:00",
+   "reason": "Binance: delisting",
+   "id": "0a863d3429cdc60d",
+   "first_seen": "2026-12-25T13:38:43.007975+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:outage"
+  },
+  {
+   "level": "warning",
+   "title": "Binance Adds Eight Crypto Assets to Delisting Watch in Fresh Move",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbHozNThYeTRnZUhsT0h5RGpHUlh0Tmt2YkJoTzV3QUZtbS1lQ3J2bkpIQ0pTdFVjWDRFZjc1ejVaZnB3Nlk4ZEFDVDVCdExQZWNqdEFudTFhbzJERWJWU3ItUkVza2RZM0g1ZGdsY3pXTkdkNlFuLWlvc3dTVG9RclI5YUstU0Y1NTc5NFFVU2l2c0NsOVFBSzlPS2hPM2JJR2FWMWJ6R2dtc1JaanNpT09IdzRwLXMxWXlCSGMtejA?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-24T10:35:39+00:00",
+   "reason": "Binance: Delisting",
+   "id": "c93501927710a421",
+   "first_seen": "2026-12-25T13:38:43.007975+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:outage"
   },
   {
    "level": "critical",
