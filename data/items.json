@@ -18,6 +18,27 @@
    "id": "59c0cccf8051e534"
   },
   {
+   "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+   "url": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+   "source": "Tenable Blog",
+   "kind": "research",
+   "published": "2026-12-25T04:49:21+00:00",
+   "summary": "Zero-day vulnerabilities in PaperCut NG/MF are being exploited in targeted attacks on internet-facing servers. Fixes are scheduled for December 28, and PaperCut advises customers to block internet access to these servers until then. Key takeaways PaperCut says it knows of targeted attacks on internet-facing NG/MF servers. It has not published CVE identifiers or technical details. The fixes have not been released yet. Versions 26.0.8 and 25.0.15 are scheduled for Monday, December 28, 2026 at 3 PM PT (23:00 UTC), and PaperCut says it is not feasible to bring the fixes to version 24 and…",
+   "region": "",
+   "vendors": [
+    "tenable"
+   ],
+   "title_vendors": [],
+   "cves": [],
+   "tags": [
+    "severe"
+   ],
+   "cvss": null,
+   "own_vendor": "tenable",
+   "first_seen": "2026-12-25T05:54:15.387133+00:00",
+   "id": "51aeead6824ef498"
+  },
+  {
    "title": "Singapore healthcare data breach impacts 1.1 million people",
    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
    "source": "BleepingComputer",
