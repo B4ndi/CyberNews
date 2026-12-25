@@ -2,6 +2,36 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "Butter Network Exploit Losses Near $3.2 Million as Binance Wallet Blocks Compromised Contract",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUWgwZmMwYXFTc3hfRUViYjd1OFdBeHB6VU91TmZiRGh1c1NvbjNNdXB0Y0cyRElWOHNxWTE4NHVDWUNhck9oQUJPdWZzNG42eGJjNE9kcUdUeC1aV0pzWGt6LVBFb3ZQV3d6NlRjcWdPTHBPRW5OOThuVXJvSzZlY0RRcHpXbTh5WWhqSDkwR2s5cnQ0a3FrZzdvMFNseF9hSk43Sks3UFB5WXd6SVRYbGhSd3BpN2FXalE?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-24T20:46:43+00:00",
+   "reason": "Binance: Exploit",
+   "id": "be4748c880611b04",
+   "first_seen": "2026-12-25T00:11:52.202073+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Wallet flags old token approvals after Butter Network exploit",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kZkhUWURLc3FzeUlIdElFQ3E3SVhzWDNRV2pXT3FTaU1TTm1rM0NzZUFyazFRRk1aSlRGRkZGc3IwRVRGXzN6Zk8tdi1kQmt4UGdrdDVtYjNZVjVua2FnMHhEWjJabFR4aktMbWFpeGFTa19VRmQ0?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-24T20:27:33+00:00",
+   "reason": "Binance: exploit",
+   "id": "4e99db733f2f3b71",
+   "first_seen": "2026-12-25T00:11:52.202073+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "The $6.3 Billion Binance Hack and Three Major Shifts That Defined Crypto in 2026",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR2pWM3JpbWxZbGdyTWE4ZXBlSmp6QTdBak5fMDRPRWpJc216ZURadWVWaU40ZnJUdkM4TzAyczVULXp1UXpyazRzOFFCYzZPbzlKU2lobmxyenVIOUtENmNlbkgyZlppQWxMdlhBUmxjdFJSTVJ1ZVo0d09PZ2FZbjZYM2FObUx6WUIxV1VKZ09zZXEtRkFncjA3VXdYVUhuQUVRV1ZMM090NHlIaWI5TnAtSmM1b2VPR0hzbA?oc=5",
    "source": "Google News: Binance risk",
@@ -6764,6 +6794,7 @@
    "first_seen": "2026-11-26T09:02:10.946226+00:00",
    "sent": false,
    "sources": [
+    "Google News: Binance risk",
     "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
