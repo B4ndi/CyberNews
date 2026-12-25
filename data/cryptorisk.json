@@ -1,6 +1,21 @@
 {
  "alerts": [
   {
+   "level": "warning",
+   "title": "CNA938 Rewind - North Korea denies Binance hack allegation: What's the proof pointing to TraderTraitor?",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNS0ZGZTJWWHN3NXZQV2JqYi1mMnBlYndYaWkwb3ZOc2tXSGxFS2UzXzdLTU9FZUhMQ1hlWWF2Nk1BSmxKZEZXVDhnZHg0aUdpYXFpMzZDRFBNVFl3TVUtSVFzS1V1OTctSlgwVFNHZm00dUZyYjZ2c1VvNVpaX28tNWp0QmFEUi05ZjhQY0tKSnktREFrZFR4S09IV3RhaE53UVhuRnpiOE9raldGaWxJcER2cHRjM3A1bEtwUmVULWNKWnBoY29VSmZjMnlIeHo4N3RXcGNTUFNzUm9NRzdEWXp5dGxfNXE0OUYwQml4RFZjV0hucnpYOER0RjZvUUZseUE?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-24T21:50:37+00:00",
+   "reason": "Binance: 'hack' (denial/indirect)",
+   "id": "dc458bddf2fc07b2",
+   "first_seen": "2026-12-25T05:53:50.777769+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "critical",
    "title": "Butter Network Exploit Losses Near $3.2 Million as Binance Wallet Blocks Compromised Contract",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUWgwZmMwYXFTc3hfRUViYjd1OFdBeHB6VU91TmZiRGh1c1NvbjNNdXB0Y0cyRElWOHNxWTE4NHVDWUNhck9oQUJPdWZzNG42eGJjNE9kcUdUeC1aV0pzWGt6LVBFb3ZQV3d6NlRjcWdPTHBPRW5OOThuVXJvSzZlY0RRcHpXbTh5WWhqSDkwR2s5cnQ0a3FrZzdvMFNseF9hSk43Sks3UFB5WXd6SVRYbGhSd3BpN2FXalE?oc=5",
@@ -41,7 +56,8 @@
    "first_seen": "2026-12-24T19:57:36.651071+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
