@@ -1,6 +1,81 @@
 {
  "alerts": [
   {
+   "level": "info",
+   "title": "Crypto exchange Coinbase says hackers stole small amount of corporate cash in cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQLUxxazlzbXdmZk5GS0VYa1VoYnhlQ0N2ZEItSkU5YVlTZU8wVzBkOVVaT3Q5eXN2R1NoU2w4YWpvVlZNdENNRkxWNWVDME5wQWFtdVFUT2pVWmZrRFh1NjV4aTJJcnIxdDdVX3BIajViMEIzNmZUcTRYVXRCZC1WNmhOM0ppUHdQZ0RnaGY0UndtU0lOUk9BekJ5WW5ZaU95NGZqbjZ3QVNmLXllZTh0bDVCMWpqb1ZEU1UxOURnYjBEd1BtTnUxTkozdFV2eHVwRzVrVjVJbWVqbGw3NzZVcjRoUjE5b2ltVkJvRjdoV2prNU91bzY5RXkwbmIzVWwz?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-27T01:04:15+00:00",
+   "reason": "other exchange: hackers",
+   "id": "6026469d3368b823",
+   "first_seen": "2026-12-27T01:28:21.516947+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "Cyberattack hits Coinbase as hackers loot money from cryptocurrency exchange. Details here",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaGpwaUtCUDZmbFY5ODVyWUM1TWd4ZkhKYUZfTXJ6eGlGVFFTNWVIWXN1TVVVbzFVNC03OUIxNVNHX3ZOcnlQZnBHWmc2QnVUV1hoVV9DTllMTVh2X25zb3ZST1huQl9OMmpJSmhacjRCTHpSWXQzQkNwTThjdWo4X0JqTGZwaEY1TnlDNERrckxtWDhkbk1IVndrQjc3OXV4RVlmZTU0LWN1UWc3R1Z4MVZ2TzhnZ0VtVXpzeGFqVlNwWUxNNzl3UzFLWXhrRFJzVFVSc1RLX1NnWktjUG8zanBUYXBnQlk1aFJMMmQ3ONIB9AFBVV95cUxQVlZDLUpsN1FNOG56R3MtdkFrMDFlMFRVdmx5ejlRd3VkLW1zbWVFSXEtUlFFaVQwSUNMMHlzT2ptb2g2WUR3QXdMYmdfVENlTm43MGppcG5EVWdRaHdTN2FFazF1YUpiaWQtNDYtU2hvMUlEM2pmYnJ4OEhMZWM3RG1fSElMLXZLZWt6Qm1KWUpnWDB1T0xoYkI3dWZKNHdNQ09PUU1DTnhCQkFfS1FpMXFRdzlBV3BaSUpyd29yTUFTWFpraDlHNkpoRWFVa2FnYWZUX3R2LXpLZDNJb0lVMHZFdDVJSzF6WTlWZWY3ZmlIeHN2?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-26T23:31:05+00:00",
+   "reason": "other exchange: hackers",
+   "id": "4199f5ba0bf37ead",
+   "first_seen": "2026-12-27T01:28:21.516947+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase Confirms Christmas Day Exploit After Crypto Theft",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04TGg5NjE2NElNdHpabExjdWdzcmYtRTZvQzlDcG1PdXVINkowTUx1bHVodVlhc0RPTEt3R1FLQS0xUG5FYWREeWxvWmVEcU84aEx6TDJwaE5JTG5ybll3dWJFWTRGR0pWU1Zxag?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-26T23:18:00+00:00",
+   "reason": "other exchange: Exploit",
+   "id": "da9c39a232b05891",
+   "first_seen": "2026-12-27T01:28:21.516947+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase hit by Christmas Day hack via deposit bug",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSUtUcHZLM0M3UmZfNElLNkk4N1hOYmN0bEhrdnpEWFBfTHJUVU9LWVJGVmZLd3RsbzFycUloY2VYdFhnU3lYYVE4Q0xBMnVjalVZRUNLY3JWZ3JER1N0SVhTcUVYRUlteXJJUU4xOTA5SHhWODdtMkpmTGg1a0FXdXpZTFBmTWlmZXNaRjgwVEhoQzFWdjNXV1NDc1I?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-26T22:51:26+00:00",
+   "reason": "other exchange: hack",
+   "id": "0818ec6d46e0bd40",
+   "first_seen": "2026-12-27T01:28:21.516947+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase Hit as Hackers Take ‘Small Amount’ of Corporate Cash",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVVwN2VubHRXLUdyWmxxY050eUZlWVVRajlpbzZlZDRjNkp4NVhGRXNnelBZZ2Z5aW9kaVJUaEVZaVRuSEQyOE8xanZBT1lGcU1jbG5LeXVBWnQ2ekQ4MmVLSk5FNW5SUjc1bFV1bjg0Rlp1STQxbkoyd05pbGlubEZvTlJ1X2RkbmlXdWFodXRmbEJCSU5ycWIxdHY0aU0?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-26T21:42:25+00:00",
+   "reason": "other exchange: Hackers",
+   "id": "71f5baf319868960",
+   "first_seen": "2026-12-27T01:28:21.516947+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
    "level": "critical",
    "title": "WSJ Uncovers Undisclosed Binance Breaches Before $6.3B Heist",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTUt1T2NTZWh0TGxlRVVnNEU0SzFEOThJREg1Ri0xN282WWdqN0tmdlBMRmo0c0xSMERCVUhDSTg5RExkNmU0Z0p2LWNDanhRcHIxX01NLVMya3NnbTh5UXRtdVN1bWZBRV9mcEdOUWF5ck5Hc3pfNUJfWjZZR25iZHFoeXJ4WEYtS3V3RUx4RGxPZUpZeFBXMUhR?oc=5",
