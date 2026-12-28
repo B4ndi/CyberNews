@@ -1,6 +1,36 @@
 {
  "alerts": [
   {
+   "level": "info",
+   "title": "Coinbase Confirms Hack Amid Reports of $80 Million Theft",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR19rRmUzRm1leTluMzFOSWRyWDhUejFValo5bHBuZG5SLTEydDdKc3RFemxpMlFVeGRxNngwemE2VW9IVDlUdi10eDBvWWlDWUdNa3FSRC1uOGE3YktkSGExaGJPTFYtTGZPd2RMak4xMHNuU0tZRXFPTXgzR09aMl8xWEZFVU1Fd0xvdDRZdzBRQjV1WHlhZHB3?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-27T23:24:39+00:00",
+   "reason": "other exchange: Hack",
+   "id": "cf2b3e1e2be91d6b",
+   "first_seen": "2026-12-28T01:00:47.310372+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTThMd0cwMmxKSDJIenlGMGFzWnBCTjZXVUJQLU5TZFFOcllKODkzOWtnaWJJN3JQbUtjaDFmM25tOUp3bnhfV0doeHg2ZFFUcE9LLS1UdGpnd3ZHY2tvRHo0M0lqZmtYanluMUtSWEhrUmRzYlhKNl9CSTB0d0ppYXBUdE9rT25tZzM0WEFtMmVpbXpfREdYOEJmVF9XWEJ0Wk1UNkFCN19NbzA3NEZpRXBOR1gtSWI3TG9wSC1PYzZRb1ZKSEdVVFJyNTNBbU1nUHZjbUhyVTBSLTJZOUpmeFJuUmR4bEVvT0tSa1E1bWFFQjFZbFpzanhzTl9uQTc1YjFOZ3M3OU5mUQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-27T22:39:46+00:00",
+   "reason": "Binance: Hack",
+   "id": "7424075a79e00337",
+   "first_seen": "2026-12-28T01:00:47.310372+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "critical",
    "title": "North Korean hackers breached Binance staff in $400M FaceStealer campaign: report",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kN21rV2VsTEFxU1N4Y29Td2luc21qRzl3dnAtSm9kbG44TU1EOFJTVEQ1dWp6WnNnS2QtOHl5eEtkbUJBbF9odkZZaV9Td0hwMXRvTGw4T1JqYUVFYXVIemYteWpjcDVNN1NTU20tczlYMUZPTVZkVUtWemxQaWs?oc=5",
@@ -162,7 +192,8 @@
    "first_seen": "2026-12-27T08:45:53.278406+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "coinbase:hack"
   },
