@@ -1,6 +1,66 @@
 {
  "alerts": [
   {
+   "level": "critical",
+   "title": "North Korean Hackers Breached Binance Employees’ Computers Months Before $6B Heist: WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSzdxTlo5eTQzU3pUVVBIWWFHVGlqcVR1cUJqWFp0NXRLNHM0Mkx2aHI4aUJyZDlBY0RqUkVZT3JuTnhzRWM1ekJkZVNIZkZYZWk5UkZ4eUxZdWVPQmhWY2VXdzZIRnZlOWNxWHFwVUI1X1JEZ1pkdURESlJ0dmZPeU50YkZXSUQ1T2hDM1ZlVDV5eHBZUG9hcUxIdXRWTG9yNFZIZ3VfTElaVHJGOF9sTWVkWE5vdUFwMEQ0TDlOMmU?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-28T07:05:20+00:00",
+   "reason": "Binance: Hackers",
+   "id": "582b29202849805f",
+   "first_seen": "2026-12-28T08:02:07.637352+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase suffers estimated $85 million theft after attackers exploit platform bug",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVzlwNzZLZjl0Qi14a2s3b2RhMzgyMGd1dXlaZWhtM1BaUk4wTWRhYjZjTm9NNkltMll2R3lvVklqNjl2d1FvRzBmeE90czA5d196dUJVUDBscjFNSXRXMlY5WmczazRIaURBS0NoRG9VdG1TejVIZVNENjVCajJfeGJib1ZMVHFWbjRiRDRva0oycjFtM0NGS2NINU4xSmpScS1Ud3pJY1BlWkN6Z2RZQm5ZdThob0Y1bW93MlBFeDFKQTJh?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-28T05:05:01+00:00",
+   "reason": "other exchange: exploit",
+   "id": "ae1569f62c7e9de2",
+   "first_seen": "2026-12-28T08:02:07.637352+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Hacked Binance Computer Held Keys to Institutional Crypto",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BcXJNSDhEZnFuZVFnUDI1REhuTEhRTG5WVGJMbkhMUUxqLVNuWkRhRnczM3N5OVVjYTVXRDFsQzM0OF9tSV85bzlpR0tEc3lzYmtram50SlE2dw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-28T03:33:49+00:00",
+   "reason": "Binance: Hacked",
+   "id": "8ea3d7a1d194761d",
+   "first_seen": "2026-12-28T08:02:07.637352+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-28T01:41:23+00:00",
+   "reason": "other exchange: exploit",
+   "id": "38781698eb3c0eb7",
+   "first_seen": "2026-12-28T08:02:07.637352+00:00",
+   "sent": false,
+   "sources": [
+    "Cointelegraph"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
    "level": "info",
    "title": "Coinbase Confirms Hack Amid Reports of $80 Million Theft",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR19rRmUzRm1leTluMzFOSWRyWDhUejFValo5bHBuZG5SLTEydDdKc3RFemxpMlFVeGRxNngwemE2VW9IVDlUdi10eDBvWWlDWUdNa3FSRC1uOGE3YktkSGExaGJPTFYtTGZPd2RMak4xMHNuU0tZRXFPTXgzR09aMl8xWEZFVU1Fd0xvdDRZdzBRQjV1WHlhZHB3?oc=5",
@@ -24,6 +84,21 @@
    "reason": "Binance: Hack",
    "id": "7424075a79e00337",
    "first_seen": "2026-12-28T01:00:47.310372+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Bitcoin Hits 6-Week Low After Binance Hack, Triggering $1.6B In Liquidations",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaGdVeVk3QUJIUGZaWGFiNkgtTUQ2M1pWcXlZdmJQZzM4Vi02ekE0VWtrTXZSZDViMkVnZFBUSDRtd1Jlc3RvQWpKRElTSzl3amt6d1pldExlTmRKY0JGMjN5aktkcElRWlY2cjh3b2g0RUotUHV6aTBiZ3BaQnRlSElYYVlBa2hJRVh1WE5WVkhXNTBDTWpTMnE2ZVI5dE43Q1FUcWd0ZHNZdHNZU2FlcVZwVGNpYkpmdFFUUlE1OXdxVnJxVE5GWlpB?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-27T14:40:16+00:00",
+   "reason": "Binance: Hack",
+   "id": "40ffc1adc334685c",
+   "first_seen": "2026-12-28T08:02:07.637352+00:00",
    "sent": false,
    "sources": [
     "Google News: Binance risk"
@@ -423,6 +498,21 @@
     "Google News: Binance risk"
    ],
    "incident": "coinbase:hack"
+  },
+  {
+   "level": "warning",
+   "title": "Binance sees outflows stabilising as exchange returns online after $6.3 billion heist",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWjNtYkFEMmVUUDRfZlNGVy1BaG40NnNsaGdOSTJ1SnVYVHl4TTBvN1hWRmQ5YWRKR1I2MlhTbnVnc0k1VUJFZWY4dW5taEQ4ajk1dGZINHZLQmJ2UUVrN2hpbTBXTC0yRFlad3B6c2pMcUROdGttMzBhcG1oWGZMVTZzNTBDQXd3aXd2Ni15MmVwRVIxXzdVcTJTLUliXzJEU0NydWV4bVZib2xmQk40?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-26T22:01:59+00:00",
+   "reason": "Binance: 'heist' (denial/indirect)",
+   "id": "4879660aead7166b",
+   "first_seen": "2026-12-28T08:02:07.637352+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
   },
   {
    "level": "info",
@@ -6489,21 +6579,6 @@
   },
   {
    "level": "critical",
-   "title": "Binance withdrawals are back after October's hack and here's why yours might still be blocked",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVNtTkhxZ1hHcHo0N0VEMzFuN09mM0g5M3MtTFdwaW9YWlJLVjlaNG9OOGhjQmpvSEQ0UE9hN3daSVRwVHpHQzAxZThYNHRsVjRrdWRocTBmYTYtRDJnTzBVWTZIMXhITklvaTRkYkhOR1pjeTl2OU5UaDB1cEI1NTZMUjdPelczZE5NVjZjeTU0LUY2WDg5aXVrQnI3Tmx0YzNmSHNIWnp1OEhSSVlnY19vYW1UeVE?oc=5",
-   "source": "Google News: Binance risk",
-   "published": "2026-11-28T02:10:00+00:00",
-   "reason": "Binance: hack",
-   "id": "02e817167a59928f",
-   "first_seen": "2026-11-28T02:40:12.728302+00:00",
-   "sent": false,
-   "sources": [
-    "Google News: Binance risk"
-   ],
-   "incident": "binance:hack"
-  },
-  {
-   "level": "critical",
    "title": "Binance says ‘withdrawal recovery work’ complete after $6.3bn heist",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYXZiczBaY082SVpqczQ3dzdlaWFGcXRkMkpqN1dQQ21yWjNtbGZtV2Y4MzNLOXBQOGk0VFc3WXpIRkkwblFGUXQtTHRFS294aThTWDlKeFUtTUhxYXh0ejl5S2J0aVlfYlA2YnoxZ1dGTy1SZm1sR1RmcHdwd2VkTWJPUEpjZ3FDQS1RODVpeUdCSXhCQVN1WVJZY0kycnc2?oc=5",
    "source": "Google News: Binance risk",
@@ -6511,21 +6586,6 @@
    "reason": "Binance: heist",
    "id": "84d76e322673b5ec",
    "first_seen": "2026-11-29T17:46:00.725683+00:00",
-   "sent": false,
-   "sources": [
-    "Google News: Binance risk"
-   ],
-   "incident": "binance:hack"
-  },
-  {
-   "level": "critical",
-   "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.3B Hack",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ3ROZ0F1bncweHFmdnhZZmhTTlZ4akNXWHUyU0d6TjNLME5ENzJ6akNMUk9aVU5NTU9PQUxIRlBIZTlIeWxVendMRXFCVnE2a1Q4MmFqYUVHSnhzdlUyVTNxa3RoVXROVTJSWjlPMldMWjRVa2VJOGVBN2dCaU1iNC1kRmZDcUh6ZW5GNkNTZDdBNndVeGRYZUNXZl9FcTdGV0dveTRGLVFKUQ?oc=5",
-   "source": "Google News: Binance risk",
-   "published": "2026-11-27T23:05:04+00:00",
-   "reason": "Binance: Hack",
-   "id": "39c577cada170800",
-   "first_seen": "2026-11-28T02:40:12.728302+00:00",
    "sent": false,
    "sources": [
     "Google News: Binance risk"
@@ -6564,21 +6624,6 @@
   },
   {
    "level": "critical",
-   "title": "U.S. Files Largest-Ever Crypto Forfeiture Case Over $1.1 Billion Linked to Binance Breach",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wMklxbzhUMVpKdENEaGx1U2xhUGtUb1NZaUY3Yy0zVC1zMkNEVGxEaE9KZ1V5cEg5enQwT3BjQ3FxQnlsMlR2X3FoU1B4RGVuV1lQQkVCam90WWF5RFJsZk5UZ21IZGFWV05YckYzUUNHTkdNaHFPTTYtdw?oc=5",
-   "source": "Google News: exchange hacks",
-   "published": "2026-11-27T21:15:15+00:00",
-   "reason": "Binance: Breach",
-   "id": "0e8fec4978b842d9",
-   "first_seen": "2026-11-28T02:40:12.728302+00:00",
-   "sent": false,
-   "sources": [
-    "Google News: exchange hacks"
-   ],
-   "incident": "binance:hack"
-  },
-  {
-   "level": "critical",
    "title": "Crypto News Today: DOJ Targets $1.1B in Binance Hack Funds as ETF Outflows Hit Records",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcmpoa2ZVcnU5NDdXQjM3dEFaNHRBM2tUckRzY2c3dWpvd1VqTUNHMGFYVlY1d3NxRjJhOVdHdFNVMDV0RjhxTmhuWVFFMlJrUDA2UnlsVG8xMGNkZl8xekFETmxjSlBzS3FLZ0J5ZUw5WDgzV1VFZkdRcFJzLVBJbktHbk1iNTc3UW5xb25OdjVyN3J3LVBNWnVGanJGcWhYc1k3WkY0VE8xNlFDelVlSA?oc=5",
    "source": "Google News: Binance risk",
@@ -6586,21 +6631,6 @@
    "reason": "Binance: Hack",
    "id": "c472245c6238c136",
    "first_seen": "2026-11-29T08:48:32.392673+00:00",
-   "sent": false,
-   "sources": [
-    "Google News: Binance risk"
-   ],
-   "incident": "binance:hack"
-  },
-  {
-   "level": "critical",
-   "title": "Crypto exchange Binance freezes assets after $6.3 billion security breach",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEMwQkJBWWtONVVDaWN6cndJVEg3NW5BNU02d1BsV29FLWkzZC1mNUdFSVJ3cmZRSS1sMzh1anFaUnVaYU9lQVhxRE84VjRlUjJ1Rk1tSUxuUm9WNmliVURNWk1CR1FmVjNSaHhSSDZ0VDYyWlpwWUxRZzg5dTJCZkZWQ2VSVTUtWm81RUpBLXYxTjBBczYxVDRwcGRNU3c?oc=5",
-   "source": "Google News: Binance risk",
-   "published": "2026-11-27T19:10:37+00:00",
-   "reason": "Binance: breach",
-   "id": "d000bfff4bf27a08",
-   "first_seen": "2026-11-28T02:40:12.728302+00:00",
    "sent": false,
    "sources": [
     "Google News: Binance risk"
@@ -6646,51 +6676,6 @@
    "reason": "Binance: Hack",
    "id": "3ad454546da4d644",
    "first_seen": "2026-11-29T08:48:32.392673+00:00",
-   "sent": false,
-   "sources": [
-    "Google News: Binance risk"
-   ],
-   "incident": "binance:hack"
-  },
-  {
-   "level": "critical",
-   "title": "Binance: 'Withdrawal Recovery Work' Complete After $6.3 Billion Crypto Heist",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN0FxUjBxd01Fek1vVTRKVUlBc1lUcDJueHNJelljT3AxRnF3TE5QNFFGYjNRWWtfbWE4cGU4SUJlc3VfZ0pvWTN4WVVZZWpyU2s5dFEwcmNtZE55LWVkbTVGaXZYaWRsT2tfSkMwa2w2SkFfU3lqdkdpME0zcnV0SnNkbkNqN1JfRndPaGVPNnk5dlBu?oc=5",
-   "source": "Google News: exchange hacks",
-   "published": "2026-11-27T12:03:15+00:00",
-   "reason": "Binance: Heist",
-   "id": "04bed1c57c2999d8",
-   "first_seen": "2026-11-28T02:40:12.728302+00:00",
-   "sent": false,
-   "sources": [
-    "Google News: exchange hacks"
-   ],
-   "incident": "binance:hack"
-  },
-  {
-   "level": "critical",
-   "title": "Binance lifts withdrawal suspension after $6.3 billion crypto heist",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZ2o4MzF2VWpkUC11bk5mNl9LQ2dGckVhbTFjekRSWjF6SU9YVkc5NUNDTTNoNzZDVjluZUhsczlwaGFvQzEyZGhrTTU1X0JrUV9oTExlSFJOaE5HMWMtSGtIV0h4ZEdySmtrdkVackNFRFVaZzlBeURGS3dYeWNkQUxuczBSczRBWGZhZXVBbWdVY21pbThqMWJLNWVNYkpGUG5Bb2U3a3I4ZHJ2LWdueUY1YVJiTG9sS0pNQWRTckRtTmF0UkxUZHhPYmlvZElYXzVLSU84Tmw2UFljS3RtaEVIaklyaFFpblNzWF9CTWNhd9IB9wFBVV95cUxQNlNJWGZwZDJEN2J0by1yVXBvUDdHMjY0UHM5U2NtRXBuTk9Od3Q2UzMteEQwZjNiN1Z4WDdCVkRldFBUYk05UGxNWFlNdEtnbnRQUERuTV8xdGVQUm0wUndFdV9ITDZKN25YeVNUbWlCNlItM21QcTF0TWQ0QWlHblB6alBqa3hmZ0ZxUzQ0TGxwYkZpaUVyODUzbHpyMEdvNXhNcUx2MTNJNzZ6aE9qRHBqYkNmU2tXeWNVemdhTkdJZ2p6SVczQlIwdklyUXJlekpDekt4OWl6OEdhYzNIeE8yR2o4WkhBQlVTLTY2MWFhYWtOZ1d3?oc=5",
-   "source": "Google News: Binance risk",
-   "published": "2026-11-27T11:40:00+00:00",
-   "reason": "Binance: heist",
-   "id": "d9ccae9e2583d4e4",
-   "first_seen": "2026-11-28T02:40:12.728302+00:00",
-   "sent": false,
-   "sources": [
-    "Google News: Binance risk"
-   ],
-   "incident": "binance:hack"
-  },
-  {
-   "level": "critical",
-   "title": "Binance says ‘withdrawal recovery work’ complete after US$6.3 billion crypto heist",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaEhld3kxMlZFQkM3R1pnbDJHQ1hSN0FKUGh1VURRNGFUaWg1d3pjQUR0NExHVkE4dzBLVElseUVlbFR5aU90YXRRbnlmVEd0NW03aG5XYTBPTnY2SHZBbXE4eEpZc0VyNXFnV1o2ekM5QmhMcy1UYWlLS2gwbC10Nk83ZlBzY2gyc3pjWk5ndWpkVVFmdF9vY1NDZTBxd21QM2JNakFyV1YxczFQZGU3a0VKdUtZdFU1R1FEYUtZc3BCWGFmVkZn?oc=5",
-   "source": "Google News: Binance risk",
-   "published": "2026-11-27T11:33:00+00:00",
-   "reason": "Binance: heist",
-   "id": "e568f197f90fb7d7",
-   "first_seen": "2026-11-28T02:40:12.728302+00:00",
    "sent": false,
    "sources": [
     "Google News: Binance risk"
