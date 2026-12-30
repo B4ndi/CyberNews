@@ -2,6 +2,52 @@
  "alerts": [
   {
    "level": "info",
+   "title": "Coinbase says Solana hack cost $87.5 million of company funds",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wTVhvRGNWc3c5R0ozeGwxSHpqaHRHRUJLMjhCY3RkT1NZY2NGbHFCZzRQdHlRMmh1U3BUNnI4Z3BxZTFKVjhPaWs5RW9KcVJ1U1ZsT1RHc2pObTdWRHNTRG5WcThjdDRrRDRV?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-30T07:35:36+00:00",
+   "reason": "other exchange: hack",
+   "id": "66a023d0019f4875",
+   "first_seen": "2026-12-30T07:52:29.862873+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+   "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "published": "2026-12-30T03:58:16+00:00",
+   "reason": "other exchange: exploit",
+   "id": "145dffe095fc5e63",
+   "first_seen": "2026-12-30T07:52:29.862873+00:00",
+   "sent": false,
+   "sources": [
+    "Cointelegraph",
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Seoul accuses North Korea of US$7b crypto heist spree, including Binance hack",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZzdDd1lZSWw0NDBTbDhTX3JVZjU1TVlJYWZYZ3pRZ1hiYmxaaGpEcnlFdjh3LXVfLXh6TzRpYlAxMnEwMEV0U1V0RmwzbFQ4ckU0X21IUGpIaE92YXhlZGFydTdfVk55VEpUaVNMQ3QxZ3BuV3dTY25UcmJuMS10NWF1SUk2TDZGUkh2YmdWakRTeHpmUl9TcGNXT0ZfdXdDZmxXWThxWWlVYXg3ZDhZZnlTV2JiX010dlIzUVlQV3dVSFVxT1BmOV930gHPAUFVX3lxTE5CZlhRcl9zUmU1RF8wLU45YW9JYTZIemdZNDdEYXplZ3g3MkZZbTVzRTVLak9NR01USDJkb3hubThGaW0yRVVFQWhsU0dOV2o5UWJHeERCdXhWMXctQWVCczdiWVQzT3FOQl9JRDFvRlFLcDkzcEMxMl9SMER1aXVkWE1VaV9LbEJmVUppRVFYZVFvcV9HdDJ6R2NDUGk5VGFQQ2o3b2pldFJmeGxaMWZSQmtrOE94RXVUeW5fdURDTXlGaVBBMm5FdnRaa2RFTQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-30T02:34:02+00:00",
+   "reason": "Binance: heist",
+   "id": "3faf7ae586fc679a",
+   "first_seen": "2026-12-30T07:52:29.862873+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "info",
    "title": "Coinbase Suffers Christmas Day Hack, $80 Million in Crypto Suspected Stolen",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNazJMQUh2Zks4a0N3dkdIQmlyY2Zpb2NzTWsxeFRYOGhXdlNpSmFQeTkwS3RURXlmQlhzRjhBYWNBVHVxczJBN2UycEZRWHFYc1E4UjVrdDZVRHIybXVyX0VYeWtSUVE?oc=5",
    "source": "Google News: exchange hacks",
@@ -39,6 +85,21 @@
    "reason": "other exchange: hack",
    "id": "85d6a317659bbc96",
    "first_seen": "2026-12-29T18:47:24.518360+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "BTIG cuts Coinbase price target by nearly a third after crypto exchange hack",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdjRHWVhmMk1faXg5QkgyXzNKWG0zOWd3N2VWdzU1a3dtNWFLR1NVSUJuVGhiQThvajljbmFjYWpqNTg4Q2dKLUVURkpZaElGLVVfQUdWem9FUk9TdWhYLU1VMHA3QzBzSDhJTEMxclRjendpMkdHOGQ4a0gtRXFGSHdRckdDWjZLXzRIbjZyS2pSeGUwR2Nia2dsTnNYZFlYOUl2MzZHWUZ1a0Z5?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-29T17:25:34+00:00",
+   "reason": "other exchange: hack",
+   "id": "b5fc9647bb2d190d",
+   "first_seen": "2026-12-30T07:52:29.862873+00:00",
    "sent": false,
    "sources": [
     "Google News: exchange hacks"
