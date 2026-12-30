@@ -2,6 +2,36 @@
  "alerts": [
   {
    "level": "info",
+   "title": "Coinbase Suffers Christmas Day Hack, $80 Million in Crypto Suspected Stolen",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNazJMQUh2Zks4a0N3dkdIQmlyY2Zpb2NzTWsxeFRYOGhXdlNpSmFQeTkwS3RURXlmQlhzRjhBYWNBVHVxczJBN2UycEZRWHFYc1E4UjVrdDZVRHIybXVyX0VYeWtSUVE?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-29T23:21:12+00:00",
+   "reason": "other exchange: Hack",
+   "id": "9cbf4a5d48c459c2",
+   "first_seen": "2026-12-30T00:34:44.401590+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+   "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+   "source": "Decrypt",
+   "published": "2026-12-29T21:36:03+00:00",
+   "reason": "other exchange: Hacker",
+   "id": "cc98e5814b1f98fb",
+   "first_seen": "2026-12-30T00:34:44.401590+00:00",
+   "sent": false,
+   "sources": [
+    "Decrypt"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
    "title": "BTIG lowered its price target for Coinbase shares by nearly a third following the crypto exchange's hack",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1JrMkNwdFdQdE52c1Q3QUFNMTV5Y2lrUEFQQzhrRjE4S0RzLTRYOEI1X3pPeDQ0WXJhdzJzbzNOU0xSbUNuUzBuanRhN2o3a3ZURXVzMjZ6Uk90SUF0eTZyMUtWVjV5bEdlcWZrVnFPR1VOLTFRMTZEMHk4MzlUOEJzNWdtQUlNdF8tTXlqUGFLWWNhZ2ZiSUM4eU95ZkF4VDZKb2xzd0JJa3RPRHo0Y0VIYy12QWNWNlZkSFdLMHNWZEt0UVFhNGhSMUFvUEhtR0E?oc=5",
    "source": "Google News: exchange hacks",
@@ -9,6 +39,21 @@
    "reason": "other exchange: hack",
    "id": "85d6a317659bbc96",
    "first_seen": "2026-12-29T18:47:24.518360+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase Hack Probe Finds $87.6M Recycling Scheme",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0ZQMUNEWkRXMFJUbXZLRU1QMUlwZXZKM0k2cEE0bFRJT2xIOG9hVlFwRUJjSjBsTmc4aEdNenpncWVhTVFtYjk4Tk1zcEwtQ3NiZjNxdnFTVmdNS2pGLUZ4aWc3LUNkdDg3ZWFVcWhVb0U2Ni1BUWplY1hCTHZPbjBvMFNBZjNfcnlqWjBpMmY?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-29T17:22:00+00:00",
+   "reason": "other exchange: Hack",
+   "id": "b7891aa2835c0d0a",
+   "first_seen": "2026-12-30T00:34:44.401590+00:00",
    "sent": false,
    "sources": [
     "Google News: exchange hacks"
@@ -159,6 +204,21 @@
    "reason": "other exchange: Exploit",
    "id": "def3461097d18766",
    "first_seen": "2026-12-29T10:52:06.962670+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase stock faces fresh trouble after estimated $86 million hack",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcEJFb1VwSmwzVFh1Zk5rRXo1RzhBZzZ3dXNGZXFwbDJtYkhaZHh4b1BNS2FMVzlnUEZvZ2ZlQnNic3Jrd2dJVTE2c09jS0RyZm5vR0lPYkNSUHFaMWlNQ2pjNndFM1owNkQ0SUVRLVc3bTJhTE5jOUN1WUpFeTlwejhUNWpRODF2VUN3TWZ6LUliWGlOVWNrVUN4Q2R1OTExdm1YVWRwYWtQb2FvOW1QWA?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-29T06:51:29+00:00",
+   "reason": "other exchange: hack",
+   "id": "174de08702df6111",
+   "first_seen": "2026-12-30T00:34:44.401590+00:00",
    "sent": false,
    "sources": [
     "Google News: exchange hacks"
@@ -6507,21 +6567,6 @@
    "reason": "other exchange: Hack",
    "id": "018f1b8bb1676621",
    "first_seen": "2026-11-30T08:09:54.052412+00:00",
-   "sent": false,
-   "sources": [
-    "Google News: exchange hacks"
-   ],
-   "incident": "bybit:hack"
-  },
-  {
-   "level": "info",
-   "title": "Bybit withholds full postmortem on $1.46 billion hack over security risks",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNm03OEw5ZVo3alFlUTd1TUZzY1hpcjhNNnRBYjdwbm1XTzhpQ1hXOUdjQ2hRVWh5VmhheWFVamFrQW9VVTFVZXF6ZFhUeE1kdU5PUHZkdDBzRGZuNzRqU0FUVDhYWUpTRjU2M3JLTkpzVTJ4QTZVQVlmM3NpZnhpOTg1Ukx2T2hiTE1WWVJfWkhXWDlrTVhBMzdYTGo2SWw1a3c?oc=5",
-   "source": "Google News: exchange hacks",
-   "published": "2026-11-28T14:11:25+00:00",
-   "reason": "other exchange: hack",
-   "id": "64d4b57cc9096685",
-   "first_seen": "2026-11-30T00:06:58.005503+00:00",
    "sent": false,
    "sources": [
     "Google News: exchange hacks"
