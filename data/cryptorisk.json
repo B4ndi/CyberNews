@@ -1,6 +1,82 @@
 {
  "alerts": [
   {
+   "level": "critical",
+   "title": "Binance Moves Funds After October Crypto Hack",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zOVViM1NZTmpLeW9POEtJbFlESGp1WERVaEt3eGtTR0lkbTNrbDlsOXQ2d3BTdkFMZ2xMdjBJMkJ3dVBqRTgtWEtHa0ZrRU10SzZjOFFCOWkxQkVVNHE0bEZULWY?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-30T18:22:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "d2ac9c28a26d3104",
+   "first_seen": "2026-12-30T22:02:52.508923+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Co-CEOs Address $6.34B Hack, Highlight Growth in Year-End Letter",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdXZaT3FTenJVZUoyU0kyVXhfU3N4d21aeWxTd3RrQXlGMjFzZTJOQ04zRHNxeXFuakxzNkZRSzFlMENLWXF3anlwcmkzX3lTSGszeF9NNGdBWDV3bnlqY2lxcnpKRWpIZ2xBRnRHRzRrNmdTcjkxNC13RC13NmwwUlVVc2F4MnhBbUJmLTAwZnBIYmY1?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-30T18:02:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "8aa439c7ef72881a",
+   "first_seen": "2026-12-30T22:02:52.508923+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase confirms $87.5 million loss after hackers exploit Solana deposit system bug",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLTNQRjdNX3hVeXVIbm1PRjNlUnQ4X2FZTTBqZXhZa0dmamJ0MVVrMDU4Yk1RSDl2RERIQk9zNjBZZUF1SXlXT3A5ZmpqZkw4TW5PNUs0MUQ1RlhMLXE1b2pCRjhyWWJNNFlNcjVrWjl5Undlc0tjNGJubFhKVG5tdms5N2h0dDZQLTJXNVRQSl8tV2FRcFU1MC1ZNnZxSFlkSDYzbjJNd24wem1hR3ByMVFYN1BJQzFZNXJHVDR6dDllZVVPWUtTVkw2dS0?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-30T17:25:00+00:00",
+   "reason": "other exchange: hackers",
+   "id": "6385f6dc43afaac3",
+   "first_seen": "2026-12-30T22:02:52.508923+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+   "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+   "source": "Decrypt",
+   "published": "2026-12-30T16:36:58+00:00",
+   "reason": "other exchange: Hack",
+   "id": "bb843092359382e6",
+   "first_seen": "2026-12-30T22:02:52.508923+00:00",
+   "sent": false,
+   "sources": [
+    "Decrypt",
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase Confirms $87.5 Million Loss in Christmas Day Solana Exploit",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZmR4a3RYaHBwdkxiUEhRZVdTN2p2eVdWNDBSZWRQSWV2YjNzSWkxYUIyblBzaC04VUZIYlhtME1iVVNoNnJKa3NKRElsNF9tTm5LUTI2NFFObDJmd0ZSRjlmNUJNM0k1MkR2dDZPeGhzSnpNeTVSYUpmaXllZmY1RlNfamJZb1B5Q3NvMkFDNGFsRWV3WWs3RDhpanVMcnBHMkRleFVDdGs?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-30T15:17:14+00:00",
+   "reason": "other exchange: Exploit",
+   "id": "66b45a1385ae8bbe",
+   "first_seen": "2026-12-30T22:02:52.508923+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
    "level": "info",
    "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeUZWUlctbTdpT2lkSkVfTllLV01XbXRib09md1J4czlxd3RXaWhQLXhCaGh6QU5DTUdXVjY0WkNBMV9naDBYYllyY2tWNDJVTUtTaEhlc24yeHlqbXkyNnFCSVBYeEFsdXhReUtCNnBpQUM5b0wxR1BfSjdMUE52WF81ODlyTFNNWEwzSVJ5cGVIT05RSXRITWFjYkNySTJEcnFudEtzZ3hzOFBFbUIxY0d4VVNfZE5zU1B5Sk90T1IyUQ?oc=5",
@@ -129,6 +205,21 @@
    "reason": "Binance: Hack",
    "id": "15780d55eaf8b1af",
    "first_seen": "2026-12-30T16:01:59.334350+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Stablecoin Flows Swing $12.9 Billion After October Hack Reversal",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMGdqZnVkVUJ4Z2ZTVnF5T0NrSzA0QVZkcjNrd28zZVJGRzV1clc1eGI1NzR4V0NvTnFEd2lKWVBDeGc2UURMOEJKRVAzZFZkUXlzVU1IeS1pNGdvUHlaa01xSUZQMnN1d1NObjlwM2dneEJsQ3BzdEVELWdhVTlMc09QLWZnTE9TUWlNZllHa3RzMkNSUVdzV2Frb2hWU3BSZXFSaWNBMkN1RzJqZUs3bQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-30T12:04:38+00:00",
+   "reason": "Binance: Hack",
+   "id": "b283f0cc5e84672e",
+   "first_seen": "2026-12-30T22:02:52.508923+00:00",
    "sent": false,
    "sources": [
     "Google News: Binance risk"
@@ -303,6 +394,21 @@
    "incident": "binance:hack"
   },
   {
+   "level": "critical",
+   "title": "Seoul accuses North Korea of US$7b crypto heist spree, including Binance hack",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNktpbklFZVJfcDdiUDU5eVZEc0tmbDFFX2NaQURNS21oNUpPbXJrbnlrb1lldkkybmJIVUpmX3dEUlpLVjJpcDltcFpKcU9ZQzhGTWJWbEtybkRBaGtmeEVadVFKWUZ0WFVhQW80QS15VTgwTW1nQWFza3Zob2J0c1YxN2hVcWk0dnI3TmxwRHNrc2hfOW5Vb1IwM05oWkxVaEhIQ3hGRWVHZDZINlVpUXpUNF9CRm8?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-30T02:18:00+00:00",
+   "reason": "Binance: heist",
+   "id": "e55ca278ead88afe",
+   "first_seen": "2026-12-30T22:02:52.508923+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "info",
    "title": "Coinbase Suffers Christmas Day Hack, $80 Million in Crypto Suspected Stolen",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNazJMQUh2Zks4a0N3dkdIQmlyY2Zpb2NzTWsxeFRYOGhXdlNpSmFQeTkwS3RURXlmQlhzRjhBYWNBVHVxczJBN2UycEZRWHFYc1E4UjVrdDZVRHIybXVyX0VYeWtSUVE?oc=5",
@@ -391,6 +497,21 @@
     "BleepingComputer"
    ],
    "incident": "gemini:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Kain Warwick Says Arbitrum’s April Freeze Spurred Synthetix to Act After the Binance Hack",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR0FRZHhzTFhEMUdxSERfdTFnNDhRazFEV0dobjQ1YjNFZnFZZXp3SW4yRVlaTWdGSlhFSlN2aEVNbnVpUmxEWFRaSmlJcG4xX2FWWWl0ejhEcFlmOXFrM09FMTdESlZVLTdibjJhOTRfMndlck9TQU5PQ29ZRE9uUkdNbEhNbmRwazFqNEtaVld5a1U3d2ZQUXQ0OFgwUjFwUXlueEJTVmg1dl9udnd2dXRKUQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-29T14:58:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "2be0efcdf111d40a",
+   "first_seen": "2026-12-30T22:02:52.508923+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
   },
   {
    "level": "critical",
@@ -6718,126 +6839,6 @@
    "reason": "Binance: Hack",
    "id": "c9a4e5602acefd2d",
    "first_seen": "2026-12-01T10:51:11.441592+00:00",
-   "sent": false,
-   "sources": [
-    "Google News: Binance risk"
-   ],
-   "incident": "binance:hack"
-  },
-  {
-   "level": "critical",
-   "title": "United States moves to recover $1.1B in cryptocurrency assets stolen in Binance hack",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUEs3Uno2QVBoakpmZzdISEduaVRtbWl6ZnNvOWtaRlk3dUdldVdkTnA3MHpDZUFYLXhQbzBpTjFSY2RMMTMwdXAtbFc0WUZudHFOc29MLVJkZzdhNVotSGlUUHNxX3FaUjFNVFQtazdaVkxRZGVYZmJqQUluWTlLRno0S2VVUzlRUmdMcmJQMFhLY3U5SldYdzM3dS1WWUNrUjhfVzYxMGNjQkRPYmRRNkJPdw?oc=5",
-   "source": "Google News: Binance risk",
-   "published": "2026-11-30T17:57:05+00:00",
-   "reason": "Binance: hack",
-   "id": "9402bc39cf63c4bd",
-   "first_seen": "2026-11-30T21:22:27.568566+00:00",
-   "sent": false,
-   "sources": [
-    "Google News: Binance risk"
-   ],
-   "incident": "binance:hack"
-  },
-  {
-   "level": "critical",
-   "title": "Binance Hack: Can Abu Dhabi Order the USDC Handed Over?",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kRDhubWM2LWpuanFhZ1dGa3ctR2liU2tUT25VcWU4X0tXOVRIelByd0VjNFBQSExDZm00dUxkeUItYjE3aV95bkJ0YnJTQ09OblNPR1FnSDNIdkV5ZWw4TVFFM2k2LUFZcEpMZWRONWJ0VzYyVHkzUGcwbDVmem8?oc=5",
-   "source": "Google News: Binance risk",
-   "published": "2026-11-30T16:25:32+00:00",
-   "reason": "Binance: Hack",
-   "id": "6833558463948341",
-   "first_seen": "2026-11-30T21:22:27.568566+00:00",
-   "sent": false,
-   "sources": [
-    "Google News: Binance risk"
-   ],
-   "incident": "binance:hack"
-  },
-  {
-   "level": "critical",
-   "title": "Binance hack first hour: Reported response timeline",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNemhoRmkwOWtmVk44LTY2RXFlclNtUXluTXlFRjJPcC12N2ZQejF6emk3b0xxajFPc2JSVGtRTlRsM2hQa2ZwS25GSTVOX0dvdVhQUGF1bHpGcmxSdFdURzdPZVRSYU1ac2FLMzNTc3R3Vjg1eHp2a0ZNWmY5aFMzSHRkZnY3d2N1bXc?oc=5",
-   "source": "Google News: Binance risk",
-   "published": "2026-11-30T14:04:12+00:00",
-   "reason": "Binance: hack",
-   "id": "33d062d1dde1ee43",
-   "first_seen": "2026-11-30T21:22:27.568566+00:00",
-   "sent": false,
-   "sources": [
-    "Google News: Binance risk"
-   ],
-   "incident": "binance:hack"
-  },
-  {
-   "level": "critical",
-   "title": "Abu Dhabi court gives US orders priority in $6.3B North Korea Binance hack case - VOA",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGxiX254TXhJZVhPN0Y2VW03cjJyR2x3Q0l0N3hBMHpaNks4WlFsMWF1WTlTVURyY1JXSXB0SUcwQVBSUlZZa0dhSVdGWERGSjctcWVwUnBRRTBaZmV6bm5lakVqTGFfSG5OaDZiVENlVnl1QkM5UlBYWTc4RXotNVo1V2pUM0hZUEZ2SWNsWnRZXzJEZ3J6cHREVFllV2FNdVdfRXlMQUxBMlRQemxHbHZuSXQ0Qm120gG7AUFVX3lxTFBPbXh0RDZfZzgzVl9OZFlHSXIyTk5rcFJnZjJsTFZjWnY3WHJRUV9RZk43OWJkcGI5S0pOTk1CVkVwZUFGYjRNT0swOGNkbmVOc3pQT3BwcDhZMlhqWWxJd1hJQjhIWDd6al9mRHhxT1dnVjNHbWcwQ3JJci1BNlo1c2tvd1Y0ZjRWZ2o2LTgxcGJpLTN1d1l2WDlCMUltb3VjZGpCR2YzTHhTQUs0T3FVYzVEVnozSWdkZ0E?oc=5",
-   "source": "Google News: Binance risk",
-   "published": "2026-11-30T13:07:29+00:00",
-   "reason": "Binance: hack",
-   "id": "1a7ad949d5c9f635",
-   "first_seen": "2026-11-30T21:22:27.568566+00:00",
-   "sent": false,
-   "sources": [
-    "Google News: Binance risk"
-   ],
-   "incident": "binance:hack"
-  },
-  {
-   "level": "critical",
-   "title": "Binance Hack: Changpeng Zhao Says 1,000 Staff Were Targeted via Zoom Upgrade; Report Omits It",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTjctMnFTQUZXbGdLQ29HcE5ZOVktUVlka3cyVXR0RW9VX2d4UGZLRlBiX0E0T3hmMDBoN1ZIVnM3NFNLaEs4YllUdmRuendrRTZFMTZJWWdGUDR2SzYwNFNhS1Byb3NTXzZ5WWM1WS1yaXZEN0dlYUtyeGZxNy1qX2ZrTUt6X29UYk05YkxXQWFkRGVJZHBqaGJiU3M2eWIyLUFFZnhtSXh5X1JnY0Y4NG1nWjBMUnNuNVF2RE51WEdtaEYxcEwwWUd4OTZtaFNUY0VPOVEya3YwVDItMlE?oc=5",
-   "source": "Google News: Binance risk",
-   "published": "2026-11-30T10:59:29+00:00",
-   "reason": "Binance: Hack",
-   "id": "26025d88878d56d4",
-   "first_seen": "2026-11-30T21:22:27.568566+00:00",
-   "sent": false,
-   "sources": [
-    "Google News: Binance risk"
-   ],
-   "incident": "binance:hack"
-  },
-  {
-   "level": "warning",
-   "title": "Binance Hack: How Fake Job Interviews Led to a USD 6.34 Billion Heist",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjJKcWFEQlk1cTJKUjc1V1hEdFBmOVNBZm9uY0otMHdrS2NPM1BVZkZEejZSQjlWdnBBMVg5RHZiempadk1KU2VhLThSb2hwZ2owbVlwN0YyTE56TnZyaWhFXzFWMzJwV0pkSlRXcWFyQmFod0djT2w1UGpnTzRLa1R0UlRKejExZ3liVkhCaE5aZ1pNRHM5em94enhOMm4tZnVidUc2aDhMSk5kQVV5bW1NOWnSAcIBQVVfeXFMTVlwakFWbExOWXB3OV9ZbkdjM2RnN0hqcHJnODEtUzhUTC1pTWhrRWlscmNyaU5pQUpzSlh0ZG0tWjRQbkVXTGlMaUExaUR3Zms4R0VSZDRDWExQVS02aFNaVjF4cWpOZS1LSDgxbHl3RXI0ck5oLVpjc1VDblYwbTVJT1lQSkpqbFFFaXh3QVJ3Zk14dDRFZjFDZlhSSEVFdXdNeXZyajU5RWZXSTBfOGl2YVZuQjc0bkFuLWhZYmhhR3c?oc=5",
-   "source": "Google News: Binance risk",
-   "published": "2026-11-30T09:46:07+00:00",
-   "reason": "Binance: 'Hack' (denial/indirect)",
-   "id": "dae86146d440d171",
-   "first_seen": "2026-11-30T21:22:27.568566+00:00",
-   "sent": false,
-   "sources": [
-    "Google News: Binance risk"
-   ],
-   "incident": "binance:hack"
-  },
-  {
-   "level": "info",
-   "title": "Bybit Hack Report: $1.46 Billion Postmortem Withheld Over Security",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPakp1NXI0Y0FIUlBVazM1WUMwVzZURXlOMWVWbzlYV3loTUhpZXhyTzRCRVQ5T2RjMkNKNS1kcTE4UDF1R1lRVHllV2VNd2ZZM1NuRTMyVlBoTDFUdU1mLWVURUwzZExIdVlMUWlaVHJ0Q2ZzUWgwZVJKTnlZZzNuYi00T25YeUxzckNxMmN4dnc?oc=5",
-   "source": "Google News: exchange hacks",
-   "published": "2026-11-30T09:25:00+00:00",
-   "reason": "other exchange: Hack",
-   "id": "1efa2ce979419871",
-   "first_seen": "2026-11-30T21:22:27.568566+00:00",
-   "sent": false,
-   "sources": [
-    "Google News: exchange hacks"
-   ],
-   "incident": "bybit:hack"
-  },
-  {
-   "level": "critical",
-   "title": "Binance restores withdrawal services as North Korean hackers move stolen funds",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd1pyUFlYeC1FbEd1Y1g4SUM4RkRoWkluYUoxbTZ6NWVZZXFhdlByTE1tY255UzU2US1ZM2phQlpsYlFEVEtvUEEtWUpRVDU3NTlfbHd0aVpNcjdKaE5sQW1HYW5qeGZBNks5Y1laMUJJU0Z0NjRTZzlSUWFsRzlUYjNvUVFuTGU4czlkUVk5S24zQ3ZLMG02bTB4MjFUN3I4bWRjdzI3aEg5ZzlGWGhzYzNuQjhrLW9LZVpQTFhR?oc=5",
-   "source": "Google News: Binance risk",
-   "published": "2026-11-30T07:00:11+00:00",
-   "reason": "Binance: hackers",
-   "id": "0627947517082375",
-   "first_seen": "2026-11-30T21:22:27.568566+00:00",
    "sent": false,
    "sources": [
     "Google News: Binance risk"
