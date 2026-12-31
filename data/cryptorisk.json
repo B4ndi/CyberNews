@@ -2,6 +2,97 @@
  "alerts": [
   {
    "level": "info",
+   "title": "Crypto.com: customer transaction data exposed after vendor hack",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzJhRjhpSzhZR0pNUXljcTE3R1hldUFJaWRVNGR0UHltdHVHSkQ1bHdPMXhrSllfVUQ5blBjMzlJdlZrS25YdlhzcmQ3Ny0xNXc5MXRqdFlTM3o1UWRxWWFSOVY1NlJsZ09sYlZiOHpJYlpGdlRtMUZkYWRva1k1YjNUU3JWT1A4eHc?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-31T08:42:00+00:00",
+   "reason": "other exchange: hack",
+   "id": "fac2e7abcfcbf717",
+   "first_seen": "2026-12-31T10:44:43.492942+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "crypto.com:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Crypto Hack Losses Hit Record $9 Billion in 2026, With Binance Breach Accounting for Most of Total",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZG44OTF0b1VCNG1sNzdmeFVXZmFyTGJndkRaQWVpTmFaYVl6WTJSTHRkelRYSFhFQzM5a0EyeDZINlBJNTFLaTh2QUxLY084ZGZLc2lCcUp2V0JrRUNOTDdVZk1pYi1QNEpoUmw3XzZQY0NhMjRYWjY4Y1I2MVAwWWpvaGZVd0UzTWNYN0xhWWZQRFlLZnAyTGFDMXhfb1VJUy1vZHg4di1Db3dsZ0RGZE4xWlZWcjVFeXBhZXRB?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-31T07:46:25+00:00",
+   "reason": "Binance: Hack",
+   "id": "cd3505739885f3a1",
+   "first_seen": "2026-12-31T10:44:43.492942+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Hack Drove About 70% of Record 2026 Crypto Hack Losses; Million-Dollar Hacks Nearly Doubled",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNW1WQWFWZDNCVDJPYjFQV0pmckZrLW1uOGo4RWpQREJsS01EN3pueW9Ea3JFbmdxUnRObjNNSmRJTlFRZzNOcVlFMU9DcmJ6NFhyemlTOVUzS3lMMGZHdDdNZG5sbTU5RU5VTUszTGMzMXN5Z1dkWW5aU1c1enhWSjhwNDRQaEgzMW9pRkprdFhZUThJV0syVU9mVjJxc0JhckJ1U0ZqSjVYcFV3ckJUbTBnQ1NISVQ1alZlVi1wZzdFc0lsdlRrZFJQcHdoVU4ydlFfNWk3SC1nWWZHWXZMMzl0WQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-31T07:31:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "ce706acd2a1703b8",
+   "first_seen": "2026-12-31T10:44:43.492942+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance theft drives crypto hack losses to record $9.06 billion",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lZzlFQ1pUM0VjaTByR1laQ09KYjFKa21uaUJrTWw0dktkQ3NHNGg3cnFWUVZyeXd5SUxDX1NPLUlZOXJ2X1V1Z3FJSExpUHliaEt6T2ctSVY2LXViZzhaMzhaazFvTVNQSkdZN3FhOEdiUl82OXc?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-31T03:39:40+00:00",
+   "reason": "Binance: hack",
+   "id": "d9a6c0edcc38b40e",
+   "first_seen": "2026-12-31T10:44:43.492942+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase's Christmas-Day Exploit: An $86 Million Mystery Behind Its Deposit-Processing Vulnerability",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFQ5R3hjQzZqX2o5em5VVEFtQTlZamRDQVFrb2dOYlNVUWkxRG9qNTJCbmQ3T3habUVmVjhqckdEdnBNdzJ4VllVbWFCd3drVS1aY3lXZG5pMmQ2bHBBanBnQVBNUGlITWZCcFhGN21WSkMxWlV3LXM5OUZDa0RKSm9rTGtkaXRN?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-31T03:19:46+00:00",
+   "reason": "other exchange: Exploit",
+   "id": "9a1fd556ca7952c9",
+   "first_seen": "2026-12-31T10:44:43.492942+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase Confirms $87.5 Million Loss from Solana Deposit Exploit",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSGxNcGt6T1JzX2VZRGRKRkxyaVBjWVpEZE0wQ1ZiOWdMZ01IZ0N2UWMyOUdoUkE2emFDcUt2RVBKa0tzSGNFek11X01BdFByTFgtelhzZHJqRTRqUEp6N1NqRjRTYmFSQkpGeFpWVjZWQXF1Vlp4YlNWOXpxUU9QMzB1TTVuNkFzdy1GY2ZoZ29JelNRaEI4bA?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-30T21:54:00+00:00",
+   "reason": "other exchange: Exploit",
+   "id": "b48253b5415ed056",
+   "first_seen": "2026-12-31T10:44:43.492942+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
    "title": "Coinbase Confirms $87.5M Loss from Exploit of Solana System",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTExxSE1kWmNpMHpoeG1TOVBQNlhWN0ExRl9Mc0taSVFhNEZ6TFVweVp5dE16eFNZSE0wY09CZTZYQmlZUHVRQXpaclpXSFZOU2U0NFE1QlQ4by15b3NHb3R5dnNsWS0yZTQ4Ti1FLVphdFVaYUdkLVZadXdVQWIyVFBvSXlxUllaNFJj?oc=5",
    "source": "Google News: exchange hacks",
@@ -295,6 +386,21 @@
    "reason": "Binance: hack",
    "id": "f2b2a9a16427f8ff",
    "first_seen": "2026-12-30T16:01:59.334350+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance to move funds from nine hot wallets across six networks after $6.34 billion hack",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeFlVaGZBYVFUR05NNGpCR3lUSUxKckh1MG1yN3daOGNzbVVNV0ZzUW9jR05nalRUSUZva0hhU19NLUx2YmRQd1VWOW5sSW9UOHNQd2x0dmVscy1QdTBCX25MVlJJd0xjUEhabFZLMGxfcnZJOTFyN0JJT1NnWmpldm5ReXN2ZmhXeHZIZFZKVTlRLXZDQVZxZGI4Y3BiQXNydlozYjctbzdOQQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-30T11:02:43+00:00",
+   "reason": "Binance: hack",
+   "id": "46f5187e7a5e509b",
+   "first_seen": "2026-12-31T10:44:43.492942+00:00",
    "sent": false,
    "sources": [
     "Google News: Binance risk"
