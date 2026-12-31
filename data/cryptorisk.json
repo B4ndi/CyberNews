@@ -1,6 +1,36 @@
 {
  "alerts": [
   {
+   "level": "info",
+   "title": "Coinbase Confirms $87.5M Loss from Exploit of Solana System",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTExxSE1kWmNpMHpoeG1TOVBQNlhWN0ExRl9Mc0taSVFhNEZ6TFVweVp5dE16eFNZSE0wY09CZTZYQmlZUHVRQXpaclpXSFZOU2U0NFE1QlQ4by15b3NHb3R5dnNsWS0yZTQ4Ti1FLVphdFVaYUdkLVZadXdVQWIyVFBvSXlxUllaNFJj?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-30T21:26:52+00:00",
+   "reason": "other exchange: Exploit",
+   "id": "c58b8c6bbad3e48f",
+   "first_seen": "2026-12-31T02:37:34.988969+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "critical",
+   "title": "BNB link to Binance Stablecoin flows is the strongest since 2023, and the Hack explains most of i...",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZHB0Y0I1a3U2eWkxUjhJc19EZHRGbEd3UVBlak1xUE9tZDNuZUxiUkJIdHhlUnY1Q28ta20zVXJ0bGFjX2gtZ1JBMkhWdGtPYXN0WG1BMDVURFF2S1VBOHhHcUJHT1JOX1Q5enk2WktDdzlZYmV1dl9SUmtYU0Jod1ZfeW5BZi10LVYyVVdkd3J6by1PM3RkUWdXaV8zZlFVWlo5TmVUazFsLVlYSW9VaXd4VjE4dEhqbE5RaGJ4Wm5DdGVxZ2pEM2NwRWVqLWJKSGJWMkJOYmNVMzV1amRKMU93?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-30T18:54:52+00:00",
+   "reason": "Binance: Hack",
+   "id": "163798a1185fc231",
+   "first_seen": "2026-12-31T02:37:34.988969+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "critical",
    "title": "Binance Moves Funds After October Crypto Hack",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zOVViM1NZTmpLeW9POEtJbFlESGp1WERVaEt3eGtTR0lkbTNrbDlsOXQ2d3BTdkFMZ2xMdjBJMkJ3dVBqRTgtWEtHa0ZrRU10SzZjOFFCOWkxQkVVNHE0bEZULWY?oc=5",
@@ -100,6 +130,21 @@
    "reason": "other exchange: Exploit",
    "id": "d95c6cd944e785eb",
    "first_seen": "2026-12-30T16:01:59.334350+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase Stock Faces Fresh Pressure After $87.5M Exploit Loss",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRDVhZlFKVGQ1LUkzdW9kbExYc196QXo0ZkZLVG9NWXNyc083ZXBYTktDM05GYk5hNTZ4LTlCbk4wLV9tNGJKSzJkdjN6Tm9fUUJUX3lkbXJtYUFpSFJKRW1rNm5paG15cG84OVFuVWtyQVNnZ3RrYlRwcklpckhuYmdNU1NPZHdxaU9SRXp4Q1YwMDZKLXQ3d2tZdzBkUQ?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-30T14:59:40+00:00",
+   "reason": "other exchange: Exploit",
+   "id": "d6731e2d228e60f4",
+   "first_seen": "2026-12-31T02:37:34.988969+00:00",
    "sent": false,
    "sources": [
     "Google News: exchange hacks"
