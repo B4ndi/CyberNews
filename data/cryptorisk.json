@@ -2,6 +2,36 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "DOJ Moves to Forfeit $8.06M in Crypto Tied to 2024 XRP Hack; Binance Accounts Hold 83.9%",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85b3FCNUUzSTRwU3d6NjMyRHJxQ3JfaTNEWG55Z09tNDd5d25UVEdyRGd0SVBhbGx5aE5FT2lZbmJZeTZKZzNySno0ZnhaNGxSN0E4clQ1ZElXMXFsUkpRWnROdHRETWRWU0RSWjNMLWxna0R4ZlE?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2027-01-01T18:55:00+00:00",
+   "reason": "Binance: Hack",
+   "id": "a1e2074f1f255356",
+   "first_seen": "2027-01-01T22:42:22.162209+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase Loses $86.4 Million in Christmas Deposit Processing Exploit",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRkFWTXdNVXVvV2NqaEpSdWtuVTdWWHRJaGFodmZicDRhLXhNRFE3VjM5SmI2eWFWWXhZaUdGR182aHpHeUxrRkxlMHZmbjZDVl9fdGNVV1lRZm81NHdmSTc0SHNFT0hfQUVoLUJTUlRseGhJOHpIbDZ3WVVRMjM4Z0dVbDBoem42U05iUDE2YjFNOGR5ZGFKdFNR?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2027-01-01T16:50:36+00:00",
+   "reason": "other exchange: Exploit",
+   "id": "de8fa0c46eca3eec",
+   "first_seen": "2027-01-01T22:42:22.162209+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "critical",
    "title": "Crypto in 2026: Bitcoin Falls 44% as Binance Suffers $6.3 Billion Hack",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT1QwMHFvc056dXNOdjNnd2RVZVoyLVR3Y2Fhbnp3UFI0ZExFVkR6VWE2RC15eEdLQzktZXZQX3JLUllKUU5WNTN4dEJTbk9hZklLRG11SjJnVEZ3NG9xR2RhWWtxV2pvZ29BaUV5bjlSYjhQbHZoT1NGejM5dUVlY1RiamdBY055elBxUE5SbjN3TmpVeUZfVEFZVndXWklCdElVVDdpMExsS25zWWVtaVU1S1dtdlk?oc=5",
    "source": "Google News: Binance risk",
@@ -89,6 +119,21 @@
     "Google News: exchange hacks"
    ],
    "incident": "crypto.com:hack"
+  },
+  {
+   "level": "info",
+   "title": "Coinbase suffers $87 million hack, court quashes stock perps product",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeHdkcDRtYkZkVDYwTFE2ZTZPS042STkwRXFpanBCeUFQblNkeW9kS3RZWm1JN3pSZlZBaVdvTGZNMHlRTU9ibTZfVHpQWkFpVEt3U3ZXT200MU1FTENNOU0wdDZOOGtKVHF1RHRYNU1QdDczS09EWUlOeVpjR3hwY1hpV2VKNENIaDE0MVlfa2xaQQ?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-31T12:17:10+00:00",
+   "reason": "other exchange: hack",
+   "id": "2046c133cbfcb354",
+   "first_seen": "2027-01-01T22:42:22.162209+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
   },
   {
    "level": "critical",
@@ -240,6 +285,21 @@
     "Google News: exchange hacks"
    ],
    "incident": "coinbase:hack"
+  },
+  {
+   "level": "critical",
+   "title": "US Moves to Seize $1.1 Billion in Crypto Linked to North Korean Hackers in Binance Heist",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbUNxSEpTU2N3SXNhSW9JUk1aRWRtZWE0RHFxeTRsNDZRcHNucU5oOC1EZzY5OGlpRG9qbE1Ta25YSDRtek52ajdWQ1k5UzlZUENXTGkxUTQxQXlaRXhtV0lQTjVtOUxDNWVPSl9YLWpaZzZ1TG53eGRiRERIMGdSRTBqQ19zUUc1XzFxeTFla1ZDRGFiZGxJY2dZOWxpQkIxcndpci1TYWpKT3NaemtVU2puUzhuUEgyTGVGLQ?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2026-12-31T03:07:21+00:00",
+   "reason": "Binance: Hackers",
+   "id": "55bd8259e698ca39",
+   "first_seen": "2027-01-01T22:42:22.162209+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "binance:hack"
   },
   {
    "level": "info",
