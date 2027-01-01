@@ -1,6 +1,21 @@
 {
  "alerts": [
   {
+   "level": "warning",
+   "title": "Binance Holds 68.5% Of Exchange USDC As Total Reserves Slide To $64 Billion",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTTdFVDFMS3BxSmhGNlBVRGpkWExpaW91U3pmZHFlTTNGMDlBSFh2Vk1DY25xMk5rcXhDU0puNTEwRFFpVnFYSFpvS0Qtck1HZUE1T3VhM2ZPN1BZbDVtTVZMNW9KclBLSllUSVg5THJjaUxrRVczRlczSW5fTHJjeU1xTmlvM1hnMDhpVXZxVFl5UG9Qb1Baa3QxYWo2YUF4X1MtNEdOUTNZbVNGUDcxdmJpdw?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2026-12-31T16:23:39+00:00",
+   "reason": "Binance: Reserves",
+   "id": "702a673a731fa95c",
+   "first_seen": "2027-01-01T08:11:14.047634+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:reserves"
+  },
+  {
    "level": "critical",
    "title": "Crypto thefts hit $9.06 billion this year after Binance hack",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUmxybEJQa0hXWlItQVJOdmlNbEc1d2pqYUZGSXpJbzVaV0RXVGJ3d1RRU3JqQlc3cXREclJubC0tNnBIMXlSbXNSXzJQSUs0TmdTUTlybGllT1pIMWtrbUhJdXF3ekM0Nkl1b2FQRzFqTzhjcWV6bkdTT2dHS3NhdUFZMkFDYXVPSkZnT1pPTWMzQTdPRE9wVnVmUUNPc0d4VHNaN3dCeUdmQQ?oc=5",
