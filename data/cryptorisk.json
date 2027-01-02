@@ -1,6 +1,36 @@
 {
  "alerts": [
   {
+   "level": "info",
+   "title": "Coinbase’s Christmas Day Hack Topped December’s Crypto Losses, PeckShield Says",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOFl0dnlUMk54SFA4QndMTGswOW5KZnV3S19xY0RYRGtqYUhUZDdjV0g4WlVuRXN1bVhGQlMyakJlaHV6aVJQVXlrTVN4OHJlTTM0bDJ1S3B3ZzNVSXkxbGN1RTVxTWZZS1JFVmhkbFBkdGpSYUU3NEVNbHNYX3ktZVdvbHZsRU85WDBYdWhmUnNKeVJfZElzbExYa0tXd280LUIxdy1TY0lHbm1IUk9N?oc=5",
+   "source": "Google News: exchange hacks",
+   "published": "2027-01-02T09:59:02+00:00",
+   "reason": "other exchange: Hack",
+   "id": "f21ed69682b9c816",
+   "first_seen": "2027-01-02T11:25:03.243480+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: exchange hacks"
+   ],
+   "incident": "coinbase:hack"
+  },
+  {
+   "level": "critical",
+   "title": "Binance Warns iPhone, iPad Users to Update Over d0wnp0ur iOS Exploit",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORjB6TldBSFQtV2JtdzhRTzBZZ0NlWHFKMjVxa0VyNFc0dWdvQXlPdFFpbUpjeHNrajMzelVHem5ncDhOX2Zsam5CTEY4MjlqN1dvbUJhOEIwV2Z0bFNtZ3lwWVZjRmxQNDNkbHZ2RFJuTDg0cHRuRFUtZmpacGZoakRXMF92VU9ISVhDV1BsRXFtZjloeVpZVFdmUU8zSkpCV0RGYl9nWU5LUQ?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2027-01-02T05:25:48+00:00",
+   "reason": "Binance: Exploit",
+   "id": "eeca490c04bee712",
+   "first_seen": "2027-01-02T11:25:03.243480+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
    "level": "critical",
    "title": "Chainalysis 2026 Crypto Hacks Hit $10B With Binance Breach At $6.4B",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONVB0cmlLLWVxYnBIVXA2WE5RTlFlcUFrT3NDaGV1Z1lMTWlWZWpnV3FjN3BrSEVsZnNIeGFPTnhqVjF6Y0lwRDB2bllrbGZwcjNyYUIzMFg4SFlTcUJKaHFSVkJ1eW1samRmRmV0TWVpTFFKVTJuR1hpc0ZvbnFDWmVRNHhHcmplRTZFdWdsek52S2RyVUt2a3ptWlFVWDJ1OVN6bDdUc2E?oc=5",
