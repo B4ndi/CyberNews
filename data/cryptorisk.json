@@ -2,6 +2,36 @@
  "alerts": [
   {
    "level": "critical",
+   "title": "Chainalysis 2026 Crypto Hacks Hit $10B With Binance Breach At $6.4B",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONVB0cmlLLWVxYnBIVXA2WE5RTlFlcUFrT3NDaGV1Z1lMTWlWZWpnV3FjN3BrSEVsZnNIeGFPTnhqVjF6Y0lwRDB2bllrbGZwcjNyYUIzMFg4SFlTcUJKaHFSVkJ1eW1samRmRmV0TWVpTFFKVTJuR1hpc0ZvbnFDWmVRNHhHcmplRTZFdWdsek52S2RyVUt2a3ptWlFVWDJ1OVN6bDdUc2E?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2027-01-01T19:45:15+00:00",
+   "reason": "Binance: Breach",
+   "id": "c90025281a95d555",
+   "first_seen": "2027-01-02T03:25:55.782948+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
+   "title": "350 Million iPhones at Risk from Vulnerability: Binance Urges iOS Users to Update as Hacker Attack Tool \"d0wnp0ur\" Takes Shape",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55ZGs0RHlHVi1vOS1qZzBCeDVXSXhMdmZoTzB1MEgwVzFJVkNNRE1LZ1gwZ2pxcUZDdzUtNXZmelNFVEFmWXdzQ29fbDFvZzJfS21EYVZWWjFPV0hobFlNenQyQmZmYW45NnUwdWxjU3FtM3poNlE?oc=5",
+   "source": "Google News: Binance risk",
+   "published": "2027-01-01T19:05:00+00:00",
+   "reason": "Binance: Hacker",
+   "id": "9d86c22abdcc7ac9",
+   "first_seen": "2027-01-02T03:25:55.782948+00:00",
+   "sent": false,
+   "sources": [
+    "Google News: Binance risk"
+   ],
+   "incident": "binance:hack"
+  },
+  {
+   "level": "critical",
    "title": "DOJ Moves to Forfeit $8.06M in Crypto Tied to 2024 XRP Hack; Binance Accounts Hold 83.9%",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85b3FCNUUzSTRwU3d6NjMyRHJxQ3JfaTNEWG55Z09tNDd5d25UVEdyRGd0SVBhbGx5aE5FT2lZbmJZeTZKZzNySno0ZnhaNGxSN0E4clQ1ZElXMXFsUkpRWnROdHRETWRWU0RSWjNMLWxna0R4ZlE?oc=5",
    "source": "Google News: Binance risk",
@@ -1772,7 +1802,8 @@
    "first_seen": "2026-12-28T08:02:07.637352+00:00",
    "sent": false,
    "sources": [
-    "Google News: Binance risk"
+    "Google News: Binance risk",
+    "Google News: exchange hacks"
    ],
    "incident": "binance:hack"
   },
